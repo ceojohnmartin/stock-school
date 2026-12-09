@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Stock School">
+<meta name="theme-color" content="#070b16">
+<meta name="description" content="Stock School: a narrated video course on how stock trading works, with chapters, takeaways, quizzes and a glossary. Educational only.">
+<title>Stock School</title>
+<script>(function(){try{var t=localStorage.getItem("stockschool.theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}})();</script>
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<div class="bgfx" aria-hidden="true"></div>
+<div class="shell">
+  <aside class="side" id="side" aria-label="Main"></aside>
+  <div class="main">
+    <header class="top" id="top">
+      <a class="brand" href="#/" aria-label="Stock School home"></a>
+      <div class="top-r">
+        <span class="chip streak" title="Day streak" aria-label="Day streak"></span>
+        <a class="iconbtn" href="#/search" aria-label="Search"></a>
+        <button class="iconbtn themebtn" type="button" aria-label="Switch light or dark mode"></button>
+      </div>
+    </header>
+    <main class="view" id="view" tabindex="-1"></main>
+  </div>
+</div>
+<nav class="tabbar" id="tabbar" aria-label="Sections"></nav>
+<div id="quiz" class="quiz" role="dialog" aria-modal="true" aria-label="Lesson quiz"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/lessons.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

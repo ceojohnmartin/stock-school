@@ -1,0 +1,3159 @@
+/* Stock School course content. To add a lesson: append an object to "lessons" with status "ready"
+   (see README.md). Generated from the lesson notes, answer keys and hub pages. */
+window.STOCK_SCHOOL={
+ "course": {
+  "summary": "Your day-trading course: narrated video lessons, each with a short summary and a quiz. Educational only, paper trading only, and no promise of profit.",
+  "pathIntro": "Work down the list in order. Each lesson has a narrated video, what you'll learn, key takeaways and a 5-question quiz. Every lesson builds on the ones before it.",
+  "startTitle": "Lesson 1 · The Three Numbers of Every Trade",
+  "startText": "Watch the video, read the takeaways, then take the 5-question quiz. Your progress saves on this device.",
+  "disclaimer": "Educational only. Paper trade first, keep a stop on every trade, and no promise of profit."
+ },
+ "lessons": [
+  {
+   "n": 1,
+   "status": "ready",
+   "title": "The Three Numbers of Every Trade",
+   "short": "The Three Numbers of Every Trade",
+   "unitCode": "A1",
+   "unit": "Trading foundations",
+   "duration": "12:34",
+   "video": "videos/lesson01.mp4",
+   "poster": "assets/img/lesson01_poster.jpg",
+   "thumb": "assets/img/lesson01_thumb.jpg",
+   "seconds": 754.4,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 74.7,
+     "label": "PART 1",
+     "title": "What a trade really is"
+    },
+    {
+     "t": 168.6,
+     "label": "PART 2",
+     "title": "Profit and loss"
+    },
+    {
+     "t": 199.4,
+     "label": "PART 3",
+     "title": "The three numbers"
+    },
+    {
+     "t": 243.4,
+     "label": "PART 4",
+     "title": "Worked example · CRE · Dec 8, 2026"
+    },
+    {
+     "t": 339.0,
+     "label": "PART 5",
+     "title": "Counterexample · FRSX · Dec 8, 2026"
+    },
+    {
+     "t": 377.5,
+     "label": "PART 6",
+     "title": "What Ross teaches, and what he did"
+    },
+    {
+     "t": 451.1,
+     "label": "PART 7",
+     "title": "Why the loss can be bigger"
+    },
+    {
+     "t": 494.9,
+     "label": "PART 8",
+     "title": "Your account"
+    },
+    {
+     "t": 550.0,
+     "label": "PART 9",
+     "title": "Five mistakes to catch"
+    },
+    {
+     "t": 578.1,
+     "label": "RECAP",
+     "title": "The three numbers"
+    },
+    {
+     "t": 597.7,
+     "label": "QUIZ",
+     "title": "Five questions"
+    }
+   ],
+   "videoAbout": "Real CRE and FRSX charts from Dec 8 2026, and a 5-question quiz.",
+   "learn": [
+    "Tell position value, planned risk and actual possible loss apart.",
+    "Size a trade from a stop and a risk budget, rounding down.",
+    "See why your real loss can be bigger than your plan."
+   ],
+   "takeaways": [
+    "Position value = shares × entry. Planned risk = shares × (entry − stop).",
+    "Shares = risk budget ÷ (entry − stop), rounded down.",
+    "Moving your stop farther away means you risk more, not the same.",
+    "A stop is a plan, not a promise. On FRSX the plan was $12.30 and the simulated loss was $13.21.",
+    "For a stock you own, the worst case is the whole position value."
+   ],
+   "extras": [],
+   "quiz": [
+    {
+     "q": "You buy 250 shares at $4.00 with a stop at $3.80. Position value and planned risk?",
+     "opts": [
+      "$1,000 value · $50 risk",
+      "$1,000 value · $1,000 risk",
+      "$50 value · $1,000 risk"
+     ],
+     "ans": 0,
+     "why": "250 × $4.00 = $1,000. 250 × ($4.00 − $3.80) = $50."
+    },
+    {
+     "q": "Same trade. You move the stop to $3.60 and keep 250 shares. What happens?",
+     "opts": [
+      "Planned risk stays $50",
+      "Planned risk doubles to $100",
+      "Position value doubles"
+     ],
+     "ans": 1,
+     "why": "250 × $0.40 = $100. Moving a stop farther away is a decision to risk more."
+    },
+    {
+     "q": "Risk budget $15. Entry $2.50, stop $2.38. Most shares you can buy?",
+     "opts": [
+      "6 shares",
+      "125 shares",
+      "600 shares"
+     ],
+     "ans": 1,
+     "why": "$15 ÷ $0.12 = 125 shares, a $312.50 position. Always round down."
+    },
+    {
+     "q": "60 shares, entry $6.20, stop $6.00. It gaps and the stop fills at $5.94. Planned risk vs actual loss?",
+     "opts": [
+      "$12 planned · $12 actual",
+      "$12 planned · $15.60 actual",
+      "$15.60 planned · $12 actual"
+     ],
+     "ans": 1,
+     "why": "Planned 60 × $0.20 = $12.00. Actual 60 × $0.26 = $15.60, before costs."
+    },
+    {
+     "q": "True or false: with a $1,000 position and $50 planned risk, the most you can lose is $50.",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "ans": 1,
+     "why": "False. $50 is the plan. Slippage, gaps and halts can push past it; the worst case for a stock you own is the full $1,000."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L01 (Dept A1) — How a stock trade works, and the three numbers of every trade</h1>\n<h2>1. Capability you should be able to demonstrate</h2>\n<p>Given shares, entry and stop, compute position value, planned risk and R; size a trade from a risk budget (rounding down), check it against buying power, and explain in writing why the actual loss can exceed the planned risk — using a real trade from our bot.</p>\n<h2>2. Prerequisites and connection</h2>\n<p>None (first lesson). Leads to L02 (quotes, spread, order fills), H1 (sizing and R), J8 (sizing for our strategy).</p>\n<h2>3. Explanation</h2>\n<ul>\n<li>A share is a fractional ownership unit. A buy order transfers cash from you to a seller; shares move to you. Your broker routes the order to an exchange or market maker, which matches it.</li>\n<li>The number flashing on screen is usually the LAST trade (history). What you can trade at now is the QUOTE: the ASK (sellers) when you buy, the BID (buyers) when you sell. Investor.gov: \"the last-traded price is not necessarily the price at which a market order will be executed.\"</li>\n<li>Order types (investor.gov, Types of Orders): market = execution priority, no price guarantee; limit = price or better, may not fill; stop = becomes a market order once the stop price is reached, so the fill \"may differ from the stop price, especially in a fast-moving market\" (investor.gov glossary, Stop Order). A <em>marketable limit</em> is a limit priced through the quote (Ross's Webull hotkey: Ask + $0.10; study p. 10252).</li>\n<li>Long P&amp;L = (exit − entry) × shares. Unrealized while held; realized when sold.</li>\n<li><strong>The three numbers</strong>\n  1. Position value = shares × entry.\n  2. Planned risk = shares × (entry − stop). The amount you expect to lose if wrong AND the stop fills exactly at its price.\n  3. Actual possible loss ≥ planned risk: slippage, gaps, halts, no resting stop, extended hours. For a long stock the true worst case is the whole position value; if bought with borrowed buying power, that can exceed your cash.</li>\n<li>R = result ÷ planned risk. A +2R trade made twice what it planned to risk.</li>\n</ul>\n<h2>4. Worked example (real data, SIMULATED fills) — CRE, Tue Dec 8 2026, paper profile <code>ross_match</code></h2>\n<p>Source: server <code>~/ross-bot/logs/2026-12-08.log</code> lines 892/923; rules in <code>config/profiles.json</code> (base.risk, overlays.ross_match).</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Step</th>\n<th>Value</th>\n<th>Check</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Setup</td>\n<td>half-dollar break over 3.50, logged 07:53:06 ET (6:53 CT)</td>\n<td>log</td>\n</tr>\n<tr>\n<td>Entry / stop</td>\n<td>3.52 / 3.45 (low of last 2 candles)</td>\n<td>log</td>\n</tr>\n<tr>\n<td>Risk per share</td>\n<td>3.52 − 3.45 = 0.07</td>\n<td></td>\n</tr>\n<tr>\n<td>Risk budget</td>\n<td>full_risk_per_trade $50 × start_fraction 0.25 = $12.50</td>\n<td>profiles.json base.risk</td>\n</tr>\n<tr>\n<td>Shares</td>\n<td>12.50 ÷ 0.07 = 178.57 → round DOWN → 178</td>\n<td>log says 178 ✓</td>\n</tr>\n<tr>\n<td>Buying power</td>\n<td>$1,000 paper equity; no leverage under $5 → max position $1,000</td>\n<td>profiles.json base.account</td>\n</tr>\n<tr>\n<td>Position value</td>\n<td>178 × 3.52 = $626.56</td>\n<td>fits</td>\n</tr>\n<tr>\n<td>Planned risk</td>\n<td>178 × 0.07 = $12.46</td>\n<td></td>\n</tr>\n<tr>\n<td>Exit</td>\n<td>≈3.70 on \"decreasing_volume\", logged 08:02:05 ET (7:02 CT)</td>\n<td>log</td>\n</tr>\n<tr>\n<td>Gross</td>\n<td>178 × 0.18 = $32.04</td>\n<td></td>\n</tr>\n<tr>\n<td>Logged P&amp;L</td>\n<td>+$30.72 after simulated slippage + $0.0035/sh commission each side</td>\n<td>log</td>\n</tr>\n<tr>\n<td>R</td>\n<td>30.72 ÷ 12.46 = 2.47R</td>\n<td>log says 2.47R ✓</td>\n</tr>\n</tbody>\n</table></div>\n<p>CRE later traded as high as 3.92 (07:58 ET 1-min bar high). The exit rule gave up the top; that is a property of the rule, not an error.</p>\n<h2>5. Counterexample and limits — FRSX, same morning</h2>\n<p>Entry 41 @ 5.39, stop 5.09 (log line 870, 07:49:03 ET / 6:49 CT). Sizing: 12.50 ÷ 0.30 = 41.67 → 41. Planned risk 41 × 0.30 = $12.30. Exit on stop logged 07:52:04 ET: fill modeled ≈5.075 (stop slippage 0.3%) + commission → <strong>−$13.21 = −1.07R</strong>. Actual &gt; planned.\nLimits of this lesson: paper fills are a model, not broker fills; one day of trades proves nothing about edge; Webull's real fills, fees and margin treatment of the user's account are UNVERIFIED.</p>\n<h2>6. Ross's teaching and records on this topic (educator evidence, not proof)</h2>\n<ul>\n<li>Article (warriortrading.com/momentum-day-trading-strategy, \"Updated January 9, 2025\"): \"If I have a 20 cent stop and want to keep my max risk to $500 I'll take 2500 shares (2500 x .20 = 500).\" → risk-based sizing.</li>\n<li>RBNE slide: \"If I put $100k into a trade… I'm not risking $100k. Max loss is if it breaks below support\" (study pp. 10042–10097, 10359).</li>\n<li>But the 2026 Small Account hotkey sized by dollars: shares = floor(budget ÷ limit), $1,950 → $3,000 → $5,000 (p. 10252; F158 pp. 435–439). Allocation is not risk (F153).</li>\n<li>Losses beyond plan in his own screenshots: Day 2 biggest loser −36¢/share ≈3× a typical loss (F151 pp. 402–410); QXL Dec 3: a 6.03 sell filled 0 shares, exit averaged 5.66 (pp. 8771–8783); ANT Nov 19 #1: no resting stop, −$1,444.98 (pp. 7914, 7927); Webull capped QXL at 972 shares despite $22.6K buying power (p. 9141).</li>\n<li>All self-reported, gross, unaudited (FINAL_SUMMARY §14).</li>\n</ul>\n<h2>7. Common mistakes and how to detect them</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Mistake</th>\n<th>Detect it by</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Calling position value \"risk\"</td>\n<td>Your plan has no stop price written down</td>\n</tr>\n<tr>\n<td>Widening the stop without cutting shares</td>\n<td>Recompute shares × (entry − new stop); it went up</td>\n</tr>\n<tr>\n<td>Sizing from buying power</td>\n<td>Shares were chosen before the stop</td>\n</tr>\n<tr>\n<td>Assuming the stop fills at its price</td>\n<td>Journal shows actual loss &gt; planned on stopped trades</td>\n</tr>\n<tr>\n<td>Trusting a stop in premarket</td>\n<td>Check your broker's session rules (some brokers do not execute stop orders outside regular hours, e.g. study F129)</td>\n</tr>\n</tbody>\n</table></div>\n<h2>8. Guided practice (worked with hints)</h2>\n<p>G1. 400 shares at $2.80, stop $2.68. Value? Planned risk? (Hint: 0.12 per share.)\nG2. Budget $20, entry $5.10, stop $4.95. Shares? Value? (Hint: divide, then round down.)</p>\n<h2>Independent practice</h2>\n<p>P1. You have $985 cash, no margin. Entry $6.40, stop $6.25, budget $15. Shares by risk? Can you afford them? What limits you?\nP2. Entry $3.00 with 300 shares; the stock halts and reopens at $2.40. Your stop was $2.90. Planned vs actual loss?\nP3. A friend says \"I only risk $1,000 per trade\" and buys $1,000 of stock. Explain in two sentences what is wrong.</p>\n<h2>9. Assessment (video quiz Q1–Q5; answers in §10)</h2>\n<p>Q1 250 sh @ $4.00, stop $3.80: value &amp; risk? · Q2 stop moved to $3.60, 250 sh: what changes? · Q3 $15 budget, 2.50/2.38: max shares? · Q4 60 sh, 6.20/6.00, fill 5.94: planned vs actual? · Q5 T/F: $1,000 position, $50 planned → max loss $50.</p>\n<h2>10. Answer key (separate; attempt first)</h2>\n<ul>\n<li>G1: $1,120; $48. G2: 0.15/share → 133.3 → 133 sh; $678.30.</li>\n<li>P1: 15 ÷ 0.15 = 100 sh → $640 value ≤ $985 cash → affordable; the risk budget limits size, not cash. Acceptable alternative: fewer shares if spread/liquidity is poor.</li>\n<li>P2: planned 300 × 0.10 = $30; actual 300 × 0.60 = $180 (before costs) — 6× the plan.</li>\n<li>P3: $1,000 is the position value; the risk is shares × (entry − stop) and could be anything; worst case is the full $1,000.</li>\n<li>Q1 A ($1,000 / $50). Q2 B (risk doubles to $100). Q3 B (125 sh, $312.50). Q4 B ($12 planned / $15.60 actual). Q5 False.\n<strong>Rubric:</strong> each item = arithmetic (1) + correct concept named (1). Critical errors that require redo before L02: rounding shares UP; treating position value as risk; ignoring a gap/halt fill. Passing criterion (educational, not readiness): all 5 quiz items correct with work shown.</li>\n</ul>\n<h2>11. Remediation</h2>\n<ul>\n<li>Got Q1/Q3 wrong → redo §4 table by hand, then G1–G2.</li>\n<li>Got Q4/Q5 wrong → re-watch Part 7 (why the loss can beat the plan) and do P2.</li>\n<li>Got Q2 wrong → write the sentence \"moving the stop is a decision to risk more\" and recompute with three stops.</li>\n</ul>\n<h2>12. Reference sheet</h2>\n<p>Position value = shares × entry · Planned risk = shares × (entry − stop) · Shares = floor(risk budget ÷ (entry − stop)), then cap by cash/buying power, liquidity · R = P&amp;L ÷ planned risk · Long P&amp;L = (exit − entry) × shares − costs.</p>\n<h2>Sources</h2>\n<ul>\n<li>investor.gov Types of Orders: https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders (accessed Dec 9 2026)</li>\n<li>investor.gov glossary, Stop Order: https://www.investor.gov/introduction-investing/investing-basics/glossary/stop-order (accessed Dec 9 2026)</li>\n<li>FINRA Regulatory Notice 26-10 (published Apr 20 2026; effective Jun 4 2026; phase-in ends Oct 20 2027): https://www.finra.org/rules-guidance/notices/26-10 (accessed Dec 9 2026)</li>\n<li>Warrior Trading, \"Momentum Day Trading Strategies for Beginners\", updated Jan 9 2025 (educator material): https://www.warriortrading.com/momentum-day-trading-strategy/ (accessed Dec 9 2026)</li>\n<li>Bot: <code>~/ross-bot/logs/2026-12-08.log</code>, <code>config/profiles.json</code> (read-only); bars: <code>massive.bars_1m</code> CRE/FRSX 2026-12-08 (saved to <code>data/bars_2026-12-08.json</code>)</li>\n<li>Study: /workspace/ross_study/FINAL_SUMMARY.md §4–§6, §11–§14 (physical PDF page cites)</li>\n</ul>",
+   "keyHtml": "<h1>L01 video quiz — answer key (separate)</h1>\n<p>Q1 A: 250 × $4.00 = $1,000 value; 250 × $0.20 = $50 planned risk.</p>\n<p>Q2 B: 250 × $0.40 = $100. Moving the stop farther is a decision to risk more.</p>\n<p>Q3 B: $15 ÷ $0.12 = 125 shares (position $312.50).</p>\n<p>Q4 B: planned 60 × $0.20 = $12.00; actual 60 × $0.26 = $15.60 (before costs).</p>\n<p>Q5 False: $50 is the plan; slippage, gaps and halts can exceed it; worst case for a long is the full $1,000.</p>\n<p>Critical errors to correct before L02: rounding shares up; calling position value \"risk\"; assuming the stop fills at its price.</p>"
+  },
+  {
+   "n": 2,
+   "status": "ready",
+   "title": "Bid, Ask, Spread and How Orders Really Fill",
+   "short": "Bid, Ask, Spread and How Orders Really Fill",
+   "unitCode": "B1",
+   "unit": "How markets operate",
+   "duration": "13:25",
+   "video": "videos/lesson02.mp4",
+   "poster": "assets/img/lesson02_poster.jpg",
+   "thumb": "assets/img/lesson02_thumb.jpg",
+   "seconds": 805.1,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 69.2,
+     "label": "PART 1",
+     "title": "The quote: bid, ask, last"
+    },
+    {
+     "t": 123.2,
+     "label": "PART 2",
+     "title": "The spread is a cost"
+    },
+    {
+     "t": 177.3,
+     "label": "PART 3",
+     "title": "How each order type fills"
+    },
+    {
+     "t": 231.9,
+     "label": "PART 4",
+     "title": "Stops on a fast stock · FRSX"
+    },
+    {
+     "t": 270.3,
+     "label": "DRILL",
+     "title": "Decide before the reveal"
+    },
+    {
+     "t": 300.8,
+     "label": "PART 5",
+     "title": "Fast small cap · QXL · Dec 3"
+    },
+    {
+     "t": 348.8,
+     "label": "PART 6",
+     "title": "Ross's hotkeys vs our bot"
+    },
+    {
+     "t": 413.0,
+     "label": "PART 7",
+     "title": "Webull sessions & stops premarket"
+    },
+    {
+     "t": 479.3,
+     "label": "PART 8",
+     "title": "Check your own Webull account"
+    },
+    {
+     "t": 566.1,
+     "label": "PART 9",
+     "title": "Per-stock leverage: the QXL 1/1 cap"
+    },
+    {
+     "t": 614.3,
+     "label": "PART 10",
+     "title": "Five mistakes to catch"
+    },
+    {
+     "t": 635.8,
+     "label": "RECAP",
+     "title": "Bid, ask, fills"
+    },
+    {
+     "t": 653.7,
+     "label": "QUIZ",
+     "title": "Five questions"
+    }
+   ],
+   "videoAbout": "Real tick-by-tick quotes and trades for QXL, FRSX and CRE, a decide-before-reveal drill and a 5-question quiz.",
+   "learn": [
+    "Read a quote: bid, ask, spread and the size at each.",
+    "Predict how market, limit, stop and stop-limit orders fill.",
+    "Know which orders and protections Webull allows in each session."
+   ],
+   "takeaways": [
+    "A market buy fills at the ask, not at the last price. The last trade is history.",
+    "The spread is a cost you pay the moment you fill. A 1¢ spread is 14% of a 7¢ risk.",
+    "Our course guideline: if the spread is more than a quarter of your stop distance, use fewer shares or skip the trade.",
+    "A limit order guarantees the price, not the fill. A print at your price is not your fill.",
+    "On Webull, outside regular hours (8:30 AM–3:00 PM CT) only limit orders work, and stops don't trigger."
+   ],
+   "extras": [],
+   "quiz": [
+    {
+     "q": "Quote $3.51 bid × $3.52 ask (400 shares at the ask). Last trade $3.53. You send a marketable buy for 100 shares. Most likely fill?",
+     "opts": [
+      "$3.51 (the bid)",
+      "$3.52 (the ask)",
+      "$3.53 (the last trade)"
+     ],
+     "ans": 1,
+     "why": "You buy at the ask. The last trade is history."
+    },
+    {
+     "q": "Spread 8¢. Your stop is 10¢ below entry. You buy at the ask. How much of your planned risk is gone the moment you fill?",
+     "opts": [
+      "8%",
+      "20%",
+      "80%"
+     ],
+     "ans": 2,
+     "why": "8¢ ÷ 10¢ = 80%, if you had to sell at the bid right away."
+    },
+    {
+     "q": "Regular hours. Ask side: 300 @ $5.00, then 500 @ $5.04. You send a buy limit for 600 @ $5.02. Nothing else changes. Result?",
+     "opts": [
+      "600 fill at $5.00",
+      "300 fill at $5.00; 300 wait at $5.02",
+      "600 fill at $5.04"
+     ],
+     "ans": 1,
+     "why": "The limit caps the price. 300 fill at $5.00; the next seller ($5.04) is above your cap, so 300 wait: a partial fill."
+    },
+    {
+     "q": "7:15 AM CT on Webull. You have a sell stop at $4.80 and the stock trades $4.70. What happens?",
+     "opts": [
+      "It sells at market",
+      "It becomes a limit at $4.80",
+      "Nothing: stops don't trigger premarket"
+     ],
+     "ans": 2,
+     "why": "7:15 CT = 8:15 ET, premarket. Webull's docs say stop orders work only in regular hours. You have to sell it yourself."
+    },
+    {
+     "q": "You have $985 in a Webull margin account. Can you use 4× leverage to buy $3,940 of stock?",
+     "opts": [
+      "Yes, 4 × $985",
+      "No: leverage needs $2,000 margin equity",
+      "Only after 9:30 AM ET"
+     ],
+     "ans": 1,
+     "why": "FINRA and Webull require at least $2,000 of margin equity for any leverage. Below that, you buy with your own cash."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L02 (Dept B1): Bid, ask, spread, and how orders really fill on a fast small cap</h1>\n<p>Video: <code>/workspace/stock_school/Lesson02_Bid_Ask_Spread_and_Fills.mp4</code> (captions burned in; SRT alongside). Evidence labels: <strong>V</strong> = verified from a cited source or raw data opened while building this lesson · <strong>I</strong> = inference/teaching judgement · <strong>UNVERIFIED</strong> = not yet checked against your own account. Times are shown ET (exchange time) with CT (your time). Every fill labelled <em>SIMULATED</em> is from the paper bot's model, not a broker.</p>\n<h2>1. Capability you should be able to demonstrate</h2>\n<p>From a live quote (bid × size, ask × size, last), predict the fill price <strong>range</strong> for a market, limit, marketable-limit, stop and stop-limit order; express the spread as a % of your planned risk; and say which order types and protections work on Webull in each session (ET and CT). Also: read your own Webull account for cash/margin, day-trade limits, buying power, and per-stock leverage.</p>\n<h2>2. Prerequisites and connection</h2>\n<p>L01 (position value, planned risk, actual possible loss). This lesson explains <em>where</em> the gap between planned risk and actual loss comes from: the quote, the spread, the speed of the tape, and session rules. Next in map order: A2 (who is on the other side of your order), then A3, then B2 (Level 2 / time &amp; sales).</p>\n<h2>3. Explanation</h2>\n<ul>\n<li><strong>Bid</strong> = highest price a buyer is currently waiting to pay. <strong>Ask/offer</strong> = lowest price a seller is waiting to take. <strong>Last</strong> = most recent trade (history). The <strong>NBBO</strong> is the best bid and best offer across all exchanges. (V: investor.gov, Types of Orders.)</li>\n<li><strong>You buy at the ask and sell at the bid</strong> when you want to trade <em>now</em>. Instantly round-tripping costs the <strong>spread</strong> (ask − bid) × shares, even if nothing moved. (I: arithmetic.)</li>\n<li><strong>Measure the spread against your risk per share, not against price.</strong> Spread ÷ (entry − stop). Course rule of thumb (I, our guideline, not an industry rule): if spread &gt; ¼ of stop distance, use fewer shares with a wider stop, or skip.</li>\n<li><strong>Market order</strong>: executes promptly at the best available prices; price not guaranteed; can \"walk the book\" (V: investor.gov). <strong>Limit order</strong>: your price or better; execution not guaranteed (V). <strong>Marketable limit</strong>: a limit priced through the current ask (buy) or bid (sell), so it acts now but cannot pay beyond the cap; whatever the cap can't reach stays open (partial fill) (I: standard definition, consistent with investor.gov's limit definition). <strong>Stop</strong>: becomes a market order once the stop price is reached; <strong>stop-limit</strong>: becomes a limit order, so it may not fill (V: investor.gov glossary).</li>\n<li><strong>A touch is not a fill.</strong> A print at your limit price does not mean your order executed; orders ahead of you in the queue fill first (V: investor.gov limit-order note; Ross examples PIXY/F235, DXR in your study).</li>\n<li><strong>Webull sessions (ET → CT)</strong> (V: Webull FAQ 10960, 10988): overnight 8:00 PM–4:00 AM ET (7:00 PM–3:00 AM CT, Sun–Thu); pre-market 4:00–9:30 AM ET (3:00–8:30 AM CT); regular 9:30 AM–4:00 PM ET (8:30 AM–3:00 PM CT); after-hours 4:00–8:00 PM ET (3:00–7:00 PM CT).</li>\n<li><strong>Extended hours on Webull: limit orders only</strong>; you must select extended hours on the order (V: FAQ 10953/10960). Overnight: \"Only LIMIT orders… Market, Stop, Stop Limit and Trailing Stop orders are not available\" (V: FAQ 10988). Reg NMS order protection does not apply outside regular hours, so prices can be worse and spreads wider (V: FAQ 10960).</li>\n<li><strong>Do stops work premarket? No (per Webull's own docs).</strong> Webull developer Trading API FAQ #7: \"Stop orders (STOP_LOSS and STOP_LOSS_LIMIT) work only in regular trading hours\" (V). Webull UK help (FAQ 1425): you can't place an extended-hours stop and \"any existing stop orders will not be triggered if a stop price is reached during extended hours\" (V, but UK entity). Webull Singapore lists some conditional orders in pre/post market. That is a <em>non-US</em> entity; don't apply it to a US account. <strong>UNVERIFIED for your exact app build: confirm on your own order ticket</strong> (try to set a stop with extended hours on in paper; the ticket should refuse or force RTH-only). Implication: premarket, your protection is a mental stop executed as a <strong>sell limit below the bid</strong> (e.g., Ross's Bid − $0.05 hotkey), or a software stop like our bot's.</li>\n</ul>\n<h2>4. Worked example (real data): CRE, Tue Dec 8 2026, 07:52:18 ET / 6:52:18 CT</h2>\n<p>Source: Massive SIP NBBO quotes + trades pulled read-only through the bot's data module (V), saved to <code>data/ticks_l2.json</code>.</p>\n<ul>\n<li>At 07:52:18.285 ET the NBBO went from $3.50 × $3.50 (locked) to <strong>$3.51 bid × 200 / $3.52 ask × 400</strong>. First trade ≥ $3.51 printed at the same millisecond (3 shares).</li>\n<li>Bot entry (SIMULATED, <code>ross_match</code>): buy-stop trigger $3.51, fill <strong>$3.52</strong>, 178 shares, stop $3.45 → risk 7¢/share ($12.46).</li>\n<li>Real check: the ask at trigger was $3.52 with 400 shares, enough for 178. A real marketable buy would most likely have filled $3.52, matching the model (V data, I inference about queue).</li>\n<li>Spread cost: 1¢ × 178 = $1.78 = <strong>14%</strong> of the $12.46 planned risk; at CRE's typical 2¢ spread later that morning it would be 29%.</li>\n<li>Activity: 07:51–07:54 ET: <strong>538</strong> NBBO changes and <strong>1,329</strong> trades (V).</li>\n<li>Within 10 s after the trigger, trades ranged $3.49–$3.51: the buyer at $3.52 was immediately 1–3¢ under water (V).</li>\n</ul>\n<h2>5. Counterexamples and limits</h2>\n<p><strong>FRSX, Dec 8, stop $5.09 (bot log, V):</strong> bid $5.25 at 07:51:53.802 ET → $5.09 at 07:51:55.747 (2 s). First trade ≤ $5.09 at <strong>07:51:55.750 ET (6:51:55.750 CT)</strong>. Bid after trigger: +0.5 s $5.08 · +2 s $5.06 · <strong>+3 s $5.02</strong> · +10 s $4.97 · +30 s $4.96 (V). Bot's SIMULATED stop fill ≈ $5.075. Planned risk 30¢/share (entry $5.39). A 3-second hesitation costs ~7¢/share (≈ ¼ of the risk). <strong>And at 6:51 AM CT this was premarket: a Webull stop order would not have triggered at all.</strong>\n<strong>QXL, Thu Dec 3 2026, news at 07:48:00 ET (6:48 CT) (V):</strong> NBBO before news $2.36 × $2.43. Widest quote 07:48:10.049: <strong>$2.62 × $3.28 (66¢)</strong>. At 07:48:22.480 one print of <strong>732 sh at $4.66</strong> while other prints in the same millisecond were $4.25–$4.43 (NBBO $4.27 × $4.66). Bid ~2 s later: $3.59; by 07:48:24 the NBBO was $3.14 × $3.15. Low after: <strong>$2.00 at 07:49:29.383</strong> (200 sh). Window 07:47:30–07:49:30: median spread 8¢ (2.77% of price), 90th percentile 31¢ (8.73%), 26 crossed quotes. Lesson: the candle high can be a single unlucky fill.\n<strong>Limits (I):</strong> two matching model-vs-tape checks are not a statistical validation; SIP timestamps are not your app's display time; Webull's displayed quote can lag; we have no Webull order-routing or fill data for your account.</p>\n<h2>6. Ross's teaching and records (educator evidence, not proof)</h2>\n<ul>\n<li>Webull hotkeys (your study p. 10252): Buy = limit at <strong>Ask + $0.10</strong>, dollar-size, TIF Day, Extended hours Yes, stop-loss unchecked. Sell (pp. 9944–9951) = limit at <strong>Bid − $0.05</strong>. Other exit offsets seen: bid − 10¢ (F91, F131), bid − 15¢ (F75); big account ask + 15¢ (F75) up to 30¢ (F227). (V for what the study shows.)</li>\n<li>Fill realities he records: a print at his limit without his fill (PIXY, F235); offers going unfilled (DXR −$982); pressed 4.42 filled 4.36; \"Cannot exceed buying power\" (F235); trades busted as clearly erroneous (POM, F165). Robinhood stops not executing in extended/overnight sessions (F129).</li>\n<li>QXL Dec 3: Webull per-symbol <strong>Intraday/Overnight Leverage 1/1</strong> capped him at <strong>972 shares</strong> despite ≈$22.6K buying power (p. 9141); Max Shares 1,190 on p. 10258; his Webull account showed \"Individual Margin\", NAV $2,000 / intraday BP $8,000 / overnight BP $4,000 (pp. 9727, 9911–9943).</li>\n</ul>\n<h2>7. Your Webull account: five checks (worksheet; fill in from YOUR screens)</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>#</th>\n<th>Check</th>\n<th>Where (per Webull docs)</th>\n<th>What it means for ~$985</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Cash or margin</td>\n<td>Account name/type on the Account page (Ross's showed \"Individual Margin\")</td>\n<td>Determines GFV rules (cash) vs margin rules</td>\n</tr>\n<tr>\n<td>2</td>\n<td>PDT vs FINRA 26-10</td>\n<td>App: Webull logo → Detail → <strong>Day Trades Left</strong>; Desktop: Account → Account Details (FAQ 10954)</td>\n<td>Webull's pdt-info page: old PDT rule ended <strong>Jun 3 2026</strong>, new intraday margin rules from <strong>Jun 4 2026</strong>, no day-trade count. FAQ 10954 still shows the old 3-in-5 text (<strong>doc inconsistency</strong>). If a Day Trades Left counter limits you, ask Webull support (support@webull.com, +1 888 828 0618) which rule applies. <strong>UNVERIFIED</strong></td>\n</tr>\n<tr>\n<td>3</td>\n<td>Leverage</td>\n<td>Margin needs <strong>$2,000 margin equity</strong> (FAQ 10950; FINRA \"Understanding the New Intraday Margin Requirements\")</td>\n<td>Below $2,000 → <strong>no leverage</strong>; you trade your own cash only</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Cash-account settlement</td>\n<td>FAQ 11160: stock trades settle next business day (if before 8 PM ET)</td>\n<td>Unlimited day trades with settled cash; selling a position bought with unsettled funds before they settle = <strong>Good Faith Violation</strong>; repeats restrict you to settled cash</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Buying power</td>\n<td>FAQ 1117: Intraday BP = 4 × Margin Excess; Overnight BP = 2 × lesser of SMA/Margin Excess; open orders reserve BP; market orders before the open need 115% BP, +2% during regular hours</td>\n<td>For a cash account: settled + unsettled + eligible instant deposit (FAQ 11160)</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Per-stock leverage:</strong> a <strong>$ icon</strong> on the quote page marks a marginable stock; tap it for max leverage (FAQ 10950). Required BP = trade ÷ leverage; a 100% requirement = no leverage; the order confirmation shows max shares (FAQ 1117). General long table (FAQ 559): over $5 → 50% initial / 25% maintenance / 25% day-trade; $3–$4.99 → 50/50/25; under $2.99 → 100/100/25; \"may change at any time without prior notice\"; individual symbols can be set higher (e.g., QXL 1/1).</p>\n<h2>8. Common mistakes and how to detect them</h2>\n<ol>\n<li>Treating LAST as your price → check: did you write bid <em>and</em> ask before the trade? 2. Ignoring spread when sizing → compute spread ÷ stop distance. 3. Trusting a stop order premarket → check the session (ET) before relying on any stop. 4. Calling a print at your limit a fill → check filled quantity in Orders, not the chart. 5. Assuming buying power is the same for every stock → read Max Shares on the ticket.</li>\n</ol>\n<h2>9. Guided practice (hints)</h2>\n<p>G1. NBBO $4.10 × $4.14. You'd buy at the ask with a stop at $4.00. Spread as % of risk? <em>Hint: risk/share = 4.14 − 4.00.</em>\nG2. Ask side: 300 @ $2.50, 200 @ $2.52, 500 @ $2.55. Buy limit 600 @ $2.53. Filled shares, average, unfilled? <em>Hint: stop at the first level above $2.53.</em></p>\n<h2>Independent practice</h2>\n<p>I1. FRSX: if you had frozen 10 s after the stop instead of 3 s, what would your 41-share loss from $5.39 have been at that bid (before costs)? Compare with the $12.30 plan.\nI2. It is 7:05 AM CT. Convert to ET, name the Webull session, list the order types you can use, and say whether a stop would trigger.\nI3. Cash account with $985 settled. Mon 7:30 AM CT you buy $900 and sell it at 8:10 AM CT. At 9:00 AM CT you buy $900 again using those sale proceeds and sell it at 10:00 AM CT. Violation? Which one, and why?\nI4. Account $2,000 margin equity, Intraday BP $8,000. Stock A: 4× allowed; Stock B: 1/1. Max $ position in each (ignoring open orders)?\nI5. Do the five-check worksheet (§7) on your own Webull app; write the exact labels you see.</p>\n<h2>10. Assessment</h2>\n<p>Video quiz Q1–Q5 (answers in <code>L02_quiz_answer_key.md</code>). Mastery = 5/5 with correct reasons; ≥4/5 → do the remediation item for the miss; ≤3/5 → re-watch Parts 2–4 and redo G1–G2.</p>\n<h2>11. Remediation</h2>\n<ul>\n<li>Missed spread math → redo G1 with spreads 1¢, 2¢, 5¢ against a 10¢ stop.</li>\n<li>Missed fills → draw a 3-level ladder and fill a market, limit and marketable limit by hand.</li>\n<li>Missed sessions/stops → write the session table from memory in ET and CT.</li>\n<li>Missed leverage → re-read §7 row 3 and the FAQ 559 table.</li>\n</ul>\n<h2>12. Reference sheet</h2>\n<p>Buy at ASK · sell at BID · spread% of risk = spread ÷ (entry − stop) · market = speed, no price guarantee · limit = price, no fill guarantee · marketable limit = both, capped (partial fills) · stop → market; stop-limit → limit · Webull ext. hours: limit only; stops don't trigger · premarket 4:00–9:30 ET = 3:00–8:30 CT · leverage needs $2,000 margin equity · check per-stock leverage ($ icon) and Max Shares.</p>\n<h2>Sources (accessed Dec 9 2026)</h2>\n<ul>\n<li>investor.gov, Types of Orders: https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders</li>\n<li>Webull FAQ 10960 Regular and Extended Hours Trading Sessions: https://www.webull.com/help/faq/10960 · FAQ 10953 How do I trade during extended hours?: https://www.webull.com/help/faq/10953 · FAQ 10988 All About Overnight Trading: https://www.webull.com/help/faq/10988-All-about-overnight-trading</li>\n<li>Webull Trading API FAQ (#7 stops regular hours only): https://developer.webull.com/apis/docs/trade-api/faq.md</li>\n<li>Webull UK, What is a Stop Order? (FAQ 1425): https://www.webull-uk.com/help/faq/1425</li>\n<li>Webull PDT change page: https://www.webull.com/pdt-info · Webull FAQ 10954 Day Trading Rules (older text): https://www.webull.com/help/faq/10954</li>\n<li>Webull FAQ 10950 General Margin Questions: https://www.webull.com/help/faq/10950 · FAQ 1117 Margin Buying Power: https://www.webull.com/help/faq/1117-Margin-Buying-Power · FAQ 559 Margin Maintenance Requirements: https://www.webull.com/help/faq/559 · FAQ 11160 Buying Power (cash, settlement, GFV): https://www.webull.com/help/faq/11160-Buying-Power</li>\n<li>FINRA, Understanding the New Intraday Margin Requirements: https://www.finra.org/investors/insights/intraday-margin-requirements · FINRA Regulatory Notice 26-10: https://www.finra.org/rules-guidance/notices/26-10</li>\n<li>Data: Massive SIP NBBO quotes &amp; trades (CRE/FRSX Dec 8, QXL Dec 3 2026) via the bot's read-only data module → <code>data/ticks_l2.json</code>; bot log/profiles (read-only).</li>\n<li>Study: /workspace/ross_study (pp. 9141, 9727, 9911–9951, 10252, 10258; F75, F91, F129, F131, F152, F165, F227, F235).</li>\n</ul>",
+   "keyHtml": "<h1>L02 video quiz and practice: answer key (separate; attempt first)</h1>\n<p>Q1 B: $3.52, the ask (400 shares available covers 100). LAST $3.53 is history.</p>\n<p>Q2 C: 8¢ ÷ 10¢ = 80% of planned risk is gone if you had to exit at the bid.</p>\n<p>Q3 B: 300 fill at $5.00; next seller $5.04 is above the $5.02 cap, so 300 rest unfilled (partial fill).</p>\n<p>Q4 C: Nothing. 7:15 CT = 8:15 ET = pre-market; Webull docs: stops work only in regular hours / won't trigger in extended hours. Sell yourself with a limit below the bid.</p>\n<p>Q5 B: No. Leverage needs ≥ $2,000 margin equity (FINRA; Webull FAQ 10950). Below that you buy with your own cash.</p>\n<p>Drill (in video): $5.02 bid at stop + 3 s → 7¢/share worse (≈ ¼ of the 30¢ risk).</p>\n<p>G1: risk/share = $4.14 − $4.00 = 14¢; spread 4¢ → 4 ÷ 14 = 29% (over the ¼ guideline → fewer shares/wider stop or skip).</p>\n<p>G2: 300 @ $2.50 + 200 @ $2.52 = 500 filled; avg = ($750 + $504) ÷ 500 = $2.508; 100 rest unfilled at $2.53.</p>\n<p>I1: bid at +10 s = $4.97 → ($5.39 − $4.97) × 41 = $17.22 vs planned $12.30 (+40%), before costs.</p>\n<p>I2: 7:05 CT = 8:05 ET, pre-market; Webull: limit orders only (extended hours on); stop would NOT trigger.</p>\n<p>I3: Yes, a Good Faith Violation: the 9:00 buy used unsettled proceeds of the 8:10 sale (settle next business day), and you sold it before those funds settled.</p>\n<p>I4: A: up to $8,000 (4×); B: 1/1 means 100% requirement, so ≈ $2,000 (margin excess × 1). The ticket's Max Shares is the authority.</p>\n<p>I5 rubric: 5 items recorded with exact screen labels (2 pts each): account type; Day Trades Left present/absent; leverage status vs $2,000; settlement/GFV status (cash) or Intraday/Overnight BP (margin); one stock's $-icon leverage and ticket Max Shares. 8+/10 = pass.</p>\n<p>Critical errors before L03: treating LAST as fill price; assuming stops protect premarket; assuming buying power applies equally to every stock.</p>"
+  },
+  {
+   "n": 3,
+   "status": "ready",
+   "title": "Who Is on the Other Side of Your Order?",
+   "short": "Who Is on the Other Side of Your Order?",
+   "unitCode": "A2",
+   "unit": "Trading foundations",
+   "duration": "8:39",
+   "video": "videos/lesson03.mp4",
+   "poster": "assets/img/lesson03_poster.jpg",
+   "thumb": "assets/img/lesson03_thumb.jpg",
+   "seconds": 518.5,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 46.4,
+     "label": "PART 1",
+     "title": "Stock, ETF, index"
+    },
+    {
+     "t": 76.3,
+     "label": "PART 2",
+     "title": "The path of your order"
+    },
+    {
+     "t": 122.1,
+     "label": "PART 3",
+     "title": "Where CRE really traded"
+    },
+    {
+     "t": 166.6,
+     "label": "PART 4",
+     "title": "The sub-penny clue"
+    },
+    {
+     "t": 205.4,
+     "label": "PART 5",
+     "title": "Market makers & payment for order flow"
+    },
+    {
+     "t": 245.3,
+     "label": "PART 6",
+     "title": "Where Webull sends orders"
+    },
+    {
+     "t": 294.5,
+     "label": "DRILL",
+     "title": "Decide before the reveal"
+    },
+    {
+     "t": 329.2,
+     "label": "PART 7",
+     "title": "What you can do"
+    },
+    {
+     "t": 360.8,
+     "label": "PART 8",
+     "title": "Four mistakes to catch"
+    },
+    {
+     "t": 382.4,
+     "label": "RECAP",
+     "title": "The other side"
+    },
+    {
+     "t": 406.5,
+     "label": "QUIZ",
+     "title": "Five questions"
+    }
+   ],
+   "videoAbout": "Real CRE time and sales by venue, the order-routing path, sub-penny prints, market makers, and Webull's Rule 606 routing report.",
+   "learn": [
+    "Trace an order from your app to where it fills.",
+    "Tell an exchange, a dark pool and a wholesaler apart.",
+    "Explain payment for order flow and where Webull discloses it."
+   ],
+   "takeaways": [
+    "Your broker decides where your order goes. Your app doesn't connect to the market directly.",
+    "On CRE, Dec 8, 6:00–8:30 AM CT, 61.1% of 13.2M shares traded off-exchange.",
+    "Rule 612 bans sub-penny quotes on exchanges for stocks of $1 or more, so a sub-penny print is a strong clue the trade happened off-exchange.",
+    "In payment for order flow, the market maker pays your broker for your orders.",
+    "Under Rule 606(b) you can ask your broker where your orders went over the last six months."
+   ],
+   "extras": [],
+   "quiz": [
+    {
+     "q": "Can you buy the S&P 500 index itself?",
+     "opts": [
+      "Yes, on any exchange",
+      "No: buy a fund (e.g. an ETF) that tracks it",
+      "Only in a margin account"
+     ],
+     "ans": 1,
+     "why": "An index is a measurement. You buy a fund that tracks it."
+    },
+    {
+     "q": "A $3.50 stock prints at $3.4978. Where did that trade most likely happen?",
+     "opts": [
+      "On Nasdaq's displayed quote",
+      "Off-exchange, reported to a FINRA TRF",
+      "It must be an error"
+     ],
+     "ans": 1,
+     "why": "SEC Rule 612 bars sub-penny quotes on exchanges for stocks of $1 or more. 98% of CRE's sub-penny prints were off-exchange."
+    },
+    {
+     "q": "In payment for order flow, who pays whom?",
+     "opts": [
+      "The market maker pays the broker",
+      "The broker pays the market maker",
+      "You pay the exchange"
+     ],
+     "ans": 0,
+     "why": "The market maker pays your broker for routing orders to it."
+    },
+    {
+     "q": "CRE, Dec 8, 6:00–8:30 AM CT: what share of volume traded off-exchange?",
+     "opts": [
+      "About 5%",
+      "About 25%",
+      "About 61%"
+     ],
+     "ans": 2,
+     "why": "61.1% of 13.2M shares were reported to FINRA trade reporting facilities."
+    },
+    {
+     "q": "You want to know where Webull sent YOUR orders. What can you ask for?",
+     "opts": [
+      "Nothing: it's secret",
+      "A Rule 606(b) report (last 6 months)",
+      "Your 1099 tax form"
+     ],
+     "ans": 1,
+     "why": "Under Rule 606(b), a broker must tell you on request where your orders went over the past six months."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L03 (Dept A2): Stocks, ETFs, indexes, exchanges, brokers, market makers: who is on the other side of your order</h1>\n<p>Video: <code>/workspace/stock_school/Lesson03_Who_Is_on_the_Other_Side.mp4</code> (captions burned in; SRT alongside). Labels: <strong>V</strong> verified from cited source/raw data · <strong>I</strong> inference · <strong>UNVERIFIED</strong>. Times ET with CT. Bot fills are SIMULATED and never appear on the public tape.</p>\n<h2>1. Capability</h2>\n<p>Trace the path of an order from your app to an execution venue; tell an exchange, an ATS/dark pool and a wholesaler apart; read venue clues on time &amp; sales (TRF prints, sub-penny prices); explain payment for order flow and where Webull discloses it; and know you can request your own routing report.</p>\n<h2>2. Prerequisites and connection</h2>\n<p>L01 (three numbers), L02 (bid/ask/spread, fills). This lesson explains <em>who</em> filled you. Next in map order: A3 (long/short, realized/unrealized P&amp;L, equity, buying power), then B2 (Level 2, time &amp; sales).</p>\n<h2>3. Explanation</h2>\n<ul>\n<li><strong>Stock</strong> = ownership share in one company. <strong>ETF</strong> = a fund holding many investments whose shares trade on an exchange like a stock. <strong>Index</strong> = a measurement of a group of securities; you can't buy it directly, you buy a fund that tracks it (V: investor.gov glossary: ETF, Market Index, Index Fund).</li>\n<li><strong>Routing:</strong> your app sends the order to your broker, which decides where to send it; you don't connect to the market directly (V: investor.gov \"Executing an Order\"; FINRA \"Where Do Stocks Trade?\").</li>\n<li><strong>Venues</strong> (V: FINRA): <em>exchanges</em> (registered, SROs, \"lit\": public quotes); <em>ATSs</em> (match multiple buyers and sellers, not exchanges; \"dark pools\" are ATSs without public quotes); <em>wholesalers</em> (broker-dealers acting as market makers for other brokers' orders, executing or re-routing them); single-dealer platforms. All trades are reported; listed-stock off-exchange trades go to a <strong>FINRA Trade Reporting Facility (TRF)</strong> and appear on the consolidated tape.</li>\n<li><strong>Market maker:</strong> a firm that stands ready to buy or sell at publicly quoted prices (V: investor.gov). It aims to earn the spread (I). In fast news spikes, market makers widen or pull quotes (I; consistent with QXL's 66¢ NBBO in L02).</li>\n<li><strong>Payment for order flow (PFOF):</strong> some market makers pay brokers for routing orders to them (V: investor.gov). Brokers still owe <strong>best execution</strong> and must consider price improvement (V: investor.gov). <strong>Price improvement</strong> = an execution better than the current quote; an opportunity, not a guarantee (V).</li>\n<li><strong>Sub-penny rule:</strong> SEC Rule 612 (17 CFR 242.612) bars exchanges, ATSs, brokers and vendors from displaying or accepting quotes/orders in increments below the minimum (generally $0.01; $0.005 for some tight-spread stocks) for prices ≥ $1.00 (V). Off-exchange executions can still print at sub-penny prices (V: data below shows it).</li>\n<li><strong>Your rights:</strong> Rule 606(a) quarterly public routing report; <strong>Rule 606(b)</strong>: on request, the venues your orders were routed to in the prior six months, directed vs non-directed, and execution times (V: Webull Rule 606/607 disclosure PDF).</li>\n</ul>\n<h2>4. Worked example (real data): CRE, Dec 8 2026 (Massive SIP trades with exchange and TRF ids, V)</h2>\n<ul>\n<li>07:52:18.285 ET (6:52:18.285 CT): <strong>26</strong> real prints in one millisecond: NYSE Arca 9, FINRA TRF 7, Cboe EDGX 7, Nasdaq 2, Members Exchange 1. TRF prints included sub-penny prices $3.4978 (1,100 sh) and $3.4979 (700, 200 sh).</li>\n<li>07:00–09:30 ET (6:00–8:30 CT): 119,468 trades, 13.16M shares, 17 reporting venues. Share of volume: <strong>off-exchange (FINRA TRF) 61.1%</strong>, NYSE Arca 17.5%, Cboe EDGX 11.5%, Members Exchange 3.1%, Nasdaq 2.2%, Cboe BZX 1.7%, MIAX Pearl 1.3%, Cboe EDGA 0.5%.</li>\n<li>09:30–11:00 ET: 63.4% off-exchange. QXL news window (Dec 3, 07:47:30–07:49:30 ET): 43.2% off-exchange, 13 venues.</li>\n<li>Sub-penny: CRE 07:00–09:30 ET 31,894 sub-penny prints, 31,262 (98.0%) off-exchange. Odd lots (&lt;100 sh) were 67.2% of CRE's pre-open trades.</li>\n</ul>\n<h2>5. Counterexample and limits</h2>\n<ul>\n<li>QXL's $4.66 one-print high (07:48:22.480 ET, 732 sh) printed on <strong>Nasdaq</strong>, a lit exchange, condition Form T (extended hours), no TRF id (V). Outliers are not only \"dark\"; thin premarket books can be swept on exchanges (I).</li>\n<li>A few exchange prints are sub-penny too (632 of 31,894 in CRE's pre-open), e.g., midpoint executions (I), so sub-penny is a strong clue, not proof.</li>\n<li>We can't see which broker or customer was on the other side of any print; the tape shows venue, price, size, time, conditions only.</li>\n</ul>\n<h2>6. Webull's routing disclosure (primary source)</h2>\n<p>Webull Financial LLC Q3 2026 Rule 606 report (generated Oct 23 2026; public.s3.com/rule606/webull, V). September 2026, stocks outside the S&amp;P 500: non-directed orders = market 12.12%, marketable limit 21.30%, non-marketable limit 56.12%. Venues (% of non-directed orders / % of market orders): Citadel Securities 28.31 / 42.95; Hudson River Trading 25.65 / 35.54; Virtu Americas 23.45 / 16.02; Cboe EDGX 10.79 / 0.00; MEMX 7.09 / 0.00. Material aspects: wholesalers pay Webull <strong>13% of the NBBO spread</strong> for market/marketable-limit orders in regular hours; up to <strong>$0.0035/sh</strong> for non-marketable limits ≥ $1; up to <strong>$0.0026/sh</strong> for market/marketable-limit orders ≥ $1 in extended hours; \"Webull does not receive payment for orders executed between 8:00 p.m. and 4:00 a.m. ET\" (stated in the Virtu section). Same rate for all market makers per flow type (V). Example (I, arithmetic): 178 sh × $0.0026 = $0.46; 178 × 13% × $0.02 = $0.46.</p>\n<h2>7. Common mistakes and detection</h2>\n<ol>\n<li>\"My app connects me to Nasdaq\": check the 606 report: most of your orders go to wholesalers. 2. \"I bought the S&amp;P 500\": you bought a fund; check the ticker's fund name. 3. Treating every print as a price you could have traded: look for TRF/sub-penny. 4. \"Zero commission = zero cost\": spread, price improvement (or lack), and PFOF are still part of the economics.</li>\n</ol>\n<h2>8. Guided practice</h2>\n<p>G1. Classify: (a) $2.7787 × 300 TRF; (b) $2.81 × 100 NYSE Arca; (c) $4.66 × 732 Nasdaq. Which are lit-exchange prints? Which most likely came from a wholesaler or ATS? <em>Hint: TRF id and sub-penny.</em>\nG2. Using the Q3 2026 report: what share of Webull market orders in non-S&amp;P 500 stocks went to Citadel, HRT and Virtu combined in September 2026?</p>\n<h2>Independent practice</h2>\n<p>I1. In one or two sentences each, define exchange, ATS, dark pool, wholesaler, TRF.\nI2. You buy 500 shares at a $5.00 ask, and a wholesaler fills you at $4.9985. How much price improvement did you get in dollars? Under Webull's regular-hours terms, if the NBBO spread was 2¢, about how much PFOF would Webull receive?\nI3. Write the request you would send Webull support asking for your Rule 606(b) report (don't send it; draft only).</p>\n<h2>9. Assessment</h2>\n<p>Video quiz Q1–Q5; answers in <code>L03_quiz_answer_key.md</code>. Mastery 5/5 with reasons.</p>\n<h2>10. Remediation</h2>\n<p>Missed venues → redraw the routing chain from memory. Missed sub-penny → re-read §3 Rule 612 and §5 limits. Missed PFOF → re-read §6 and redo I2.</p>\n<h2>11. Reference sheet</h2>\n<p>Stock = company · ETF = fund that trades like a stock · index = measurement · broker routes → exchange (lit) / ATS (dark pool if no quotes) / wholesaler (market maker) · off-exchange trades reported via FINRA TRF · Rule 612: no sub-penny quotes ≥ $1 · PFOF: market maker pays broker; disclosed in 606 · Rule 606(b): your own routing, last 6 months.</p>\n<h2>Sources (accessed Dec 9 2026)</h2>\n<ul>\n<li>FINRA, Where Do Stocks Trade? (Sep 28 2023; updated Jul 17 2024): https://www.finra.org/investors/insights/where-do-stocks-trade</li>\n<li>investor.gov, Executing an Order: https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/executing-order</li>\n<li>investor.gov glossary: Market Makers https://www.investor.gov/introduction-investing/investing-basics/glossary/market-makers · ETF https://www.investor.gov/introduction-investing/investing-basics/glossary/exchange-traded-fund-etf · Market Index https://www.investor.gov/introduction-investing/investing-basics/glossary/market-index · Index Fund https://www.investor.gov/introduction-investing/investing-basics/glossary/index-fund</li>\n<li>17 CFR 242.612 (Rule 612), via Cornell LII: https://www.law.cornell.edu/cfr/text/17/242.612</li>\n<li>Webull, Disclosure of Payment for Order Flow and Order Routing Information (Rule 606 and 607): https://pic.webull.com/PDFs/Disclosure%20of%20Payment%20for%20Order%20flow%20and%20Order%20Routing%20Information%20(Rule%20606%20and%20607).pdf</li>\n<li>Webull Q3 2026 Rule 606 report: https://public.s3.com/rule606/webull/289063_606_NMS_2026_Q3_WBUL.zip</li>\n<li>Data: Massive SIP trades + reference exchanges/conditions via bot (read-only) → <code>data/ticks_l3.json</code>.</li>\n</ul>",
+   "keyHtml": "<h1>L03 video quiz and practice: answer key (separate; attempt first)</h1>\n<p>Q1 B: No; an index is a measurement. Buy a fund (e.g., an ETF) that tracks it.</p>\n<p>Q2 B: Off-exchange, reported to a FINRA TRF. Rule 612 bars sub-penny quotes ≥ $1 on exchanges; 98% of CRE's sub-penny prints were off-exchange.</p>\n<p>Q3 A: The market maker pays the broker for routing orders to it.</p>\n<p>Q4 C: About 61% (61.1% of 13.16M shares, 7:00–9:30 ET).</p>\n<p>Q5 B: A Rule 606(b) report: venues for your orders over the prior six months.</p>\n<p>Drill: A, Nasdaq (lit exchange), 732 sh, Form T/extended hours.</p>\n<p>G1: (b) and (c) are lit-exchange prints; (a) TRF + sub-penny → most likely wholesaler/ATS.</p>\n<p>G2: 42.95 + 35.54 + 16.02 = 94.51% of market orders.</p>\n<p>I2: improvement = 500 × ($5.00 − $4.9985) = $0.75. PFOF ≈ 500 × 13% × $0.02 = $1.30 (regular hours; the report states the rate, not per-trade receipts).</p>\n<p>I3 rubric: names account (no account number in shared docs), cites Rule 606(b), asks for venues, directed vs non-directed, and execution times for the prior six months. Draft only.</p>"
+  },
+  {
+   "n": 4,
+   "status": "ready",
+   "title": "Long & Short, P&L, Equity & Buying Power",
+   "short": "Long & Short, P&L, Equity & Buying Power",
+   "unitCode": "A3",
+   "unit": "Trading foundations",
+   "duration": "13:44",
+   "video": "videos/lesson04.mp4",
+   "poster": "assets/img/lesson04_poster.jpg",
+   "thumb": "assets/img/lesson04_thumb.jpg",
+   "seconds": 824.2,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 36.1,
+     "label": "PART 1",
+     "title": "Long and short"
+    },
+    {
+     "t": 81.5,
+     "label": "PART 2",
+     "title": "A short, on real quotes"
+    },
+    {
+     "t": 138.5,
+     "label": "PART 3",
+     "title": "What shorting requires"
+    },
+    {
+     "t": 188.6,
+     "label": "PART 4",
+     "title": "Investing vs trading"
+    },
+    {
+     "t": 239.8,
+     "label": "PART 5",
+     "title": "Unrealized vs realized"
+    },
+    {
+     "t": 317.8,
+     "label": "PART 6",
+     "title": "A whole morning of P&L"
+    },
+    {
+     "t": 379.4,
+     "label": "PART 7",
+     "title": "Account equity"
+    },
+    {
+     "t": 437.6,
+     "label": "PART 8",
+     "title": "Leverage cuts both ways"
+    },
+    {
+     "t": 477.8,
+     "label": "PART 9",
+     "title": "Buying power"
+    },
+    {
+     "t": 549.9,
+     "label": "PART 10",
+     "title": "Same trades, different account"
+    },
+    {
+     "t": 596.3,
+     "label": "DRILL",
+     "title": "Decide before the reveal"
+    },
+    {
+     "t": 646.9,
+     "label": "PART 11",
+     "title": "Five mistakes to catch"
+    },
+    {
+     "t": 673.5,
+     "label": "RECAP",
+     "title": "The money words"
+    },
+    {
+     "t": 697.1,
+     "label": "QUIZ",
+     "title": "Five questions"
+    }
+   ],
+   "videoAbout": "A live replay of the bot's real CRE trade showing unrealized vs realized P&L, a hypothetical QXL short on real quotes, the bot's Dec 8 equity marked every minute, buying power, a leverage example, a drill and a 5-question quiz.",
+   "learn": [
+    "Compute long and short P&L.",
+    "Tell unrealized (open) P&L from realized P&L, and gross from net.",
+    "Explain what buying power and equity are, and what they aren't."
+   ],
+   "takeaways": [
+    "Open P&L is only a mark. It becomes real when you close. The bot's CRE trade showed +$71.20 at one print and was booked at +$30.72 after fees.",
+    "Long P&L = (exit − entry) × shares. Short P&L = (entry − exit) × shares, and a short's loss has no ceiling.",
+    "Webull gives no leverage below $2,000 of margin equity, so at about $985 you trade your own cash.",
+    "Leverage multiplies the % move: $2,000 buying $8,000 of stock loses 40% of the account on a 10% drop.",
+    "The same five trades gave +$6.86, −$1,241.69 or −$23.18 depending on size. Size, not the trades, made the difference."
+   ],
+   "extras": [],
+   "quiz": [
+    {
+     "q": "You short 100 shares at $5.00 and buy them back at $5.40. What is your P&L before fees?",
+     "opts": [
+      "+$40",
+      "−$40",
+      "−$540"
+     ],
+     "ans": 1,
+     "why": "Short P&L = (entry − exit) × shares = ($5.00 − $5.40) × 100 = −$40."
+    },
+    {
+     "q": "You're long 178 shares at $3.52 and the last price is $3.80. What does Webull show as Open P&L?",
+     "opts": [
+      "+$49.84",
+      "+$676.40",
+      "$0 until you sell"
+     ],
+     "ans": 0,
+     "why": "($3.80 − $3.52) × 178 = +$49.84. It's a mark: you'd actually sell at the bid."
+    },
+    {
+     "q": "Which number changes only when a trade closes?",
+     "opts": [
+      "Unrealized P&L",
+      "Realized P&L",
+      "Account equity"
+     ],
+     "ans": 1,
+     "why": "Realized P&L steps at each close. Unrealized P&L and equity move with every price change."
+    },
+    {
+     "q": "Your Webull margin equity is $1,500. What is your intraday buying power?",
+     "opts": [
+      "4× = $6,000",
+      "2× = $3,000",
+      "No leverage: about your cash"
+     ],
+     "ans": 2,
+     "why": "Webull needs $2,000 of margin equity before it gives any leverage (FAQ 10950, 1117)."
+    },
+    {
+     "q": "$2,000 of equity buys $8,000 of stock. The stock falls 10%. How much of the account is lost?",
+     "opts": [
+      "10%",
+      "40%",
+      "4%"
+     ],
+     "ans": 1,
+     "why": "$8,000 × 10% = $800, which is 40% of $2,000. Leverage multiplies the % move."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L04 (Dept A3): Long and short, investing vs trading, realized vs unrealized P&amp;L, account equity, buying power</h1>\n<p>Video: <code>/workspace/stock_school/Lesson04_Long_Short_PnL_Equity_Buying_Power.mp4</code> (captions burned in; SRT alongside). Labels: <strong>V</strong> verified from cited source/raw data · <strong>I</strong> inference · <strong>EXAMPLE</strong> made-up numbers · <strong>UNVERIFIED</strong>. Times ET with CT. Bot fills are SIMULATED (paper) and never appear on the public tape.</p>\n<h2>1. Capability</h2>\n<p>Compute long and short P&L; tell unrealized (open) P&amp;L from realized P&amp;L, gross from net; compute account equity in a cash account and in a margin account at any moment (realized + unrealized); explain what buying power is and is not; size a trade from risk and name buying power as the ceiling; explain why the same trades give different P&amp;L at different sizes.</p>\n<h2>2. Prerequisites and connection</h2>\n<p>L01 (position value vs planned risk), L02 (you buy at the ask, sell at the bid; Webull's $2,000 margin minimum), L03 (venues). Next in map order: <strong>B2</strong> (Level 1 vs Level 2, order book, time &amp; sales, hidden liquidity), then B3. C1 (cash vs margin, settlement) builds on this lesson.</p>\n<h2>3. Explanation</h2>\n<ul>\n<li><strong>Long:</strong> buy first, sell later. P&amp;L = (exit − entry) × shares. Worst case: the stock goes to $0 and you lose what you paid (V: SEC Investor Bulletin \"An Introduction to Short Sales\").</li>\n<li><strong>Short:</strong> borrow shares, sell them now, buy them back later to return them. P&amp;L = (entry − exit) × shares. \"Shorting a stock leaves an investor open to the possibility of unlimited losses, since a stock can theoretically keep rising indefinitely\" (V: same bulletin; SEC \"Key Points About Regulation SHO\"). Brokers must have borrowed, arranged to borrow, or have reasonable grounds to believe the shares can be borrowed (V: 17 CFR 242.203(b)).</li>\n<li><strong>Shorting on Webull</strong> (V: Webull FAQ 253): margin account; margin equity ≥ $2,000 (excludes options and pending deposits); stock must be shortable (blue down-arrow icon); maintenance requirement with a $5/share minimum. Hard-to-borrow (V: FAQ 505): daily borrow fee; the lender can recall shares and the clearing firm (Apex) may close the short at the current market price; you owe dividends to the lender.</li>\n<li><strong>SEC Rule 201 (short-sale circuit breaker):</strong> if a stock falls ≥ 10% from the prior day's close, short sales may not be executed or displayed at or below the current national best bid for the rest of that day and the next trading day (V: 17 CFR 242.201; SEC Rule 201 FAQ).</li>\n<li><strong>For this learner:</strong> real account ≈ $985 &lt; $2,000 → no margin, no shorting on Webull. Ross's IPO course slide lists shorts among what beginners should avoid (V: ross_study FINAL_SUMMARY line 109). Our bot's engine only opens long positions (V: rossbot/engine.py read-only).</li>\n<li><strong>Investing vs trading:</strong> an investor holds part of a business for months or years (I: general definition); a day trader holds for seconds or minutes. investor.gov: day trading \"is extremely risky and can result in substantial financial losses in a very short period of time\" (V: investor.gov glossary \"Day Trading\"). Our bot enters until and flattens at 11:00 ET (10:00 CT) (V: profiles.json session).</li>\n<li><strong>Unrealized (Open) P&amp;L:</strong> Webull: \"(Last Price − Average Cost Basis) × Number of shares\"; it can differ from the price you'd actually get in fast or thin markets (V: Webull FAQ 10691). For a short: (entry − last) × shares (V: Webull SG FAQ 1508). You sell at the bid, so a mark at the last price overstates what you'd get (I, from L02).</li>\n<li><strong>Realized P&amp;L:</strong> fixed when the position closes. Net = gross − fees. The bot models $0.0035/share each way (V: profiles.json base.orders.commission_per_share; a model, not Webull's price list; Webull advertises $0 commission on US stocks with regulatory fees on sells — check your own confirmations).</li>\n<li><strong>Webull Day's P&amp;L:</strong> \"Today's Sell Value − Today's Purchase Value + Current Market Value − Previous Close Market Value − Today's Transfers\"; open and close same day → Day's P&amp;L = realized P&L; bought today and still held → Day's P&amp;L = Open P&amp;L (V: FAQ 10691).</li>\n<li><strong>Account equity:</strong> cash account: cash + market value of positions (I: standard definition). Margin account: \"the value of your securities less how much you owe to your brokerage firm\" (V: investor.gov \"Understanding Margin Accounts\"). FINRA: maintenance generally ≥ 25% of long market value; house rules can be higher; a firm isn't required to notify you before selling to meet a call (V: FINRA \"Margin Calls\", \"Investing with Borrowed Funds\").</li>\n<li><strong>Buying power:</strong> the most your broker lets you buy now. Webull margin ≥ $2,000: intraday BP = 4 × margin excess; overnight 2 × lesser of SMA / margin excess; open orders reserve BP; per-stock requirements can be higher (V: FAQ 1117, 10950; covered in L02). Below $2,000: no leverage (V: FAQ 10950). Ross's QXL ticket: per-symbol leverage 1/1 capped him at 972 shares with ≈ $22.6K BP (V: study p. 9141).</li>\n</ul>\n<h2>4. Worked example (real data): the bot's CRE trade, Dec 8 2026 (ross_match, $1,000 paper; fills SIMULATED)</h2>\n<ul>\n<li>Entry: buy-stop over $3.50, filled 178 sh @ $3.52 on the 07:52 ET bar (6:52 CT); stop $3.45 (V: ledger). Size = risk $12.50 (quarter of $50) ÷ $0.07 = 178 (V).</li>\n<li>Open P&amp;L at each 1-min close (Massive bars, V): 07:53 ET (6:53 CT) $3.49 → <strong>−$5.34</strong>; 07:58 ET (6:58 CT) high $3.92 → <strong>+$71.20</strong> at that single high; close $3.8003 → <strong>+$49.89</strong>; 08:00 ET close $3.63 → +$19.58.</li>\n<li>Exit: decreasing-volume rule, 08:01 ET bar (7:01 CT) @ $3.6996. Gross (3.6996 − 3.52) × 178 = <strong>+$31.97</strong>; fees 2 × 178 × $0.0035 = <strong>$1.25</strong>; net <strong>+$30.72</strong> (2.47R) (V: ledger, recomputed).</li>\n<li>Peak mark +$71.20 vs realized +$30.72: unrealized profit is a mark, not money.</li>\n</ul>\n<h2>5. The whole morning (real; ross_match Dec 8)</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>#</th>\n<th>Trade (ET entry–exit)</th>\n<th>Shares @ entry → exit</th>\n<th>Net P&amp;L</th>\n<th>Fees</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>CRE 07:21–07:33</td>\n<td>65 @ 3.70 → 3.5879</td>\n<td>−$7.74</td>\n<td>$0.46</td>\n</tr>\n<tr>\n<td>2</td>\n<td>FRSX 07:48–07:51</td>\n<td>41 @ 5.39 → 5.0747 (stop)</td>\n<td>−$13.21</td>\n<td>$0.29</td>\n</tr>\n<tr>\n<td>3</td>\n<td>CRE 07:52–08:01</td>\n<td>178 @ 3.52 → 3.6996</td>\n<td>+$30.72</td>\n<td>$1.25</td>\n</tr>\n<tr>\n<td>4</td>\n<td>CRE 08:22–08:27</td>\n<td>113 @ 3.65 → 3.6107</td>\n<td>−$5.23</td>\n<td>$0.79</td>\n</tr>\n<tr>\n<td>5</td>\n<td>CRE 08:42–08:47</td>\n<td>73 @ 3.67 → 3.7088</td>\n<td>+$2.32</td>\n<td>$0.51</td>\n</tr>\n</tbody>\n</table></div>\n<p>Realized day <strong>+$6.86</strong>, 2 W / 3 L. Equity marked at each 1-min close (start $1,000 + realized + unrealized): low <strong>$973.71</strong> at 07:53 ET (6:53 CT), high <strong>$1,028.94</strong> at 07:58 ET (6:58 CT), both during trade 3 (V, computed from ledger + bars; <code>src/data_l4.py</code> → <code>data/l4.json</code>).</p>\n<ul>\n<li>Buying power in this profile (V: profiles.json base.account): $1,000 × 6, but 1× under $5 → CRE @ $3.52: BP $1,000, used $626.56 (62.7%); FRSX @ $5.39: BP $6,000, used $220.99 (3.7%). Risk, not BP, set both sizes: min(12.50 ÷ 0.07 = 178, 1000 ÷ 3.52 = 284) = 178.</li>\n<li>Holding instead of trading (hindsight, I): CRE's 10:59 ET (9:59 CT) close was $3.2801 → 178 × (3.28 − 3.52) ≈ <strong>−$42.70</strong> before fees.</li>\n</ul>\n<h2>6. Same trades, different sizing</h2>\n<ul>\n<li>ross_match ($1,000; risk ≈ $12.50/trade): <strong>+$6.86</strong> (V).</li>\n<li>ross_match_25k5 ($25,000; risk up to ≈ $1,250/trade), same entries/exits from the bot log: −$738.49, −$1,275.43, +$703.20, −$55.02, +$124.05 = <strong>−$1,241.69</strong> (V: logs/2026-12-08.log).</li>\n<li>ILLUSTRATION (computed by hand, not a bot result): ross_match_allmorning_20k's rules ($500 positions while the day's realized P&amp;L ≤ $0, $1,000 once it's &gt; $0, $200 risk cap, $0.0035/sh) applied to the same five fills: 135, 92, 142, 136, 136 sh → −$16.08, −$29.65, +$24.51, −$6.29, +$4.33 = <strong>−$23.18</strong>. The day was never green, so it never sized up. That profile's real paper test starts Dec 9 (STU-52) and may take different trades (no 30-min idle stop).</li>\n</ul>\n<h2>7. Counterexample (hypothetical short on real quotes): QXL, Dec 3 2026 (Massive SIP NBBO, V)</h2>\n<ul>\n<li>07:47:49.137 ET (6:47:49 CT): NBBO $2.36 × $2.43. HYPOTHETICAL short 100 @ bid $2.36 → proceeds $236.</li>\n<li>07:48:22.358 ET: NBBO $4.27 × <strong>$4.66</strong> → cost to cover $466 → unrealized <strong>−$230</strong> (−97% of proceeds) in 33 s.</li>\n<li>07:49:29.879 ET: NBBO $2.00 × $2.10 → +$26 if still short. Borrow availability, SSR status and fills were NOT checked; illustration only.</li>\n</ul>\n<h2>8. Leverage EXAMPLE (not real data)</h2>\n<p>$2,000 equity, 4× intraday BP → buy 1,000 sh × $8.00 = $8,000 (owe $6,000). −10% → $7,200 − $6,000 = $1,200 equity (−40%). −25% → $6,000 − $6,000 = $0 (−100%). Rule of thumb (I): with L× leverage, a move of x% changes equity by about L·x%.</p>\n<h2>9. Common mistakes and detection</h2>\n<ol>\n<li>Counting unrealized profit as money made → check: is the position closed? 2. Treating buying power as account size → size from risk; read Max Shares. 3. Leaving fees out of realized P&amp;L → reconcile to the trade confirmation. 4. Thinking a short's worst case is like a long's → no ceiling on price. 5. Reading Day's P&amp;L as a trade's P&amp;L for an overnight hold → Day's P&amp;L is measured from the previous close.</li>\n</ol>\n<h2>10. Guided practice</h2>\n<p>G1. Long 250 sh at $4.10; last $4.26, bid $4.24. Open P&amp;L by Webull's formula? What would you get selling 250 at the bid (before fees)? <em>Hint: two different prices.</em>\nG2. Start $1,000. Closed trades −$12.30 and +$18.40. Now long 120 sh at $5.20, last $5.05. Equity?</p>\n<h2>Independent practice</h2>\n<p>I1. Short 200 sh at $3.00; buy back 200 at $2.82; borrow fee $0.40; fees $0.50. Gross and net P&amp;L?\nI2. Cash account, $985 cash. Buy 150 sh at $4.00. Cash, market value, equity at $4.00 and at $3.70?\nI3. Margin equity $2,500, intraday BP $10,000. Stock A allows 4×; Stock B is 1/1. Entry $6.00, stop $5.85, risk budget $30. Shares in each? Which constraint binds?\nI4. In two sentences: why did ross_match_25k5 lose $1,241.69 on the same trades that made ross_match $6.86?</p>\n<h2>11. Assessment</h2>\n<p>Video quiz Q1–Q5 (answers in <code>L04_quiz_answer_key.md</code>) + drill. Mastery: 5/5 with reasons, and G2/I2 to the cent.</p>\n<h2>12. Remediation</h2>\n<p>Missed short math → redo §3 formulas with I1. Missed equity → redo the drill and G2 by writing cash / positions / owed as three lines. Missed buying power → re-read §5 BP bullet and L02's five-point check, then I3.</p>\n<h2>13. Reference sheet</h2>\n<p>Long P&amp;L = (exit − entry) × sh · Short P&amp;L = (entry − exit) × sh, no ceiling on loss · Open P&amp;L = (last − avg cost) × sh (a mark) · Realized = closed, net of fees · Equity (cash acct) = cash + market value · Equity (margin) = securities − owed · Webull: shorting &amp; leverage need margin + $2,000 · BP = a ceiling, risk sets size · Rule 201: −10% → no short sales at/below the bid, today + tomorrow.</p>\n<h2>Sources (accessed Dec 9 2026)</h2>\n<ul>\n<li>SEC/investor.gov, Investor Bulletin: An Introduction to Short Sales: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-51</li>\n<li>SEC, Key Points About Regulation SHO: https://www.sec.gov/investor/pubs/regsho.htm · 17 CFR 242.203: https://www.ecfr.gov/current/title-17/section-242.203</li>\n<li>17 CFR 242.201 (Rule 201) via Cornell LII: https://www.law.cornell.edu/cfr/text/17/242.201 · SEC Rule 201 FAQ: https://www.sec.gov/divisions/marketreg/rule201faq.htm</li>\n<li>investor.gov glossary, Day Trading: https://www.investor.gov/introduction-investing/investing-basics/glossary/day-trading</li>\n<li>investor.gov, Investor Bulletin: Understanding Margin Accounts: https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-understanding-margin-accounts</li>\n<li>FINRA, Margin Calls: https://www.finra.org/investors/insights/margin-calls · FINRA, Investing with Borrowed Funds: https://www.finra.org/investors/alerts/investing-borrowed-funds-no-margin-error</li>\n<li>Webull FAQ 10691 Profit and Loss: https://www.webull.com/help/faq/10691-Profit-and-Loss · FAQ 253 Short Selling: https://www.webull.com/help/faq/253-Short-Selling · FAQ 505 Hard-To-Borrow &amp; Reg SHO: https://www.webull.com/help/faq/505-Hard-To-Borrow-Securities-and-Reg-SHO · FAQ 1117 Margin Buying Power: https://www.webull.com/help/faq/1117-Margin-Buying-Power · FAQ 10950: https://www.webull.com/help/faq/10950 · Webull SG FAQ 1508 Open P&amp;L (short formula): https://www.webull.com.sg/help/faq/1508-What-is-Open-Profit-Loss-P-L</li>\n<li>Data: paper bot ledger <code>data/ledger.sqlite</code> + <code>logs/2026-12-08.log</code> + <code>config/profiles.json</code> (read-only; no secrets read) → <code>data/l4.json</code> via <code>src/data_l4.py</code>; Massive 1-min bars <code>data/bars_2026-12-08.json</code>; QXL NBBO <code>data/ticks_l2.json</code>.</li>\n</ul>",
+   "keyHtml": "<h1>L04 quiz, drill and practice answer key</h1>\n<ul>\n<li>Drill: <strong>C, $973.71</strong> = 1,000 − 7.74 − 13.21 = 979.05 realized; + 178 × (3.49 − 3.52) = −5.34 open. (Real low of the bot's marked equity, 07:53 ET / 6:53 CT.)</li>\n<li>Q1 <strong>B, −$40</strong>: short P&amp;L = (5.00 − 5.40) × 100.</li>\n<li>Q2 <strong>A, +$49.84</strong> = (3.80 − 3.52) × 178; a mark, you'd sell at the bid.</li>\n<li>Q3 <strong>B, realized P&amp;L</strong> steps only at a close; unrealized and equity move with price.</li>\n<li>Q4 <strong>C, no leverage</strong>: Webull needs $2,000 margin equity (FAQ 10950/1117).</li>\n<li>Q5 <strong>B, 40%</strong>: $8,000 × 10% = $800 of $2,000.</li>\n<li>G1: Open P&amp;L (4.26 − 4.10) × 250 = +$40.00; selling at the bid (4.24 − 4.10) × 250 = +$35.00.</li>\n<li>G2: 1,000 − 12.30 + 18.40 = 1,006.10; open 120 × (5.05 − 5.20) = −18.00 → equity <strong>$988.10</strong>.</li>\n<li>I1: gross (3.00 − 2.82) × 200 = +$36.00; net 36.00 − 0.40 − 0.50 = <strong>+$35.10</strong>.</li>\n<li>I2: cash 985 − 600 = $385; at $4.00 MV $600, equity $985; at $3.70 MV $555, equity <strong>$940</strong> (unrealized −$45).</li>\n<li>I3: risk shares = 30 ÷ 0.15 = 200 (cost $1,200). A: BP $10,000 → 200 sh, risk binds. B (1/1): BP = equity-based $2,500 → max 416 sh, so 200 sh, risk binds again. (If the risk budget were $90 → 600 sh = $3,600: A fits, B capped at 416 by the 1/1 limit.)</li>\n<li>I4: 25k5 risked up to ≈ 100× more per trade (≈ $1,250 vs $12.50), and its winner was sized much smaller (risk $274) than its losers; P&amp;L scales with size, so the same mixed sequence turned into a large loss. Rubric: mentions size per trade AND the winner/loser size mismatch.</li>\n</ul>"
+  },
+  {
+   "n": 5,
+   "status": "ready",
+   "title": "Level 1, Level 2, the Order Book & Time & Sales",
+   "short": "Level 1, Level 2, the Order Book & Time & Sales",
+   "unitCode": "B2",
+   "unit": "How markets operate",
+   "duration": "13:14",
+   "video": "videos/lesson05.mp4",
+   "poster": "assets/img/lesson05_poster.jpg",
+   "thumb": "assets/img/lesson05_thumb.jpg",
+   "seconds": 794.1,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 47.7,
+     "label": "PART 1",
+     "title": "Level 1: the top of the book"
+    },
+    {
+     "t": 133.2,
+     "label": "PART 2",
+     "title": "Level 2: the order book"
+    },
+    {
+     "t": 180.4,
+     "label": "PART 3",
+     "title": "Queues: who gets filled first"
+    },
+    {
+     "t": 229.9,
+     "label": "PART 4",
+     "title": "Time & sales: the tape"
+    },
+    {
+     "t": 298.1,
+     "label": "PART 5",
+     "title": "Hidden liquidity"
+    },
+    {
+     "t": 363.8,
+     "label": "PART 6",
+     "title": "Walls: eaten or pulled"
+    },
+    {
+     "t": 420.2,
+     "label": "PART 7",
+     "title": "Reading the tape at the top"
+    },
+    {
+     "t": 477.3,
+     "label": "PART 8",
+     "title": "What the book can't tell you"
+    },
+    {
+     "t": 523.2,
+     "label": "PART 9",
+     "title": "Ross, our bot, and you"
+    },
+    {
+     "t": 567.2,
+     "label": "DRILL",
+     "title": "Decide before the reveal"
+    },
+    {
+     "t": 626.5,
+     "label": "PART 10",
+     "title": "Five mistakes to catch"
+    },
+    {
+     "t": 646.9,
+     "label": "RECAP",
+     "title": "What the screen shows"
+    },
+    {
+     "t": 671.2,
+     "label": "QUIZ",
+     "title": "Five questions"
+    }
+   ],
+   "videoAbout": "CRE's real national quotes and every trade replayed tick by tick, Webull's Level 1 and Level 2, queue priority, time and sales colours, hidden and refilling liquidity, a 9,900-share bid wall being filled, the tape at the top of the move, a drill and a 5-question quiz.",
+   "learn": [
+    "Say what Level 1, Level 2 and Time & Sales show, and what they don't.",
+    "Read the colour of a print and how queue priority works.",
+    "Treat big bids and offers as information that can vanish, never a promise."
+   ],
+   "takeaways": [
+    "Webull's free Level 1 is Nasdaq Basic, Nasdaq's own best bid and offer, not the national quote.",
+    "A green print means it traded at the ask. It doesn't say the price is going up.",
+    "At the same price, displayed orders fill by time, not size.",
+    "Displayed size can hide more: 3,204 shares traded at $3.50 while the ask never showed more than 200.",
+    "A big bid is not a floor. CRE's 9,900-share bid was filled, then the price fell 11¢ in 27 seconds."
+   ],
+   "extras": [],
+   "quiz": [
+    {
+     "q": "Webull's free Level 1 quote shows what?",
+     "opts": [
+      "Nasdaq's own best bid and ask",
+      "Up to 50 levels of depth",
+      "The streaming national quote (NBBO)"
+     ],
+     "ans": 0,
+     "why": "Free Level 1 is Nasdaq Basic, Nasdaq's best bid and offer. The streaming NBBO is a separate $9.99/month package; a free NBBO snapshot shows on the order confirmation page (Webull FAQ 126)."
+    },
+    {
+     "q": "On Webull's Time & Sales, a green print means what?",
+     "opts": [
+      "The price just went up",
+      "It traded at the ask",
+      "A big buyer is coming"
+     ],
+     "ans": 1,
+     "why": "Green = traded at the ask. The colour compares the print with the quote; it says nothing about where price goes next."
+    },
+    {
+     "q": "The ask shows 200 shares at $3.50. Over 3,000 shares trade there and the ask doesn't move. Most likely?",
+     "opts": [
+      "The quote feed is broken",
+      "More selling than was displayed (refills or hidden size)",
+      "Buyers cancelled their orders"
+     ],
+     "ans": 1,
+     "why": "CRE, 6:52:21–6:52:26 CT: 3,204 shares traded at $3.50 while the ask never showed more than 200. Reserve orders or new sellers kept refilling it."
+    },
+    {
+     "q": "On Nasdaq, two displayed buy orders sit at $3.49. Which fills first?",
+     "opts": [
+      "The larger one",
+      "The one entered first",
+      "They split evenly"
+     ],
+     "ans": 1,
+     "why": "Price, then display, then time (Nasdaq Rule 4757). Size doesn't buy a place in line."
+    },
+    {
+     "q": "A 9,900-share bid appears under the price. What do you know for sure?",
+     "opts": [
+      "Price won't fall below it",
+      "Someone shows that size now; it can be filled or vanish",
+      "A big buyer will chase higher"
+     ],
+     "ans": 1,
+     "why": "CRE, 6:59 CT: sellers filled 10,000 shares at $3.82 on Members Exchange, the bid disappeared, and the price was $3.71 by 6:59:27 CT."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L05 (Dept B2): Level 1 vs Level 2, the order book, queues, time &amp; sales, hidden liquidity</h1>\n<p>Video: <code>/workspace/stock_school/Lesson05_Level1_Level2_Order_Book_Time_and_Sales.mp4</code> (captions burned in; SRT alongside). Labels: <strong>V</strong> verified from cited source/raw data · <strong>I</strong> inference · <strong>EXAMPLE</strong> made-up numbers · <strong>UNVERIFIED</strong>. Times CT with ET. Bot fills are SIMULATED (paper) and never appear on the public tape.</p>\n<h2>1. Capability</h2>\n<p>Say what Level 1, Level 2 and time &amp; sales show and do NOT show; know which quote Webull's free Level 1 actually is; read a time &amp; sales print's colour against the quote; explain queue priority (price → display → time) and why a resting order can fill at the worst moment; recognise hidden liquidity (off-exchange, reserve/iceberg, sub-penny prints) and refilling size; treat walls as information that can be eaten or pulled, never as a promise.</p>\n<h2>2. Prerequisites and connection</h2>\n<p>L02 (bid/ask/spread, fills), L03 (venues, TRF, Rule 612 sub-penny, 61% off-exchange), L04 (P&amp;L). Next in map order: <strong>B3</strong> (sessions: premarket, regular, after-hours, overnight; holidays; auctions), then B4 (halts/LULD). N1 (charting vs broker vs data feed) builds on this lesson.</p>\n<h2>3. Explanation</h2>\n<ul>\n<li><strong>Level 1</strong> = top of book: best bid, best ask, the size at each, last trade. The best across all exchanges = the <strong>NBBO</strong>.</li>\n<li><strong>Webull's free Level 1 = Nasdaq Basic</strong>: \"real-time transaction, order book (best bid &amp; offer) provided by NASDAQ\" (V: Webull FAQ 126). Nasdaq: Nasdaq Basic is \"based on liquidity within the Nasdaq market center\" plus trades reported to the FINRA/Nasdaq TRF (V: nasdaq.com Nasdaq Basic). So it is <strong>not</strong> the consolidated NBBO (I, from both definitions). Webull sells streaming NBBO (16 exchanges + FINRA TRF) for $9.99/mo (non-pro) and shows a free NBBO <strong>snapshot</strong> \"on the order confirmation page\" (V: FAQ 126).</li>\n<li><strong>Level 2 on Webull = Nasdaq TotalView</strong>, $2.99/mo non-pro: best 50 bids &amp; offers, NOII, time &amp; sales; Market by Order shows individual orders with MPIDs (V: FAQ 126; Webull Learn \"What Can You Get with Level 2 Quotes?\"). TotalView is the order book of Nasdaq's own market center (V: Webull Learn \"on Nasdaq Center\"); other exchanges' books and off-exchange liquidity are not in it (I).</li>\n<li><strong>Queue priority (Nasdaq Rule 4757):</strong> price first; at the same price, displayed orders in time priority, then non-displayed orders (incl. the hidden part of reserve orders) in time priority (V). A resting limit fills only after everything ahead of it; if price leaves, it never fills; if a large seller sweeps the bid, it fills just before the drop (I: adverse selection). Ross's hotkeys use marketable limits (Ask + $0.10, Bid − $0.05) instead of resting (V: study p. 10252, pp. 9944–9951).</li>\n<li><strong>Time &amp; sales colours on Webull</strong> (V: FAQ 126): green = traded at the ask; red = at the bid; black/white = between; highlighted green = above the ask; highlighted red = below the bid. Colour describes where the print happened versus the quote, not price direction.</li>\n<li><strong>Hidden liquidity:</strong> off-exchange executions (wholesalers, ATSs/dark pools) aren't quoted in advance (V: FINRA, from L03); exchanges accept non-displayed and <strong>reserve</strong> orders, e.g. 200 shares displayed + 3,000 non-displayed, the display refilling as it executes with a new timestamp (V: Nasdaq Equity 4, Rule 4702 Reserve Size). Sub-penny prints in a stock ≥ $1 can't come from a displayed exchange quote (V: Rule 612, L03).</li>\n<li><strong>What the book does not reveal:</strong> intentions (orders cancel at will), hidden/off-exchange size, who is behind an order (often only an exchange code), whether size is genuine. Spoofing/layering = non-bona fide orders entered to create a false appearance of supply/demand, then cancelled; FINRA's cross-market surveillance reports flag both (V: FINRA Potential Manipulation Report definitions). Federal securities law prohibits manipulation (I: general).</li>\n</ul>\n<h2>4. Worked example (real data): CRE, Dec 8 2026, 6:51:30–6:54:30 CT (7:51:30–7:54:30 ET) · Massive SIP NBBO quotes with venue ids + trades (V; <code>src/data_l5.py</code> → <code>data/l5.json</code>)</h2>\n<ul>\n<li>488 NBBO updates, 1,050 trades, 97,597 shares.</li>\n<li><strong>Venue named at the national best</strong> (time-weighted): best bid NYSE Arca 60.1%, Cboe EDGX 13.3%, MIAX Pearl 11.5%, <strong>Nasdaq 7.0%</strong>, Members Exchange 6.6%; best ask NYSE Arca 69.0%, Cboe EDGX 23.1%, MIAX Pearl 2.6%, Cboe BYX 2.5%, <strong>Nasdaq 1.6%</strong>. Caveat (I): on ties the SIP names one venue, so Nasdaq may have been <em>at</em> the best more often than it was <em>named</em>.</li>\n<li><strong>Tape colours</strong> (shares, classified vs prevailing NBBO, Webull's rule): at ask 36.8% + above 2.5% = <strong>39%</strong>; at bid 29.2% + below 2.1% = <strong>31%</strong>; between <strong>29.5%</strong> (28,780 sh), of which <strong>87.9%</strong> printed off-exchange (FINRA TRF).</li>\n<li><strong>The wall:</strong> 6:52:15.257 CT the national ask became $3.50 × 2,000 on Cboe EDGX. At 6:52:18.285 CT, 2,056 shares traded at $3.50 on EDGX in the same millisecond (plus 1,900 sh off-exchange at $3.50); the ask moved to $3.51 then $3.52 (×400, NYSE Arca) — the price the bot's simulated buy-stop used (L02).</li>\n<li><strong>The refill:</strong> 6:52:21.435–6:52:26.710 CT the national ask stayed $3.50, never displaying more than 200 shares; <strong>3,204</strong> shares traded at $3.50 (1,420 on exchanges, 1,784 off-exchange). Reserve order vs new sellers: not distinguishable from this data.</li>\n<li><strong>Churn:</strong> 161 of 254 (63.4%) size changes at an unchanged best price had no trade at that price in between (orders added or cancelled). Around the top (6:56:30–7:01:30 CT): 1,198 of 2,029 (59.0%).</li>\n</ul>\n<h2>5. Second case (real): the $3.82 bid wall and the tape at the top · CRE 6:56:30–7:01:30 CT (3,897 NBBO updates, 12,250 trades, 1.40M sh)</h2>\n<ul>\n<li>6:59:00.510 CT a <strong>9,900-share bid at $3.82 on Members Exchange</strong> became the national best bid. 6:59:00.5–6:59:05.0 CT: <strong>10,000</strong> shares traded at $3.82 on MEMX (15,336 at $3.82 on all venues), <strong>4,651</strong> of them in the final 67 ms; the bid vanished at 6:59:04.988; trades at $3.78 within 0.4 s and $3.7101 at 6:59:27.044 CT. A big bid was filled by sellers; it was not a floor.</li>\n<li>10-second tape buckets: 6:58:00 CT 56,693 sh at/above ask vs 6,786 at/below bid, price 3.69 → 3.82; busiest second 279 trades (6:58:06 CT). The high <strong>$3.92</strong> printed at 6:58:30.443 CT (93 sh, off-exchange); that bucket had <strong>38,057 at the bid vs 30,720 at the ask</strong> — the tape turned red <em>with</em> the high, not before it. 7:00:30 CT: 26,770 bid vs 9,211 ask, price to $3.61.</li>\n<li>The bot (no tape, no book) exited on its 1-minute decreasing-volume rule at ≈ $3.6996 on the 7:01 CT bar (SIMULATED; ledger).</li>\n</ul>\n<h2>6. Ross evidence (V as images/text in the study; results self-reported)</h2>\n<ul>\n<li>Anticipation: buying just under a level when big bids show on Level 2 (ABIO 2,000-share bids at $12.20–12.25 under $12.50) — needs order-book data; not testable on bars (FINAL_SUMMARY §3C).</li>\n<li>Skip \"thick two-sided order books\" (§2 skip list). Exit indicators: (1) big seller refilling on the ask, (2) red on the tape, (3) topping-tail candle (pp. 9805–9807).</li>\n<li>ANT: sold 1,200 sh manually into the $110 bid wall as it shrank from 38,262 to 26,784 units (×100 sh): −$1,444.98, no resting stop (pp. 7914, 7927); a $110 L2 wall of ~10,985 lots vanished within ~1 s at 11:51:32 ET (pp. 8084–8118).</li>\n<li>Our bot reads trades + 1-minute bars from Massive (V: rossbot/massive.py docstring); Massive provides NBBO quotes and trades but, per its docs as summarised by third-party reviews (Oct–Dec 2026), no order-book depth endpoint (I/UNVERIFIED on massive.com directly). The one backtest could not test Level 2, tape or 10-second entries (V: FINAL_SUMMARY, BACKTEST.md).</li>\n</ul>\n<h2>7. Counterexample / limits</h2>\n<ul>\n<li>The CRE refill could have been one reserve order or many new sellers; NBBO-only data can't say. Our \"venue named at the best\" understates ties. The NBBO size is the size shown at the named venue, not the total at that price across venues (I). No Level 2 (depth) data was available for these cases; nothing in this lesson reconstructs a full book.</li>\n</ul>\n<h2>8. Common mistakes and detection</h2>\n<ol>\n<li>Displayed size treated as a promise → ask \"can it cancel?\" (always yes). 2. Level 2 treated as the whole market → recall 61% off-exchange; TotalView = Nasdaq's book. 3. Green print read as \"going up\" → colour is vs the quote. 4. Free Level 1 assumed to be the NBBO → check the order-ticket NBBO snapshot. 5. A big bid treated as a floor → CRE $3.82: filled, then −11¢ in 27 s.</li>\n</ol>\n<h2>9. Guided practice</h2>\n<p>G1. NBBO $4.10 × $4.12. Colour (Webull rule) each print: (a) 4.12 × 300, (b) 4.10 × 100, (c) 4.1150 × 500 TRF, (d) 4.13 × 200.\nG2. Ask shows 300 at $5.00. Over 20 s, 2,700 shares trade at $5.00 on exchanges and the ask stays $5.00, never showing more than 300. At least how many shares were never displayed at one time?</p>\n<h2>Independent practice</h2>\n<p>I1. EXAMPLE: you join the $3.49 bid behind 1,200 shares. 500 trade at $3.49; then 300 shares ahead of you cancel. How many are ahead now? What happens to your order if the stock then jumps to $3.60?\nI2. In two sentences, explain why Webull's free Level 1 may show a worse ask than the NBBO, using the CRE venue statistic.\nI3. (Paper, when your app is set up) Watch Level 1 and Time &amp; Sales on an active stock for 5 minutes premarket. Write down 3 prints with the quote at that moment and colour them; check whether the order-ticket NBBO snapshot matched your Level 1 quote.\nI4. Ross's ANT $110 wall: name two things the wall could NOT tell him.</p>\n<h2>10. Assessment</h2>\n<p>Video quiz Q1–Q5 + drill (answers in <code>L05_quiz_answer_key.md</code>). Mastery: 5/5 with reasons, and G1 all four correct.</p>\n<h2>11. Remediation</h2>\n<p>Missed Q1/I2 → re-read §3 first two bullets and FAQ 126. Missed Q2/G1 → redo the colour table with three fresh prints. Missed Q3/G2 → re-watch Part 5 (refill). Missed Q4/I1 → re-read Rule 4757 bullet. Missed Q5 → re-watch Part 6.</p>\n<h2>12. Reference sheet</h2>\n<p>L1 = top of book (Webull free = Nasdaq Basic = Nasdaq's BBO, not NBBO; NBBO snapshot on the ticket) · L2 = Nasdaq TotalView, 50 levels, MBO, one exchange's book · queue = price → display → time · T&amp;S: green ask / red bid / white between / highlighted outside · hidden: off-exchange, reserve, sub-penny · walls get eaten or pulled · spoofing is illegal, size is not a promise.</p>\n<h2>Sources (accessed Dec 9 2026)</h2>\n<ul>\n<li>Webull FAQ 126 \"What sorts of market data can I use for free with Webull?\" (packages, prices, MBO, T&amp;S colours): https://www.webull.com/help/faq/126-What-market-data-is-available-on-Webull</li>\n<li>Webull Learn, \"What Can You Get with Level 2 Quotes?\": https://www.webull.com/learn/WM1Dok/oS4Xf0/What-Can-You-Get-with-Level-2-Quotes</li>\n<li>Nasdaq, Nasdaq Basic: https://www.nasdaq.com/solutions/nasdaq-basic</li>\n<li>Nasdaq Rulebook, Equity 4 (Rule 4702 Reserve Size; Rule 4757 Book Processing): https://listingcenter.nasdaq.com/rulebook/nasdaq/rules/Nasdaq%20Equity%204</li>\n<li>FINRA, Cross-Market Equities Supervision Potential Manipulation Report (layering, spoofing definitions): https://www.finra.org/compliance-tools/report-center/cross-market-equities-supervision/potential-manipulation-report</li>\n<li>Massive, \"Upcoming Changes to Bid and Ask Sizes in Stocks Quotes\" (sizes in shares since Nov 3 2025): https://massive.com/blog/change-stocks-quotes-round-lots-to-shares</li>\n<li>Third-party review noting no Massive depth endpoint (I): https://waylandz.com/quant-book-en/Data-Provider-Comparison/</li>\n<li>Data: Massive SIP NBBO quotes (with bid/ask exchange ids) + trades for CRE Dec 8 2026, 07:51:30–07:54:30 and 07:56:30–08:01:30 ET, fetched read-only through the paper bot's client (<code>data/ticks_l5.json</code>; no keys printed) → <code>data/l5.json</code> via <code>src/data_l5.py</code>; L03 venue volume <code>data/ticks_l3.json</code>; bot ledger (read-only, L04).</li>\n</ul>",
+   "keyHtml": "<h1>L05 video quiz and practice: answer key (separate; attempt first)</h1>\n<p>Q1 A: Nasdaq's own best bid &amp; ask (Nasdaq Basic). Streaming NBBO is a separate $9.99/mo package; a free NBBO snapshot appears on the order confirmation page (Webull FAQ 126).</p>\n<p>Q2 B: Traded at the ask. Colour is versus the quote, not price direction.</p>\n<p>Q3 B: More selling than displayed: hidden reserve size or new sellers refilling (CRE 6:52:21–26 CT: 3,204 traded vs ≤ 200 shown).</p>\n<p>Q4 B: The one entered first: price → display → time (Nasdaq Rule 4757). Size doesn't jump the line.</p>\n<p>Q5 B: Someone shows that size now; it can be filled or vanish. CRE 6:59 CT: sellers filled 10,000 sh at $3.82 on MEMX, price $3.71 by 6:59:27 CT.</p>\n<p>Drill: C ($3.5099 × 150, TRF): sub-penny, can't be displayed on any exchange (Rule 612) → hidden/off-exchange. Colours: A green (at ask), B red (at bid), C white (between).</p>\n<p>G1: (a) green, (b) red, (c) white (between, off-exchange), (d) highlighted green (above the ask).</p>\n<p>G2: at least 2,700 − 300 = 2,400 shares were never displayed at one time (refills/reserve/new sellers).</p>\n<p>I1: 1,200 − 500 − 300 = 400 ahead. If price jumps to $3.60 your $3.49 bid never fills (you miss the move).</p>\n<p>I2 rubric: says free L1 = Nasdaq Basic = Nasdaq's own BBO; cites CRE: Nasdaq named at the national best ask 1.6% (bid 7.0%) of the time vs NYSE Arca 69% at the ask; notes ties. Two sentences.</p>\n<p>I3 rubric: 3 prints with time, price, size, venue and the quote at that moment; correct colours; NBBO snapshot vs L1 compared; paper only; no orders sent live.</p>\n<p>I4 (any two): whether the bidders would stay (it could cancel — a $110 wall later vanished in ~1 s); how much hidden or off-exchange size sat behind it; who was bidding; whether the size was genuine; where price would go after it was filled.</p>"
+  },
+  {
+   "n": 6,
+   "status": "ready",
+   "title": "Trading Sessions: Premarket to Overnight",
+   "short": "Trading Sessions: Premarket to Overnight",
+   "unitCode": "B3",
+   "unit": "How markets operate",
+   "duration": "13:28",
+   "video": "videos/lesson06.mp4",
+   "poster": "assets/img/lesson06_poster.jpg",
+   "thumb": "assets/img/lesson06_thumb.jpg",
+   "seconds": 807.5,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 43.2,
+     "label": "PART 1",
+     "title": "The 24-hour clock, in ET and CT"
+    },
+    {
+     "t": 105.6,
+     "label": "PART 2",
+     "title": "Three days old: 23-hour trading"
+    },
+    {
+     "t": 204.7,
+     "label": "PART 3",
+     "title": "Premarket: where small caps move"
+    },
+    {
+     "t": 262.4,
+     "label": "PART 4",
+     "title": "What works in each session"
+    },
+    {
+     "t": 325.2,
+     "label": "PART 5",
+     "title": "Liquidity by session: real spreads"
+    },
+    {
+     "t": 391.4,
+     "label": "PART 6",
+     "title": "The opening and closing auctions"
+    },
+    {
+     "t": 468.1,
+     "label": "PART 7",
+     "title": "Holidays and half-days"
+    },
+    {
+     "t": 530.6,
+     "label": "PART 8",
+     "title": "Our bot's clock, and yours"
+    },
+    {
+     "t": 585.9,
+     "label": "DRILL",
+     "title": "Decide before the reveal"
+    },
+    {
+     "t": 638.3,
+     "label": "PART 9",
+     "title": "Five mistakes to catch"
+    },
+    {
+     "t": 665.8,
+     "label": "RECAP",
+     "title": "Every hour has rules"
+    },
+    {
+     "t": 690.8,
+     "label": "QUIZ",
+     "title": "Five questions"
+    }
+   ],
+   "videoAbout": "A 24-hour session clock in Eastern and Central time, the new 23-hour exchange schedule and Webull's overnight rules, CRE's real volume and spreads by session, FRSX's after-hours spike, CRE's real opening cross print, the holiday calendar, the paper bot's clock, a drill and a 5-question quiz.",
+   "learn": [
+    "Convert times between ET and CT and name the session.",
+    "List which Webull orders and protections work in each session.",
+    "Plan around the opening auction, holidays and half days."
+   ],
+   "takeaways": [
+    "Central time is always Eastern minus one hour. Premarket is 3:00–8:30 AM CT, regular hours 8:30 AM–3:00 PM CT.",
+    "Outside regular hours Webull takes limit orders only, and stops don't trigger.",
+    "On Dec 8, CRE traded 67% of its day before 8:30 AM CT. For news-driven small caps, premarket is the main event.",
+    "Spreads widen after hours: CRE's was 0.34% at 6:30 AM CT and 1.89% at 5:00 PM CT.",
+    "If you hold into the 8:30 AM CT open, decide your size and stop before 8:25 AM CT. Dec 24 closes at noon CT and Dec 25 is closed."
+   ],
+   "extras": [],
+   "quiz": [
+    {
+     "q": "It's 7:15 AM CT. Which session is it?",
+     "opts": [
+      "Premarket",
+      "Regular hours",
+      "Overnight"
+     ],
+     "ans": 0,
+     "why": "7:15 CT = 8:15 ET. Regular hours start at 9:30 ET = 8:30 CT."
+    },
+    {
+     "q": "Which order type can you use in Webull's overnight session?",
+     "opts": [
+      "Stop-loss",
+      "Limit",
+      "Market"
+     ],
+     "ans": 1,
+     "why": "Overnight is limit orders only. Market, stop, stop-limit and trailing stops aren't available (Webull FAQ 10988)."
+    },
+    {
+     "q": "On Dec 8, about what share of CRE's day traded before 8:30 AM CT?",
+     "opts": [
+      "About 10%",
+      "About one-third",
+      "About two-thirds"
+     ],
+     "ans": 2,
+     "why": "Premarket was 20.32M of 30.14M shares = 67.4% (Massive SIP 1-minute bars)."
+    },
+    {
+     "q": "When does Nasdaq start publishing the opening imbalance (NOII)?",
+     "opts": [
+      "7:00 AM CT (8:00 ET)",
+      "8:25 AM CT (9:25 ET)",
+      "8:30 AM CT (9:30 ET)"
+     ],
+     "ans": 1,
+     "why": "NOII starts at 9:25 ET, five minutes before the 9:30 ET Opening Cross."
+    },
+    {
+     "q": "Thursday Dec 24 2026: when does the regular session end, in CT?",
+     "opts": [
+      "3:00 PM CT",
+      "12:00 noon CT",
+      "Closed all day"
+     ],
+     "ans": 1,
+     "why": "Early close at 1:00 PM ET = noon CT (NYSE calendar). Dec 25 is closed."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L06 (Dept B3): Trading sessions — premarket, regular, after-hours, overnight; auctions; holidays</h1>\n<p>Video: <code>Lesson06_Trading_Sessions_Premarket_to_Overnight.mp4</code> (+ <code>.srt</code>). Educational only, paper trading only, no profit promises. V = verified from data or an official page this run; R = reported by a secondary source; S = Ross's self-reported material; E = example / made-up numbers.</p>\n<h2>1. Capability</h2>\n<p>For any clock time, convert ET ↔ CT, name the session (overnight, premarket, regular, after-hours, pause, closed), and list which Webull orders and market protections work in it; explain the opening/closing auctions; check the holiday/early-close calendar before a session; and explain why our strategy lives in the premarket and what that means for stops.</p>\n<h2>2. Prerequisites and connection</h2>\n<p>B1 (L02: order types, extended-hours limit-only, stops don't trigger premarket). This lesson extends L02's session table instead of repeating it: the new 23/5 exchange schedule, real liquidity by session, auctions, the calendar, and the bot's clock. Next in map order: B4 (L07) halts, LULD bands, circuit breakers, reopening risk.</p>\n<h2>3. Explanation</h2>\n<p><strong>Time zones.</strong> Market times are Eastern. CT = ET − 1 h, always: both zones switch daylight saving on the same dates. 9:30 AM ET = 8:30 AM CT.</p>\n<p><strong>The day (ET → CT).</strong></p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Session</th>\n<th>ET</th>\n<th>CT</th>\n<th>Notes</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Overnight / night</td>\n<td>8:00 PM–4:00 AM (Webull, Blue Ocean ATS) · 9:00 PM–3:55 AM (Nasdaq Night) · 9 PM–4 AM (NYSE Arca)</td>\n<td>7 PM–3 AM · 8 PM–2:55 AM</td>\n<td>Sun–Thu nights; limit only; Nasdaq cancels all open night orders at 3:55 AM ET (V Webull 10988; R Nasdaq alerts)</td>\n</tr>\n<tr>\n<td>Premarket</td>\n<td>4:00–9:30 AM</td>\n<td>3:00–8:30 AM</td>\n<td>limit only on Webull; stops don't trigger (V L02)</td>\n</tr>\n<tr>\n<td>Regular</td>\n<td>9:30 AM–4:00 PM</td>\n<td>8:30 AM–3:00 PM</td>\n<td>all order types; Reg NMS order protection; LULD</td>\n</tr>\n<tr>\n<td>After-hours</td>\n<td>4:00–8:00 PM</td>\n<td>3:00–7:00 PM</td>\n<td>limit only; stops don't trigger</td>\n</tr>\n<tr>\n<td>Pause</td>\n<td>8:00–9:00 PM (Mon–Thu)</td>\n<td>7:00–8:00 PM</td>\n<td>industry-wide pause for clearing and trade-date roll (R)</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>23/5 trading (new, Dec 6 2026).</strong> From Sunday Dec 6 2026, 9 PM ET, Nasdaq and NYSE Arca trade US stocks 23 hours a day, 5 days a week (R: Stock Titan, Sidley Austin, Womble Bond Dickinson, MLQ.ai, Greenwick, citing Nasdaq trader alerts of Nov 20 and Dec 4 2026 and the NYSE Arca member memo). Nasdaq Night 9:00 PM–3:55 AM ET at launch, all open orders cancelled at 3:55; only limit orders (market and pegged orders rejected); trades between 9 PM and midnight carry the next day's trade date; overnight price bands about 20% (plus a minimum width) instead of LULD (R). The study's Ross material (Dec 6 2026, S) says the same: overnight session, 20% bands, 8–9 PM pause, 3:55 cancel.</p>\n<p><strong>Webull overnight (V, FAQ 10988, read Dec 9 2026).</strong> 8:00 PM–4:00 AM ET Sun–Thu via overnight ATS (Blue Ocean); limit orders only (market, stop, stop-limit, trailing not available); whole shares; day orders only, cancelled 4:00 AM ET; no shorting; no margin (cash buying power; any short position → $0 overnight BP); trades 8 PM–11:59:59 PM ET get the next business day's trade date (counts for day trades); <strong>\"Overnight trading and Overnight market data are not supported on the iPad HD version of the app\"</strong>; charts and positions show the 4 PM close by default unless you turn on overnight in session settings; Overnight Consolidated Level 2 $4.99/month.</p>\n<p><strong>Safety nets outside 9:30–4:00 ET.</strong> Reg NMS order protection (Rule 611) applies in regular hours; LULD bands/pauses apply 9:30–4:00 (study F201: \"no halt levels in 4–9:30 a.m. and 4–8 p.m.\", S, consistent with the LULD Plan); the new overnight sessions use exchange price bands (R). → In premarket your stop is you or your software sending a limit order (details in L07).</p>\n<p><strong>Auctions (V, nasdaqtrader.com quick guide + closing-cross FAQ).</strong> Opening Cross: orders accepted from 4:00 AM; NOII (paired shares, imbalance, side, reference/indicative price) disseminated from 9:25 ET (8:25 CT); LOO orders after 9:29:30 are treated as imbalance-only; cross at 9:30 sets the Nasdaq Official Opening Price. Closing Cross: NOII from 3:50 ET (2:50 CT); MOC accepted until 3:55; LOC until 3:58; cross at 4:00 sets the Nasdaq Official Closing Price. NOII is in TotalView (Webull L2, $2.99/mo, FAQ 126). Whether Webull lets retail users enter MOO/MOC/LOO/LOC orders was NOT verified.</p>\n<p><strong>Calendar (V, nyse.com 'Holidays &amp; Trading Hours').</strong> Rest of 2026: Thu Dec 24 early close 1:00 PM ET (noon CT; NYSE American/Arca/National/Texas late sessions end 5:00 PM ET); Fri Dec 25 closed; Thu Dec 31 normal full day. 2027 closed: Jan 1, Jan 18, Feb 15, Mar 26 (Good Friday), May 31, Jun 18 (Juneteenth observed), Jul 5 (Independence Day observed), Sep 6, Nov 25, Dec 24 (Christmas observed); early close Fri Nov 26 1:00 PM ET. A Saturday holiday closes the Friday before; a Sunday holiday closes the Monday after.</p>\n<h2>4. Worked example (real data): CRE and FRSX, Tue Dec 8 2026 (Massive SIP via the paper bot, read-only; src/data_l6.py → data/l6.json)</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Measure</th>\n<th>CRE</th>\n<th>FRSX</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Premarket shares (round lots, 1-min bars)</td>\n<td>20,320,238 = <strong>67.4%</strong> (first bar 6:00 ET = 5:00 CT; range $2.65–$4.33)</td>\n<td>5,619,151 = <strong>85.8%</strong></td>\n</tr>\n<tr>\n<td>Regular</td>\n<td>9,444,515 = 31.3% (range $3.03–$3.76)</td>\n<td>533,322 = 8.1%</td>\n</tr>\n<tr>\n<td>After-hours</td>\n<td>379,865 = 1.3%</td>\n<td>399,454 = 6.1% (range $3.37–$4.90)</td>\n</tr>\n<tr>\n<td>Night before (Dec 7 9 PM → Dec 8 4 AM ET)</td>\n<td>6 trades, <strong>116 sh</strong>, all odd lots, $2.29–$2.64 (NYSE Arca 5, Cboe EDGX 1)</td>\n<td>—</td>\n</tr>\n<tr>\n<td>Night after (Dec 8 9 PM → Dec 9 3 AM ET)</td>\n<td>15,860 sh in bars, low <strong>$2.79</strong> vs official close $3.32</td>\n<td>100 sh</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>SPY (V):</strong> night Dec 7→8: 162,247 sh = <strong>0.58%</strong> of its regular session (28,034,116). First 10 minutes of the night: 1,310 trades, 40,271 sh; 1,208 (92%) reported to the FINRA ADF (off-exchange).</p>\n<p><strong>CRE spread, time-weighted, 2-minute windows (V, NBBO quotes):</strong> 5:30 CT 0.62% · 6:00 CT 0.50% (1,692 quote updates) · 6:30 CT 0.34% · 7:00 CT 0.35% · 8:00 CT 0.42% · 8:31 CT 0.62% · 9:00 CT 0.46% · 9:45 CT 0.41% · 11:00 CT 0.71% · 1:00 PM CT 0.45% · 2:30 PM CT 0.45% · <strong>3:30 PM CT 1.17% · 5:00 PM CT 1.89% (2 quote updates)</strong> · 6:30 PM CT 0.94%. No quotes at 3:30 and 4:30 AM CT windows.</p>\n<p><strong>FRSX after-hours (V):</strong> 3:59 PM ET bar close $3.69; 5:07 PM ET (4:07 CT) $3.73 → 5:19 PM ET (4:19 CT) high $4.90 (+31%) in 12 minutes; ~$4.00 by 6:30 PM ET (5:30 CT); 1-minute volume mostly ~1k–30k shares.</p>\n<p><strong>Opening cross (V):</strong> last premarket NBBO $3.62 × $3.65 at 9:29:30.996 ET (8:29:31 CT). <strong>9:30:01.590 ET (8:30:01.590 CT): 25,340 sh @ $3.62 on Nasdaq</strong>, conditions Cross Trade + Market Center Opening Trade, plus an Official Open record. First regular minute: 394,665 sh, $3.53–$3.72 (19¢ ≈ 5.3%). <strong>Closing cross: 16:00:00.043 ET, 10,807 sh @ $3.32 on Nasdaq</strong> (Closing Prints + Official Close).</p>\n<p><strong>Bot (V, read-only):</strong> base.session = scan 06:00, trade 07:00–11:00, flatten 11:00 ET (5:00 / 6:00–10:00 CT); ross_match_allmorning(_20k) also end/flatten 11:00. All 5 ross_match trades on Dec 8 (entries 07:21–08:42, exits 07:33–08:47 ET = 6:21–7:47 CT) were premarket; exits are software checks on 1-minute bars (paper, simulated fills). <code>rossbot/util.py</code> HOLIDAYS = all 20 NYSE 2026–27 full holidays (matched). The bot has no early-close logic, which is fine because its window ends at 11:00 ET. Its session label table (display only) uses overnight 20:00–04:00 (Webull/Blue Ocean hours), not Nasdaq's 21:00–03:55.</p>\n<h2>5. Ross evidence (S)</h2>\n<p>Dec 2026: trades from ~7:00 to ~9:30–10:00 ET (6–9 CT); earlier eras 9:30–11:30 (2016) and 7:30/8:00–10:30/11:30 (2022). News clusters 7:00–9:30 and 4–5 PM ET; volume bursts at the open and close; overnight expected to be thin; extended hours lack market and stop orders; \"no halt levels\" 4–9:30 AM and 4–8 PM. Operational mistake he lists: holding a premarket position into the 9:30 open (≈ −$8.4k example). Trades less in holiday weeks and cold markets.</p>\n<h2>6. Counterexample / limits</h2>\n<p>Premarket dominance is a property of news-driven small caps on news days; large caps (SPY) do &gt;90% of volume in regular hours. One day (Dec 8) is a case, not a statistic. Odd-lot trades are excluded from bars, so bar volume understates night activity in share count only slightly (CRE night: 116 sh total).</p>\n<h2>7. Common mistakes and detection</h2>\n<ol>\n<li>Mixing ET and CT → write both on every plan. 2. Trusting a broker stop outside 9:30–4:00 ET → check the session before relying on any stop. 3. Carrying a premarket position into the open without a plan → decide size/stop/action before 8:25 CT. 4. Treating overnight like the day → compare the night quote with the 4 PM close; expect wide spreads and few trades. 5. Forgetting holidays/half days → check nyse.com's calendar each Sunday.</li>\n</ol>\n<h2>8. Guided practice</h2>\n<p>G1. Convert and name the session: (a) 5:45 AM CT, (b) 8:29 AM CT, (c) 3:10 PM CT, (d) 7:30 PM CT on a Wednesday, (e) 7:30 PM CT on a Friday.\nG2. CRE's spread at 5:00 PM CT was 1.89% of ~$3.18. In cents, what does crossing that spread cost on 300 shares?</p>\n<h2>Independent practice</h2>\n<p>I1. Write your own session card: each session in ET and CT, the Webull order types allowed, whether a stop triggers, and one liquidity note.\nI2. It's 8:20 AM CT and you hold 200 shares bought at 7:40 CT with a mental stop. List three things you decide before 8:25 CT and why.\nI3. Find the next three market holidays and the next early close from nyse.com, and say how each affects your 6–9 AM CT window.\nI4 (paper). Open Webull on your Mac or iPad: does your app show the overnight session? Is the 24H icon visible on a ticker? Is overnight data switched on in your chart settings? Write what you see.</p>\n<h2>9. Assessment</h2>\n<p>Video quiz Q1–Q5 + drill; answer key in docs/L06_quiz_answer_key.md. Pass = 5/5 with the reason for each, plus I1 complete.</p>\n<h2>10. Remediation</h2>\n<p>Missed time conversions → redo G1 and write the session card from memory twice. Missed order rules → re-watch Part 4 and L02's sessions section. Missed auctions → re-watch Part 6 and say NOII times aloud in CT.</p>\n<h2>11. Reference sheet</h2>\n<p>CT = ET − 1 · Pre 3:00–8:30 AM CT · Regular 8:30 AM–3:00 PM CT · After 3:00–7:00 PM CT · Webull overnight 7 PM–3 AM CT (Sun–Thu; not on iPad HD) · Outside regular hours: limit only, stops don't trigger, no order protection, no LULD · NOII 8:25 CT / 2:50 CT · Opening Cross 8:30 CT, Closing Cross 3:00 PM CT · Dec 24: noon CT close · Dec 25, Jan 1: closed.</p>\n<h2>Sources (accessed Dec 9 2026)</h2>\n<ul>\n<li>Webull FAQ 10988 All About Overnight Trading: https://www.webull.com/help/faq/10988-All-about-overnight-trading (V) · FAQ 10960, 10953 (L02, V) · Webull developer Trading API FAQ #7, Webull UK FAQ 1425 (L02, V) · FAQ 126 market data (L05, V)</li>\n<li>NYSE Holidays &amp; Trading Hours: https://www.nyse.com/trade/hours-calendars (V)</li>\n<li>Nasdaq Opening and Closing Crosses quick guide: https://www.nasdaqtrader.com/content/technicalsupport/specifications/TradingProducts/openclosequickguide.pdf ; Closing Cross FAQ: https://www.nasdaqtrader.com/content/ETFs/closing_cross_faqs.pdf (V via search extracts)</li>\n<li>23/5 launch (R): Stock Titan \"When Nasdaq's 23-Hour Trading Starts\" (Dec 6 2026) https://www.stocktitan.net/articles/nasdaq-23-hour-trading-night-session-december-2026 ; Sidley Austin \"23/5 Trading Begins December 6\" (Dec 4 2026) https://www.sidley.com/en/insights/newsupdates/2026/12/235-trading-begins-december-6-a-reminder-for-nasdaq-and-new-york-stock-exchangelisted-companies ; Womble Bond Dickinson via JD Supra https://www.jdsupra.com/legalnews/markets-that-never-sleep-part-1-the-new-9084618/ ; Greenwick https://greenwick.trade/learn/overnight-stock-trading/</li>\n<li>Massive SIP 1-min aggregates, trades and NBBO quotes for CRE, FRSX, SPY (fetched read-only through the paper bot's client; key never printed): work/l6/fetch6.py → work/l6/raw6.json → data/l6.json</li>\n<li>Paper bot (read-only): config/profiles.json base.session; rossbot/util.py HOLIDAYS and market_session; Dec 8 ledger (data/l4.json)</li>\n<li>Study: /workspace/ross_study/FINAL_SUMMARY.md (F118, F127–F129, F200–F201), DIGEST.md §7, §9, §10</li>\n</ul>",
+   "keyHtml": "<h1>L06 video quiz and practice: answer key (separate; attempt first)</h1>\n<p>Q1 A: Premarket. 7:15 CT = 8:15 ET; regular hours start 9:30 ET = 8:30 CT.</p>\n<p>Q2 B: Limit. Webull overnight: market, stop, stop-limit and trailing stop orders are not available (FAQ 10988).</p>\n<p>Q3 C: About two-thirds. CRE premarket 20.32M of 30.14M shares = 67.4% (Massive SIP 1-min bars, round lots).</p>\n<p>Q4 B: 8:25 AM CT (9:25 ET). The Opening Cross runs at 9:30 ET (8:30 CT).</p>\n<p>Q5 B: 12:00 noon CT (1:00 PM ET early close, NYSE calendar). Dec 25 is closed.</p>\n<p>Drill: B. 7:20 PM CT Tuesday = 8:20 PM ET = Webull overnight session: limit orders only, no stop or market orders, so nothing sells automatically; the iPad HD app doesn't support overnight trading. Protective exits must be planned before 3:00 PM CT (the last minute broker stops work), or managed by hand with limit orders.</p>\n<p>G1: (a) 6:45 ET premarket; (b) 9:29 ET premarket (opening imbalance already published); (c) 4:10 PM ET after-hours; (d) 8:30 PM ET Wed = overnight (Webull 8 PM–4 AM ET; Nasdaq Night starts 9 PM ET, 8:30 PM ET is the exchange pause); (e) Friday 8:30 PM ET = closed (the week ends Fri 8 PM ET; no Friday-night session).</p>\n<p>G2: 1.89% × $3.18 ≈ $0.060 (the window's spread was 6¢) → 300 × $0.06 = $18 to cross once.</p>\n<p>I1 rubric: all 5 sessions with correct ET and CT; Webull order types per session; \"stops don't trigger\" outside regular hours; one liquidity note each (e.g., CRE spread 0.34% at 6:30 CT vs 1.89% at 5 PM CT).</p>\n<p>I2 (any three): size to keep risk inside plan if it gaps 19¢+ in the first minute (CRE: $3.53–$3.72); exact exit price and who sends it (a limit order, you or software); whether to take profit before 8:30; whether to hold through the cross at all (Ross lists holding into the open as a costly mistake); what you'll do if it opens below the stop.</p>\n<p>I3 rubric: dates match nyse.com; notes Dec 24 closes at noon CT (after the window) and closed days have no premarket either.</p>\n<p>I4 rubric: describes what his own app shows; no orders placed; paper only.</p>"
+  },
+  {
+   "n": 7,
+   "status": "ready",
+   "title": "Halts, LULD Bands & Circuit Breakers",
+   "short": "Halts, LULD Bands & Circuit Breakers",
+   "unitCode": "B4",
+   "unit": "How markets operate",
+   "duration": "13:33",
+   "video": "videos/lesson07.mp4",
+   "poster": "assets/img/lesson07_poster.jpg",
+   "thumb": "assets/img/lesson07_thumb.jpg",
+   "seconds": 813.1,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 44.4,
+     "label": "PART 1",
+     "title": "What a halt is, and the four kinds"
+    },
+    {
+     "t": 92.1,
+     "label": "PART 2",
+     "title": "LULD: the price bands"
+    },
+    {
+     "t": 165.8,
+     "label": "PART 3",
+     "title": "Real replay: SXTC hits its band"
+    },
+    {
+     "t": 219.8,
+     "label": "PART 4",
+     "title": "The reopening auction"
+    },
+    {
+     "t": 272.7,
+     "label": "PART 5",
+     "title": "Gap risk, measured"
+    },
+    {
+     "t": 314.4,
+     "label": "PART 6",
+     "title": "Why your stop can't save you"
+    },
+    {
+     "t": 367.2,
+     "label": "PART 7",
+     "title": "Premarket: no bands, but news halts"
+    },
+    {
+     "t": 408.9,
+     "label": "PART 8",
+     "title": "Market-wide circuit breakers"
+    },
+    {
+     "t": 442.8,
+     "label": "PART 9",
+     "title": "What Ross says about halts"
+    },
+    {
+     "t": 482.9,
+     "label": "PART 10",
+     "title": "Our bot and halts: an honest check"
+    },
+    {
+     "t": 542.0,
+     "label": "PART 11",
+     "title": "Plan a position for a halt"
+    }
+   ],
+   "videoAbout": "SXTC's real 65-minute halt and 75% reopen gap, the three kinds of halt, LULD band math with an illustration, SXTC's 15-second limit state tick by tick, reopening auctions, the reopen-gap histogram for 472 real pauses, an example position trapped by a halt, IMUX's premarket news halt, today's market-wide circuit breaker levels, Ross's self-reported halt lessons, an honest check of our paper bot, a 5-step plan, a drill and a 5-question quiz.",
+   "learn": [
+    "Name the kind of halt you're looking at.",
+    "Work out a stock's LULD bands and when they apply.",
+    "Size a position so a halt gap can't blow through your maximum loss."
+   ],
+   "takeaways": [
+    "A stop can't fill while a stock is halted. SXTC's last trade was $2.74, then 65 minutes of nothing, then a reopen at $0.69 (and $0.62).",
+    "An LULD pause happens when the quote sits at a price band for 15 seconds. Then trading stops for 5 minutes.",
+    "LULD only runs 8:30 AM–3:00 PM CT. Premarket has no bands, but news halts can still happen: IMUX reopened down 78% on Dec 8.",
+    "Across 472 real pauses, the median reopen was 4.1% from the last price, and about 1 in 4 moved more than 10%.",
+    "Size for the gap, not just the stop. A $50 risk with a 10¢ stop is 500 shares, but sizing for a one-band gap gives 92 shares."
+   ],
+   "extras": [],
+   "quiz": [
+    {
+     "q": "A Tier 2 stock's reference price is $2.50 at 10 AM CT. Where is the upper band?",
+     "opts": [
+      "$2.75",
+      "$3.00",
+      "$3.50"
+     ],
+     "ans": 1,
+     "why": "From $0.75 to $3.00 the band is 20%: $2.50 × 1.20 = $3.00 (LULD Plan)."
+    },
+    {
+     "q": "How long must the quote sit at the band before a 5-minute trading pause?",
+     "opts": [
+      "5 seconds",
+      "15 seconds",
+      "60 seconds"
+     ],
+     "ans": 1,
+     "why": "The limit state lasts 15 seconds. SXTC's ask hit $4.33 at 8:36:57.5 AM CT and it paused at 8:37:12.5 AM CT, exactly 15.0 seconds later."
+    },
+    {
+     "q": "SXTC halted at $2.74 and your stop was at $2.60. Roughly where did that stop fill?",
+     "opts": [
+      "$2.60",
+      "About $2.74",
+      "About $0.62–$0.69"
+     ],
+     "ans": 2,
+     "why": "Nothing fills during a halt. The reopening cross was 63,623 shares at $0.69, then $0.62 (Massive SIP)."
+    },
+    {
+     "q": "It's 7:15 AM CT and a stock jumps 30% in one minute. Does LULD pause it?",
+     "opts": [
+      "Yes, for 5 minutes",
+      "No: LULD runs 8:30 AM–3:00 PM CT only",
+      "Only Tier 1 stocks"
+     ],
+     "ans": 1,
+     "why": "LULD applies 9:30 AM–4:00 PM ET only. A news halt can still happen premarket, as IMUX showed on Dec 8."
+    },
+    {
+     "q": "The S&P 500 is down 7% at 1:00 PM CT. What happens?",
+     "opts": [
+      "Nothing",
+      "A 15-minute market-wide halt",
+      "Closed for the day"
+     ],
+     "ans": 1,
+     "why": "Level 1 before 3:25 PM ET (2:25 PM CT) halts the whole market for 15 minutes. 1 PM CT is 2 PM ET."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L07 (Dept B4): Halts, LULD bands, circuit breakers, reopening risk</h1>\n<p>Video: <code>Lesson07_Halts_LULD_Circuit_Breakers.mp4</code> (+ <code>.srt</code>). Educational only, paper trading only, no profit promises. V = verified from data or an official page this run; R = reported by a secondary source; S = Ross's self-reported material; E = example / made-up numbers; I = inferred / reconstructed.</p>\n<h2>1. Capability</h2>\n<p>Name the kind of halt you are looking at (LULD pause, news/regulatory halt, market-wide circuit breaker). Compute a stock's LULD bands from its reference price and tier, and say when they apply. Explain the 15-second limit state, the 5-minute pause and the reopening auction. <strong>Plan a position so a halt gap doesn't blow through your max loss</strong>: size for the gap, not just the stop.</p>\n<h2>2. Prerequisites and connection</h2>\n<p>B3 (L06): session clock, ET↔CT, the auctions, and the fact that stops don't trigger outside regular hours. L02: order types. This lesson adds what happens when trading <em>stops</em>. Next in map order: C1 (L08) cash vs margin, settlement, good-faith violations — on Course Hub 2.</p>\n<h2>3. Explanation</h2>\n<p><strong>Three kinds of stop.</strong></p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Kind</th>\n<th>Trigger</th>\n<th>Codes (Nasdaq halt list)</th>\n<th>Hours</th>\n<th>Typical length</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>LULD trading pause</td>\n<td>quote sits at a price band for 15 s</td>\n<td>LUDP (Nasdaq-listed), M (volatility pause, other listings)</td>\n<td>9:30 AM–4:00 PM ET (8:30–3:00 CT)</td>\n<td>5 min, extendable (V: Dec 1–8: 410 of 605 ≤5 min, 146 ≈10 min, max 65 min)</td>\n</tr>\n<tr>\n<td>News / regulatory halt</td>\n<td>company news pending, SEC/exchange action</td>\n<td>T1 news pending → T3 news out, quotes resume, trading time set; also T2, T5–T7, T12, H4/H9/H10/H11, D, M1</td>\n<td>any time, incl. premarket and after-hours</td>\n<td>minutes to days</td>\n</tr>\n<tr>\n<td>Market-wide circuit breaker</td>\n<td>S&amp;P 500 down 7 / 13 / 20 % vs prior close</td>\n<td>MWC1/2/3 (MWCQ, MWC0)</td>\n<td>regular hours</td>\n<td>15 min (L1/L2 before 3:25 PM ET = 2:25 CT), rest of day (L3)</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>LULD bands (V, luldplan.com / Cboe LULD FAQ).</strong> Band = reference price × (1 ± %), rounded to the penny.</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Reference price</th>\n<th>Tier 2 (most small caps)</th>\n<th>Tier 1 (S&amp;P 500, Russell 1000, some ETPs)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>above $3.00</td>\n<td>10 %</td>\n<td>5 %</td>\n</tr>\n<tr>\n<td>$0.75 to $3.00 (inclusive)</td>\n<td>20 %</td>\n<td>20 %</td>\n</tr>\n<tr>\n<td>under $0.75</td>\n<td>lesser of $0.15 or 75 %</td>\n<td>same</td>\n</tr>\n</tbody>\n</table></div>\n<ul>\n<li>Reference price = arithmetic mean of eligible trades over the prior 5 minutes; published when it moves ≥1 % (checked every 30 s).</li>\n<li><strong>Doubling:</strong> only in the last 25 minutes (3:35–4:00 PM ET = 2:35–3:00 CT) for Tier 1 and for Tier 2 stocks at or under $3. The old 9:30–9:45 opening doubling <strong>ended with Amendment 18 (Feb 24 2020)</strong>.</li>\n<li><strong>Limit state:</strong> best bid = upper band or best offer = lower band. Trades can still print at the band. If it doesn't clear in 15 s → 5-minute trading pause, which the primary exchange can extend.</li>\n<li><strong>Reopen:</strong> an auction at the primary listing exchange. The first price can be far from the halt price (see §4).</li>\n</ul>\n<p><strong>Premarket.</strong> No LULD before 9:30 ET (8:30 CT), so no pauses — a 60 % premarket range is possible with no protection (L6: CRE $2.65→$4.33). News halts still happen (IMUX below). Broker stops don't trigger premarket (L2/L6). Your stop is you, or software sending a limit order.</p>\n<p><strong>Market-wide circuit breakers (V, Nasdaq Trader / NYSE FAQ / investor.gov).</strong> Each level fires at most once per day. Today's levels (Wed Dec 9 2026, nasdaqtrader.com): <strong>L1 6,716.96 · L2 6,283.60 · L3 5,778.03</strong> (implied prior close ≈ 7,222.54). Last triggered March 9, 12, 16 and 18, 2020 (all Level 1); before that Oct 27 1997 under older Dow-based rules (R: SEC 2021 report, press).</p>\n<h2>4. Worked example (real data): Nasdaq halts Dec 1–8 2026 and SXTC Mon Dec 7 (Nasdaq halts RSS + Massive SIP via the paper bot, read-only; src/data_l7.py → data/l7.json)</h2>\n<p><strong>The halt list, 6 trading days (V).</strong> 671 rows by code: LUDP 539, M 66, T3 24, D 10, M1 5, H11 1, T12 1. Halts per day: Dec 1 56 · Dec 2 69 · Dec 3 160 · Dec 4 101 · Dec 7 195 · Dec 8 65.</p>\n<ul>\n<li>605 LULD pauses (LUDP+M) on 186 stock-days. Pauses by ET hour: 9→132, 10→120, 11→91, 12→69, 13→73, 14→65, 15→55 — they cluster in the first hour.</li>\n<li>26 news/regulatory halts: 4 started before 9:30 ET, 16 after 4 PM ET.</li>\n</ul>\n<p><strong>Reopen gaps (V from 1-min bars, I for direction).</strong> For each pause, gap = first reopen bar's open vs the last bar before the halt (472 after removing duplicates):</p>\n<ul>\n<li>median |gap| 4.1 %, 90th percentile 17.2 %; &gt;5 %: 210 · &gt;10 %: 120 (≈1 in 4) · &gt;20 %: 34.</li>\n<li>270 of 393 classifiable reopened further in the halt's direction (continuation, ≈69 %).</li>\n<li>In our 8:30–10:00 CT window: n = 171, median 3.3 %, 32 moved &gt;10 %, 10 moved &gt;20 %.</li>\n<li>Worst: SXTC −74.8 %, CIGL −49.9 %, JYD −44.4 %.</li>\n</ul>\n<p><strong>SXTC, Mon Dec 7 2026 (V).</strong> Prev close $3.53. Premarket high $7.55 at 6:58 AM CT. Regular open $4.835, close $0.2183, low $0.1701. Volume 38.1M. 13 halts.</p>\n<ul>\n<li><strong>8:37 AM CT pause, tick by tick.</strong> National best ask hit $4.33 at 8:36:57.5 CT. Halted at 8:37:12.503 CT, a limit state of <strong>15.0 s</strong>. The reference price rebuilt from the tape is ≈ $4.81 (I), and $4.81 × 0.90 = <strong>$4.33</strong> = the ask (V). Max ask size at $4.33: 9,400 sh. Reopened 8:42:12.504 CT: 4,945 sh @ $4.32 (Nasdaq cross).</li>\n<li><strong>12:10 PM CT halt (65 minutes).</strong> Last trade 12:10:15.100 CT @ $2.74. Reopen cross 1:15:15.685 CT: <strong>63,623 sh @ $0.69</strong>, then $0.62 — −75 %.</li>\n<li><strong>Example position (E on real prices):</strong> 100 sh @ $2.90, stop $2.75 → planned risk $15. The stop can't fill in the halt; it fills near $0.62–$0.69 → loss ≈ $221–$228, about 15× the plan.</li>\n</ul>\n<p><strong>FRSX (V).</strong> Dec 7: halted 8:41:52 CT, reopened 8:51:52 CT at $3.11 (2,341 sh) vs a last odd-lot print of $3.57. Dec 8: halted 10:49:02 CT, reopened 10:54:02.592 CT at $3.23 (last before: $3.33).</p>\n<p><strong>IMUX Tue Dec 8 — a premarket news halt (V).</strong> Last pre-halt bar 5:06 AM CT closed $7.82. Halted 5:55 AM CT (T1 → T3). Quotes back 6:25 CT ≈ $2.00, trading scheduled 6:30 CT, but the first bar was 6:45 CT, opening at $1.75 (−78 %) — inside our bot's 6–10 AM CT window.</p>\n<h2>5. Ross evidence (S)</h2>\n<p>From the Ross study (FINAL_SUMMARY / FULL_READ_FINDINGS, F11, p.3750, IPO course slide; self-reported, not verified): \"A halt can reopen far from your stop. A stop is not a max-loss guarantee.\" Beginners should avoid \"dip buys on halt resumption.\" \"Halt indications are not tradable prices.\" 2016 record: one ticker, a +$3,000 first trade, then a re-entry after a second halt ≈ −$6,000. EZGO halts hurt him 3 times; he passed on SHPH because of its halt sequence.</p>\n<h2>6. Our paper bot and halts (V, read-only; proposals only, nothing changed)</h2>\n<ul>\n<li>The scanner/dashboard gets official halt messages (Massive LULD feed: indicator 17 halted / 18 resumed; dash.py reads the Nasdaq halts RSS — 6 \"halts fetch err\" lines on Dec 7, one at 8:38:08 CT).</li>\n<li>The <strong>engine</strong> guesses halts from bars (engine.py on_bar): regular hours only; no bars for 300–900 s; reopen ≥3 % from last close; ≥5,000 sh in the last 5 bars. Then it cancels armed orders, resets the pullback count and logs \"probable_halt\".</li>\n<li>Tested on every real pause Dec 1–8: it flags 213 of 472 overall, <strong>74 of 171 in 8:30–10:00 CT</strong>. Misses (can overlap): reopen moved &lt;3 % 79; volume &lt;5k 17; gap outside 5–15 min 7. SXTC 8:37 (reopen −0.2 %) → not flagged; SXTC 12:10 (65-min gap) → never flaggable.</li>\n<li>Dashboard band estimate (scanners.py luld_band / luld_from_bars): average of last 5 closes and <strong>doubles bands before 9:45 ET and from 3:35 ET for all stocks</strong>. At SXTC 8:37 CT it would show a lower band of $3.73 (doubled, old rule) vs the real $4.33.</li>\n<li>The bot traded SXTC at 6:19 AM CT (premarket): 138 sh @ $4.34, stop $4.25, out $4.24, −$15.14 — before any of the halts.</li>\n<li><strong>Proposed fixes (need the owner's yes):</strong> use the official halt messages in the engine; drop the opening doubling (keep the closing one only for Tier 1 and ≤$3); average real trades instead of 5 closes.</li>\n</ul>\n<h2>7. Counterexample / limits</h2>\n<p>Most pauses are small: the median reopen moved ~4 %, and 31 % went against the halt's direction. Halt risk is a tail, not the norm — but the tail is what sizing has to survive. One week of data is a sample, not a law. Gaps come from 1-minute bars, not auction prints (except the SXTC/FRSX tick examples).</p>\n<h2>8. Plan a position for a halt (5 steps)</h2>\n<ol>\n<li><strong>Know the bands.</strong> Reference × (1 ± %). The dashboard's band is an estimate; the SIP's band is the real one.</li>\n<li><strong>Size for the gap, not just the stop</strong> (E): risk $50, entry $4.40, stop $4.30. Stop-only size = $50 ÷ $0.10 = 500 sh; a down-halt that reopens one band lower (10 % ≈ $0.44) costs 500 × $0.54 = $270. Halt-aware size = $50 ÷ $0.54 = 92 sh; the gap case costs ≈ $49.68.</li>\n<li><strong>Don't buy right at the upper band</strong> — a pause there can reopen lower and trap you.</li>\n<li><strong>Never market-order the reopen.</strong> Wait 1–2 minutes; use limit orders.</li>\n<li><strong>Premarket has no pauses:</strong> size smaller, and know exactly who or what sends your exit.</li>\n</ol>\n<h2>9. Common mistakes and detection</h2>\n<ol>\n<li>Treating a stop as a maximum loss → compute the gap case before entry. 2. Buying right at the upper band → check the band before you click. 3. Chasing the reopen with a market order → limit only, wait. 4. Using old band math (opening doubling ended 2020) → doubling only 3:35–4:00 ET, Tier 1 or ≤$3. 5. Forgetting premarket has no pauses but news halts can come any time.</li>\n</ol>\n<h2>10. Guided practice</h2>\n<p>G1. Tier 2, reference $1.80 at 9:15 CT: both bands? (→ $1.44 / $2.16.) Same stock at 2:45 CT? (doubled 40 % → $1.08 / $2.52.)\nG2. Tier 2, reference $5.20 at 8:40 CT: lower band? (→ $4.68; no doubling.)\nG3. Drill from the video: 9:50 CT, Tier 2, reference $3.40 → upper band $3.74.</p>\n<h2>Independent practice</h2>\n<p>I1. Pick one halted stock from today's Nasdaq halt list (nasdaqtrader.com/trader.aspx?id=TradeHalts). Write the code, halt time and reopen time in CT, and the first reopen price vs the last price before the halt.\nI2. Re-size the example in §8 for a $2.40 Tier 2 stock (20 % band) with a $0.08 stop and $50 risk: stop-only size, gap-case loss, halt-aware size.\nI3 (paper). In Webull, place a paper limit order on a stock while it is halted (if one is): does the app accept it, queue it, or reject it? Write down exactly what you see (UNVERIFIED in this course).</p>\n<h2>11. Assessment</h2>\n<p>Video quiz Q1–Q5 + drill; answer key in docs/L07_quiz_answer_key.md. Pass = 5/5 with the reason for each, plus I2 correct.</p>\n<h2>12. Remediation</h2>\n<p>Missed band math → re-watch Part 2 and do G1–G2 twice. Missed limit state/reopen → re-watch Parts 3–4 (SXTC tick chart). Missed gap sizing → redo §8 step 2 with new numbers. Missed MWCB → re-watch Part 8 and say the levels and the 2:25 CT cutoff aloud.</p>\n<h2>13. Reference sheet</h2>\n<p>LULD 8:30 AM–3:00 PM CT only · Tier 2: &gt;$3 10 %, $0.75–$3 20 %, &lt;$0.75 min($0.15, 75 %) · Tier 1 &gt;$3 5 % · reference = 5-min average trade price · doubled 2:35–3:00 CT for Tier 1 and ≤$3 only · 15 s at band → 5-min pause (often longer) · reopen = auction, median move 4 %, 1 in 4 &gt;10 % (Dec 1–8) · news halts any time (T1 → T3) · MWCB −7 / −13 % → 15 min before 2:25 CT, −20 % → day over · size = risk ÷ (stop distance + one band).</p>\n<h2>Sources (accessed Dec 9 2026)</h2>\n<ul>\n<li>LULD Plan: https://www.luldplan.com/ (V) · Cboe LULD FAQ: https://www.cboe.com/us/equities/trading/offerings/luld/ (V)</li>\n<li>Nasdaq halt codes: https://www.nasdaqtrader.com/Trader.aspx?id=TradeHaltCodes (V) · Nasdaq halts RSS: https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts (V, Nov 23–Dec 8 saved in work/l7/)</li>\n<li>Nasdaq MWCB levels: https://www.nasdaqtrader.com/Trader.aspx?id=CircuitBreaker (V) · NYSE MWCB FAQ (V) · investor.gov circuit breakers (V) · SEC staff MWCB report 2021 (R)</li>\n<li>Massive (Polygon) SIP trades/quotes/bars via the paper bot's client, read-only, script piped over ssh stdin, nothing written on the server (V)</li>\n<li>Ross study files (S); rossbot engine.py / scanners.py / massive.py / dash.py, read-only (V)</li>\n</ul>",
+   "keyHtml": "<h1>Lesson L07 · Quiz and practice answer key (Halts, LULD, circuit breakers)</h1>\n<p>Educational only. Pass mark: 5/5 with the reason for each. A quiz score is not proof you're ready to trade.</p>\n<p><strong>Drill.</strong> 9:50 AM CT (10:50 ET), Tier 2, 5-minute average $3.40. Upper band? <strong>A $3.74</strong> — above $3 → 10 %: $3.40 × 1.10. B $4.08 = 20 % (wrong tier, or the old opening doubling, ended Feb 2020). C $3.57 = 5 % (Tier 1).</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Q</th>\n<th>Question</th>\n<th>Answer</th>\n<th>Why</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Tier 2, reference $2.50, 10 AM CT: upper band?</td>\n<td><strong>B $3.00</strong></td>\n<td>$0.75–$3.00 → 20 %: $2.50 × 1.20</td>\n</tr>\n<tr>\n<td>2</td>\n<td>How long at the band before a 5-min pause?</td>\n<td><strong>B 15 seconds</strong></td>\n<td>Limit state 15 s. SXTC: ask $4.33 at 8:36:57.5 CT, paused 8:37:12.5 CT</td>\n</tr>\n<tr>\n<td>3</td>\n<td>SXTC halted at $2.74, stop $2.60: where did the stop fill?</td>\n<td><strong>C about $0.62–$0.69</strong></td>\n<td>No fills in a halt; reopen cross 63,623 sh @ $0.69, then $0.62</td>\n</tr>\n<tr>\n<td>4</td>\n<td>7:15 AM CT, +30 % in one minute: LULD pause?</td>\n<td><strong>B No</strong></td>\n<td>LULD runs 8:30 AM–3:00 PM CT only; a news halt is still possible (IMUX)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>S&amp;P 500 −7 % at 1:00 PM CT?</td>\n<td><strong>B 15-minute market-wide halt</strong></td>\n<td>Level 1 before 3:25 PM ET (2:25 CT); 1 PM CT = 2 PM ET</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Guided practice.</strong> G1: $1.44 / $2.16; at 2:45 CT (doubled, ≤$3) $1.08 / $2.52. G2: $4.68. G3: $3.74.</p>\n<p><strong>I2.</strong> $2.40 is in the $0.75–$3 tier → 20 % band ≈ $0.48. Stop-only: $50 ÷ $0.08 = 625 sh; gap case 625 × ($0.08 + $0.48) = $350. Halt-aware: $50 ÷ $0.56 ≈ 89 sh (gap case ≈ $49.84).</p>\n<p><strong>Rubric for I1:</strong> code correct (LUDP/M/T1/T3…), times in CT, gap % computed with sign = 1 pt each.</p>"
+  },
+  {
+   "n": 8,
+   "status": "ready",
+   "title": "Cash, Margin, Settlement & Good-Faith Violations",
+   "short": "Cash, Margin, Settlement & Good-Faith Violations",
+   "unitCode": "C1",
+   "unit": "Accounts, rules, taxes & costs",
+   "duration": "14:27",
+   "video": "videos/lesson08.mp4",
+   "poster": "assets/img/lesson08_poster.jpg",
+   "thumb": "assets/img/lesson08_thumb.jpg",
+   "seconds": 866.5,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 50.8,
+     "label": "PART 1",
+     "title": "Two kinds of account"
+    },
+    {
+     "t": 103.9,
+     "label": "PART 2",
+     "title": "Settlement: T plus one"
+    },
+    {
+     "t": 158.6,
+     "label": "PART 3",
+     "title": "Settled and unsettled cash"
+    },
+    {
+     "t": 185.7,
+     "label": "PART 4",
+     "title": "The good faith violation"
+    },
+    {
+     "t": 236.4,
+     "label": "PART 5",
+     "title": "Free riding: the harsher cousin"
+    },
+    {
+     "t": 262.1,
+     "label": "PART 6",
+     "title": "Replay: the bot's real morning, in a cash account"
+    },
+    {
+     "t": 354.5,
+     "label": "PART 7",
+     "title": "A bigger sample, and what it says about our bot"
+    },
+    {
+     "t": 407.4,
+     "label": "PART 8",
+     "title": "The pattern day trader rule, and what replaced it"
+    },
+    {
+     "t": 467.4,
+     "label": "PART 9",
+     "title": "What Webull says, and what to check"
+    },
+    {
+     "t": 519.5,
+     "label": "PART 10",
+     "title": "Ross: small account vs big account"
+    },
+    {
+     "t": 575.7,
+     "label": "PART 11",
+     "title": "Your $985: a settled-cash plan"
+    }
+   ],
+   "videoAbout": "The paper bot's 5 real Dec 8 trades replayed in a $1,000 cash account with settled and unsettled cash tanks, cash vs margin, T+1 settlement on a December calendar, good-faith violations and Webull's penalty ladder, free riding, the bot's backtests replayed, the old PDT rule and FINRA 26-10, Webull's conflicting pages, Ross's account resets, a settled-cash plan for $985, a drill and a 5-question quiz.",
+   "learn": [
+    "Work out settlement dates, including weekends and holidays.",
+    "Tell a good-faith violation from free riding.",
+    "Know what the new FINRA rule changes and what it doesn't."
+   ],
+   "takeaways": [
+    "Most stock trades settle one business day later (T+1). A Friday sale settles Monday.",
+    "A good-faith violation is buying with unsettled money and selling before it settles. At Webull, 3 of them mean settled funds only for 90 days.",
+    "Replayed in a $1,000 cash account, the bot's Dec 8 trades 3, 4 and 5 would have been violations, even though the paper result was +$6.86.",
+    "Under $2,000 of margin equity there's no leverage. At about $985 you trade your own cash.",
+    "Before every buy in a cash account, ask: is this no bigger than the settled cash I have left? Which day-trading rule applies to your account is still unverified."
+   ],
+   "extras": [],
+   "quiz": [
+    {
+     "q": "You sell a stock on Friday Dec 11 at 9 AM CT. When does that cash settle?",
+     "opts": [
+      "Friday, Dec 11",
+      "Monday, Dec 14",
+      "Tuesday, Dec 15"
+     ],
+     "ans": 1,
+     "why": "T+1 counts business days, so Friday's sale settles Monday. Webull settles trades made before 8 PM ET (7 PM CT) on the next business day (FAQ 11160)."
+    },
+    {
+     "q": "$1,000 settled. You buy $240 and $221 (both sold), then buy $627. Is selling the $627 today a GFV?",
+     "opts": [
+      "No, it's under $1,000",
+      "Yes: about $88 of it is unsettled cash",
+      "Only if the trade loses"
+     ],
+     "ans": 1,
+     "why": "$1,000 − $240.50 − $220.99 = $538.51 settled left, so $88.05 came from unsettled sale proceeds. This was the bot's real 3rd trade on Dec 8."
+    },
+    {
+     "q": "What does Webull do after a 4th Good Faith Violation?",
+     "opts": [
+      "Nothing",
+      "Settled funds only for 90 days",
+      "Liquidate only for 90 days"
+     ],
+     "ans": 2,
+     "why": "FAQ 10775: 3 GFVs → settled funds only for 90 days; 4 → liquidate only for 90 days. Each expires 1 year and 1 day after its due date, and a deposit can't erase one."
+    },
+    {
+     "q": "A $985 margin account under the new FINRA rule. How much leverage?",
+     "opts": [
+      "4× intraday",
+      "2× overnight",
+      "None"
+     ],
+     "ans": 2,
+     "why": "Leverage needs $2,000 of equity (FINRA; Webull FAQ 10950). Below that a margin account trades only your own cash."
+    },
+    {
+     "q": "You sell on Thursday Dec 24 2026. When does it settle?",
+     "opts": [
+      "Friday, Dec 25",
+      "Monday, Dec 28",
+      "Tuesday, Dec 29"
+     ],
+     "ans": 1,
+     "why": "Dec 25 is an NYSE holiday and Dec 26–27 is a weekend, so the next business day is Monday Dec 28. (Dec 24 also closes early, at noon CT.)"
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L08 (Dept C1): Cash vs margin, settlement (T+1), settled funds, cash-account violations — and how PDT → FINRA 26-10 interacts</h1>\n<p>Video: <code>Lesson08_Cash_Margin_Settlement_GFV.mp4</code> (+ <code>.srt</code>). Educational only, paper trading only, no profit promises, not account advice. V = verified this run from an official page or data; R = reported by a secondary source; S = Ross's self-reported material; E = example / made-up numbers; I = inferred / our calculation.</p>\n<h2>1. Capability</h2>\n<p>Before any buy in a cash account, say whether the money is <strong>settled</strong> or <strong>unsettled</strong> and whether selling that position today would be a <strong>Good Faith Violation (GFV)</strong>; compute a settlement date (T+1, business days, holidays); tell a GFV from <strong>free riding</strong>; know what changes (and what doesn't) between a cash and a margin account under FINRA Notice 26-10; and run a settled-cash plan for a ≈ $985 account.</p>\n<h2>2. Prerequisites and connection</h2>\n<p>A3 (L04): equity and buying power, Webull's $2,000 margin minimum. L02 §7 introduced the five-point Webull account check and one GFV practice item (I3); this lesson goes deeper: settlement mechanics, the rule text, penalties, free riding, the bot's real trades in a cash account, the PDT → 26-10 change. L06: the overnight session and the holiday calendar. Next: <strong>C2 (L09)</strong> — FINRA 26-10 intraday margin in detail and reading Webull buying power / per-stock limits.</p>\n<h2>3. Explanation</h2>\n<p><strong>Two account types.</strong></p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th></th>\n<th>Cash account</th>\n<th>Margin account</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Pay for buys</td>\n<td>100 % with your own money</td>\n<td>broker may lend against your securities</td>\n</tr>\n<tr>\n<td>Leverage</td>\n<td>none</td>\n<td>only with ≥ <strong>$2,000</strong> equity (FINRA investor page, V); Webull same (FAQ 10950, V)</td>\n</tr>\n<tr>\n<td>Short selling</td>\n<td>no</td>\n<td>yes, Webull needs ≥ $2,000 margin equity (FAQ 253, V)</td>\n</tr>\n<tr>\n<td>Day trades</td>\n<td>unlimited <strong>with settled cash</strong> (Webull FAQ 10954 / 11160, V via L02)</td>\n<td>old PDT rule, or 26-10 intraday margin once the broker applies it</td>\n</tr>\n<tr>\n<td>Settlement violations</td>\n<td>GFV, free riding, 90-day freeze</td>\n<td>not GFVs (cash-account concept, I)</td>\n</tr>\n<tr>\n<td>Extra risks</td>\n<td>—</td>\n<td>interest; maintenance ≥ 25 % of long market value, intraday under 26-10 (V); firm can sell without notice (investor.gov, V via L04)</td>\n</tr>\n</tbody>\n</table></div>\n<p>Below $2,000 a margin account can still trade, <strong>unleveraged, with only your own cash</strong> (FINRA investor page, V).</p>\n<p><strong>Settlement.</strong> Trade date = T. Since <strong>May 28 2024</strong> most U.S. securities settle <strong>T+1</strong> (SEC Rule 15c6-1 amendments; SEC T+1 FAQ and investor.gov bulletin, V). History: ~T+5 → T+3 (1993) → T+2 (2017) → T+1 (2024) (SEC statement 2024-62, V). Webull: stocks/ETFs/options settle the next business day <strong>if traded before 8:00 PM ET (7:00 PM CT)</strong> (FAQ 11160, V); overnight-session trades after that settle a day later (I). Business days skip weekends and NYSE holidays (V, L06 calendar): Fri → Mon; <strong>Thu Dec 24 2026 → Mon Dec 28</strong> (Dec 25 closed); Thu Dec 31 2026 → Mon Jan 4 2027 (Jan 1 closed). Settlement also needs the banks open; check the settlement date on your trade confirmation when in doubt (I).</p>\n<p><strong>Two buckets.</strong> Settled cash = paid for, free. Unsettled cash = sale proceeds not yet settled. <strong>Webull cash buying power = settled + unsettled + eligible instant-deposit credit</strong> (FAQ 11160, V), so the app lets you <em>buy</em> with unsettled money; the issue is the <em>sale</em>. FAQ 11160 also says that if you sell a position bought with unsettled funds before they settle, your buying power doesn't fully recover until the original funds settle (V).</p>\n<p><strong>Good Faith Violation (Webull FAQ 10775, V).</strong> \"A Good Faith Violation occurs when a stock is bought using unsettled funds and then sold before the original funds have settled.\" Webull's example: sell ABC Monday (settles Tuesday), use the proceeds to buy XYZ Monday, sell XYZ Monday → GFV.</p>\n<ul>\n<li>After <strong>3</strong> GFVs: settled funds only for <strong>90 days</strong>, starting the day after the 3rd.</li>\n<li>After <strong>4</strong>: <strong>liquidate only</strong> for 90 days.</li>\n<li>GFVs <strong>can't be cleared</strong> by deposits or liquidation; each expires 1 year and 1 day after its due date.</li>\n<li>Other brokers may count and restrict differently (check your own broker's page).</li>\n<li>The name: Regulation T lets a broker accept a cash-account buy if it \"accepts in good faith the customer's agreement that the customer will promptly make full cash payment for the security or asset before selling it\" (12 CFR 220.8(a)(1)(ii), V). Calling a breach a \"good faith violation\" is industry usage (I).</li>\n</ul>\n<p><strong>Free riding (V: 12 CFR 220.8(c); investor.gov \"Freeriding\" and \"Trading in Cash Accounts\" bulletin, updated Aug 7 2026).</strong> Buying a security and selling it <strong>before paying for it</strong> — the sale proceeds of that same security pay for the purchase. Reg T: the privilege of delaying payment is withdrawn for <strong>90 calendar days</strong> (the \"freeze\"); during it you can still buy, but must pay in full on trade date. One occurrence is enough. Webull: unsettled funds are excluded from cash buying power for 90 calendar days (FAQ 11160, V). The freeze is avoided if full payment arrives by settlement with funds that aren't the sale proceeds (bulletin, V).</p>\n<p><strong>PDT → FINRA Regulatory Notice 26-10 (V: notice + FINRA investor page).</strong></p>\n<ul>\n<li>Old rule (≈ 25 years, \"nearly a quarter of a century\"): in a <strong>margin</strong> account, 4+ day trades in 5 business days → pattern day trader → $25,000 minimum equity to keep day trading (Webull FAQ 10954 text, V). Cash accounts had no count → the usual small-account workaround.</li>\n<li>26-10: published Apr 20 2026, <strong>effective Jun 4 2026</strong>, members may <strong>phase in until Oct 20 2027</strong>. Replaces the day-trading margin rules \"in their entirety\": no day-trade count, no PDT designation, no $25,000 minimum. New Rule 4210(d)(2): members determine an <strong>intraday margin deficit</strong> (highest shortfall after an \"IML-reducing\" transaction); it must be satisfied as promptly as possible; outstanding until satisfied or the 15th business day; a customer who <strong>makes a practice</strong> of not satisfying deficits by the 5th business day gets a <strong>90-day freeze</strong> on creating debit balances/short positions (deficits ≤ the lesser of 5 % of equity or $1,000, or extraordinary circumstances, don't count as a practice). Maintenance margin (25 %) now applies through the day. Firms may monitor in real time and block trades, or compute once at end of day.</li>\n<li>It's a <strong>margin</strong> rule: cash-account settlement, GFVs and free riding are unchanged (I from the rule's scope: it amends Rule 4210 margin requirements; \"other than a good faith account\").</li>\n</ul>\n<p><strong>Webull's pages (read Dec 9 2026, V) conflict.</strong> webull.com/pdt-info: \"Old PDT Rule (Ending June 3rd, 2026)\", \"New intraday trading margin regulations (Effective June 4th, 2026)\", \"Accounts are not restricted by number of day trades\", margin calls become \"Intraday Margin Deficit (IMD) Calls\". FAQ 10954 still describes the 3-in-5 limit, \"Day Trades Left\", PDT flags/resets, and says \"We will share more information on when we will implement the new rules as the effective date approaches.\" → <strong>Which rule applies to his account is UNVERIFIED.</strong></p>\n<h2>4. Worked example (real data): the paper bot's Tue Dec 8 morning replayed in a $1,000 cash account</h2>\n<p>Source: ross_match live paper ledger (read-only via ssh, work/l8/fetch8.py → work/l8/raw8.json → src/data_l8.py → data/l8.json). Fills are simulated. Allocation rule: buys use settled cash first, then unsettled (I: common practice; Webull doesn't publish its allocation).</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>#</th>\n<th>Buy (CT)</th>\n<th>Shares @ price</th>\n<th>Cost</th>\n<th>Paid from</th>\n<th>Sold (CT)</th>\n<th>Status</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>6:21</td>\n<td>65 CRE @ $3.70</td>\n<td>$240.50</td>\n<td>settled</td>\n<td>6:33</td>\n<td>OK</td>\n</tr>\n<tr>\n<td>2</td>\n<td>6:48</td>\n<td>41 FRSX @ $5.39</td>\n<td>$220.99</td>\n<td>settled (left: $538.51)</td>\n<td>6:51</td>\n<td>OK</td>\n</tr>\n<tr>\n<td>3</td>\n<td>6:52</td>\n<td>178 CRE @ $3.52</td>\n<td>$626.56</td>\n<td>$538.51 settled + <strong>$88.05 unsettled</strong></td>\n<td>7:01</td>\n<td><strong>GFV #1</strong></td>\n</tr>\n<tr>\n<td>4</td>\n<td>7:22</td>\n<td>113 CRE @ $3.65</td>\n<td>$412.45</td>\n<td><strong>unsettled</strong></td>\n<td>7:27</td>\n<td><strong>GFV #2</strong></td>\n</tr>\n<tr>\n<td>5</td>\n<td>7:42</td>\n<td>73 CRE @ $3.67</td>\n<td>$267.91</td>\n<td><strong>unsettled</strong></td>\n<td>7:47</td>\n<td><strong>GFV #3</strong></td>\n</tr>\n</tbody>\n</table></div>\n<p>Total bought $1,768.41 on $1,000. Paper P&amp;L +$6.86 (bot fee model). Under Webull's rule, 3 GFVs → settled funds only from Wed Dec 9 for 90 days (≈ Mar 9 2027) (I).\n<strong>Settled-cash-only version (E on real prices):</strong> trades 1–2 unchanged, trade 3 cut to 152 sh ($538.51 ÷ $3.52), trades 4–5 skipped → <strong>+$5.27</strong> (model fees $0.0035/sh/side) vs +$6.86, <strong>0 GFVs</strong>.</p>\n<p><strong>Bigger sample (V ledger, I replay).</strong> Bot profile <code>exact</code>, runs <code>bt_insample_verified</code> (Jun 3–Aug 28 2026: 22 days, 44 trades) and <code>bt_oos_verified</code> (Sep 14–Dec 4 2026: 20 days, 31 trades); each day restarted at $1,000 settled; trades larger than all cash skipped.</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Sample</th>\n<th>Trades</th>\n<th>Fit in settled cash</th>\n<th>GFV</th>\n<th>Bigger than all cash</th>\n<th>3rd GFV</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>In-sample</td>\n<td>44</td>\n<td>28</td>\n<td>11</td>\n<td>5</td>\n<td>Jul 13 2026</td>\n</tr>\n<tr>\n<td>Out-of-sample</td>\n<td>31</td>\n<td>17</td>\n<td>5 (4 on Nov 10, a 5-trade day)</td>\n<td>9</td>\n<td>Nov 10 2026</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td><strong>75</strong></td>\n<td><strong>45</strong></td>\n<td><strong>16</strong></td>\n<td><strong>14</strong></td>\n<td>—</td>\n</tr>\n</tbody>\n</table></div>\n<p>The \"bigger than all cash\" trades exist because profiles.json <code>base.account.buying_power_multiple = 6.0</code> (\"6x leverage at an international broker\", Ross P1 PDF), with no leverage only below $5. A U.S. account under $2,000 has 1× (V: FINRA). <code>rossbot/engine.py buying_power()</code> = equity × multiple; there is <strong>no settled-cash model</strong> anywhere in the engine (grep, V).\n<strong>Proposals (not made; need the owner's yes):</strong> (1) a cash-account mode that tracks settled vs unsettled cash and sizes each buy to the settled cash left (or marks it \"hold overnight\"); (2) <code>buying_power_multiple 1.0</code> for any profile meant to mirror a U.S. account under $2,000.</p>\n<h2>5. Ross evidence (S)</h2>\n<ul>\n<li>Small Account Challenge reset history: 6× margin → Webull no-leverage → Webull cash reset (\"Cash Acct with No Leverage\", contradiction C9) → Robinhood → Schwab 2× → Webull $2,000 margin. Nov–Dec 2026 run: \"Individual Margin\", NAV $2,000, intraday BP $8,000, overnight BP $4,000 (pp. 9727, 9911–9943).</li>\n<li>Day 2 (Tue Dec 1): 14 rounds, PARA rounds of about $2,900 each, TAV $3,091.42 → $4,192.94. <strong>In a cash account (I):</strong> only round 1 fits in settled cash; rounds 2+ would be bought with unsettled proceeds and sold the same day → GFV #3 by round 4 → settled-only, #4 → liquidate-only. That pace is only possible on margin.</li>\n<li>Dec 2: small account +$944.19 vs big account (Lightspeed, full margin) −$73,493.40 on the same tickers. Account rules change what you <em>can</em> do, not your edge.</li>\n<li>The bot's 6× default came from Ross's offshore-broker remark (P1 PDF: \"6x leverage at an international broker\").</li>\n</ul>\n<h2>6. Counterexample / limits</h2>\n<ul>\n<li>The bot's $6.86 vs $5.27: respecting settled cash barely changed the result that day — on another day skipping trades 4–5 could cost a winner or save a loser. Settled-cash rules are about staying unrestricted, not about P&amp;L.</li>\n<li>A GFV needs a <strong>sale before settlement</strong>. Buying with unsettled cash and holding to the next business day is fine. Day trading in a cash account with settled cash is unlimited.</li>\n<li>Our replay assumes settled-first allocation and a daily reset to $1,000; a real account carries P&amp;L and unsettled cash across days.</li>\n</ul>\n<h2>7. Your ≈ $985: a settled-cash plan (if the account is a cash account)</h2>\n<ol>\n<li>Before every buy: <strong>is this buy ≤ the settled cash left?</strong> Yes → sell any time. No → smaller, or be ready to hold until the cash settles.</li>\n<li>Daily budget = <strong>settled cash at the open</strong>, shared by all trades: 1 × $985, or 2 × ≈ $490, or 4 × ≈ $245 (E).</li>\n<li>Today's sales = tomorrow's settled cash (T+1).</li>\n<li>Write the settled number on the morning plan, read from the app.</li>\n<li>Count GFVs (12-month window). At Webull 3 restricts you; treat even 1 as a stop sign.\n<strong>If Webull applies 26-10 to his account:</strong> a margin account under $2,000 = no leverage, no day-trade count, no GFV concept; same-day reuse of sale proceeds in a margin account is generally allowed (R: brokerage-review.com) — <strong>UNVERIFIED for his account; confirm with Webull support in writing before changing anything. This is not a recommendation to switch.</strong></li>\n</ol>\n<h2>8. Common mistakes and detection</h2>\n<ol>\n<li>Treating buying power as settled cash → read \"settled cash\" separately before each buy. 2. Thinking day trading in a cash account is the violation → it's using unsettled money and selling before it settles. 3. Forgetting weekends/holidays → check the NYSE calendar (Dec 25, Jan 1). 4. Believing 26-10 ended GFVs → it's a margin rule. 5. Copying a bot/trader whose sizes assume leverage you don't have (bot 6×, Ross 4× intraday).</li>\n</ol>\n<h2>9. Guided practice</h2>\n<p>G1. Sell Tue Dec 22 at 8 AM CT. Settles? (Wed Dec 23.) Sell Thu Dec 31? (Mon Jan 4 2027.)\nG2. Cash, $985 settled, Mon. Buy $600 at 7:00 CT, sell 7:30 for $640. Buy $300 at 8:00 CT. GFV if sold today? (No: $385 settled was still left.) Then buy $300 more at 9:00 CT and sell at 9:30? (Yes: $85 settled left, $215 from unsettled proceeds.)\nG3. Drill from the video (answer B): $185 settled left; $450 buy needs $265 unsettled → GFV if sold today; safe 61 sh × $3.00 = $183.</p>\n<h2>Independent practice</h2>\n<p>I1. Open your Webull app: write the account type (Cash/Margin), whether \"Day Trades Left\" appears, and the settled vs unsettled cash numbers if shown. Ask support in writing which day-trading rule applies to your account.\nI2. Replay your own (or a paper) trading day with the five rules: which buys would have been GFVs?\nI3. Explain in two sentences the difference between a GFV and free riding, with one example each.</p>\n<h2>10. Assessment</h2>\n<p>Video drill + quiz Q1–Q5 (key: docs/L08_quiz_answer_key.md). Pass = 5/5 with reasons, plus G2 correct.</p>\n<h2>11. Remediation</h2>\n<p>Missed settlement dates → re-watch Part 2 and do G1. Missed GFV logic → re-watch Parts 3–4 and the replay (Part 6), redo G2 with a written bucket table. Confused GFV vs free riding → Part 5 + I3. Confused PDT/26-10 → Part 8–9; remember \"margin rule, phase-in to Oct 20 2027, check the app\".</p>\n<h2>12. Reference sheet</h2>\n<p>Cash = your money, settled + unsettled · T+1 business days (since May 28 2024) · Webull: trades before 8 PM ET / 7 PM CT settle next business day · Fri → Mon · Dec 24 → Dec 28 · Webull cash BP = settled + unsettled + instant deposit · GFV = buy with unsettled, sell before it settles · Webull: 3 → settled only 90 d, 4 → liquidate only 90 d, expire 1 yr + 1 d, can't be cleared · free riding = never paid, one → 90-day freeze · leverage &amp; shorting need $2,000 · 26-10: no PDT/$25K (margin), eff. Jun 4 2026, phase-in to Oct 20 2027 · Webull pages conflict → check \"Day Trades Left\".</p>\n<h2>Sources (accessed Dec 9 2026)</h2>\n<ul>\n<li>FINRA Regulatory Notice 26-10: https://www.finra.org/rules-guidance/notices/26-10 (V) · FINRA \"Understanding the New Intraday Margin Requirements\": https://www.finra.org/investors/insights/intraday-margin-requirements (V)</li>\n<li>12 CFR 220.8 (Reg T cash account): https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-220/section-220.8 (V)</li>\n<li>investor.gov \"Freeriding\": https://www.investor.gov/introduction-investing/investing-basics/glossary/freeriding (V) · \"Trading in Cash Accounts\" bulletin: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-9 (V)</li>\n<li>SEC T+1: https://www.sec.gov/exams/educationhelpguidesfaqs/t1-faq (V) · https://www.sec.gov/newsroom/press-releases/2024-62 (V) · investor.gov T+1 bulletin (V)</li>\n<li>Webull FAQ 11160 Buying Power: https://www.webull.com/help/faq/11160-Buying-Power (V) · FAQ 10775 Margin Calls in a Cash Account: https://www.webull.com/help/faq/10775-Margin-Calls-in-a-Cash-Account (V) · FAQ 10954 Day Trading Rules: https://www.webull.com/help/faq/10954 (V) · https://www.webull.com/pdt-info (V)</li>\n<li>Secondary (R): greenwick.trade (Nov 2026); brokerage-review.com Webull unsettled cash (Nov 2026)</li>\n<li>Paper bot ledger + config + engine (read-only, V); Ross study FINAL_SUMMARY §11–12, C9, DIGEST (S)</li>\n</ul>",
+   "keyHtml": "<h1>Lesson L08 · Quiz and practice answer key (Cash vs margin, settlement, GFV, free riding, PDT → 26-10)</h1>\n<p>Educational only. Pass mark: 5/5 with the reason for each, plus G2. A quiz score is not proof you're ready to trade.</p>\n<p><strong>Drill.</strong> Cash, $985 settled. 7:05 CT buy 200 @ $4.00 ($800), sell 7:20 for $820; 7:45 buy 150 @ $3.00 ($450); sell 8:10? <strong>B — Yes, GFV; largest safe buy ≈ $185 (61 sh × $3.00 = $183).</strong> $985 − $800 = $185 settled; the $450 buy uses $265 unsettled. A (buying power $1,005) confuses buying power with settled cash. C is wrong: up to $185 is safe. Acceptable alternative: \"hold the $450 position until the next business day\".</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Q</th>\n<th>Question</th>\n<th>Answer</th>\n<th>Why</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Sell Fri Dec 11, 9 AM CT: settles?</td>\n<td><strong>B Mon Dec 14</strong></td>\n<td>T+1 business days; before 7 PM CT (8 PM ET)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>$1,000 settled; buys $240.50, $220.99 (both sold), then $626.56: sell today = GFV?</td>\n<td><strong>B Yes, $88.05 unsettled</strong></td>\n<td>$538.51 settled &lt; $626.56 (the bot's real 3rd trade Dec 8)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Webull after a 4th GFV?</td>\n<td><strong>C Liquidate only, 90 days</strong></td>\n<td>FAQ 10775: 3 → settled funds only 90 d; 4 → liquidate only 90 d</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$985 margin account under 26-10: leverage?</td>\n<td><strong>C None</strong></td>\n<td>Leverage needs $2,000 equity (FINRA; Webull FAQ 10950)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Sell Thu Dec 24 2026: settled?</td>\n<td><strong>B Mon Dec 28</strong></td>\n<td>Fri Dec 25 NYSE holiday</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Guided practice.</strong> G1: Wed Dec 23; Mon Jan 4 2027. G2: first $300 buy OK ($385 settled left → $85 after); second $300 buy uses $215 unsettled → GFV if sold that day. G3: B as above.</p>\n<p><strong>Rubric I1 (5 pts):</strong> account type with exact label (1), Day Trades Left present/absent (1), settled and unsettled numbers (1), support question sent in writing (1), reply saved (1).</p>\n<p><strong>Rubric I3 (4 pts):</strong> correct GFV definition (1) + example (1); correct free-riding definition (1) + example (1).</p>"
+  },
+  {
+   "n": 9,
+   "status": "ready",
+   "title": "FINRA 26-10 Intraday Margin & Your Real Buying Power",
+   "short": "FINRA 26-10 Intraday Margin & Your Real Buying Power",
+   "unitCode": "C2",
+   "unit": "Accounts, rules, taxes & costs",
+   "duration": "14:10",
+   "video": "videos/lesson09.mp4",
+   "poster": "assets/img/lesson09_poster.jpg",
+   "thumb": "assets/img/lesson09_thumb.jpg",
+   "seconds": 849.6,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 61.8,
+     "label": "PART 1",
+     "title": "The one number behind a margin account"
+    },
+    {
+     "t": 114.2,
+     "label": "PART 2",
+     "title": "What lowers it, and where leverage comes from"
+    },
+    {
+     "t": 169.6,
+     "label": "PART 3",
+     "title": "The deficit: the deepest dip, not the sum"
+    },
+    {
+     "t": 216.8,
+     "label": "PART 4",
+     "title": "The clocks: 5th and 15th business day"
+    },
+    {
+     "t": 273.4,
+     "label": "PART 5",
+     "title": "How a broker enforces it"
+    },
+    {
+     "t": 310.3,
+     "label": "PART 6",
+     "title": "Webull's per-stock leverage"
+    },
+    {
+     "t": 389.4,
+     "label": "PART 7",
+     "title": "Real prices: the bot's Dec 8 trades in a $2,000 margin account"
+    },
+    {
+     "t": 468.3,
+     "label": "PART 8",
+     "title": "What this means for our paper bot"
+    },
+    {
+     "t": 523.0,
+     "label": "PART 9",
+     "title": "Ross: $2,000 that shows $8,000"
+    },
+    {
+     "t": 560.1,
+     "label": "PART 10",
+     "title": "Read your own app: six checks"
+    }
+   ],
+   "videoAbout": "Ross's real QXL order ticket on Dec 3 rejected at 972 shares and 1/1 leverage despite $22,566 of intraday buying power, the intraday margin level as a gauge, which trades lower it, the deficit as the deepest dip on a real day of bot trades, the 5th and 15th business-day clocks on a December calendar, real-time blocking vs end-of-day calls, Webull's price tiers, the bot's Dec 8 trades replayed in a $2,000 margin account, a six-step app check, a drill and a 5-question quiz.",
+   "learn": [
+    "Know your margin cushion before any buy in a margin account.",
+    "Find the real maximum shares for a stock, not just your buying power.",
+    "Understand what happens if a trade pushes your cushion below zero."
+   ],
+   "takeaways": [
+    "A day's margin deficit is the deepest dip of the day, not the sum of every shortfall.",
+    "Webull's price tiers: above $5 allows 4× intraday, $3–$4.99 allows 2×, and under $2.99 allows none.",
+    "The order ticket's Max Shares and Leverage are your real limit. Ross's QXL ticket allowed only 972 shares at 1/1, despite $22,566 of buying power.",
+    "A deficit has to be covered as promptly as possible. Missing the 5th business day repeatedly can mean a 90-day freeze on new debit.",
+    "Replayed in a $2,000 margin account with tier-legal sizing, the bot's Dec 8 trades lost $415.34 (−21%), against +$6.86 on its $1,000 paper setup."
+   ],
+   "extras": [],
+   "quiz": [
+    {
+     "q": "Under FINRA 26-10, what is a day's intraday margin deficit?",
+     "opts": [
+      "The sum of every shortfall",
+      "The deepest negative IML after a trade",
+      "Day trades × $25,000"
+     ],
+     "ans": 1,
+     "why": "Rule 4210(a)(19): the largest negative IML after any IML-reducing trade that day."
+    },
+    {
+     "q": "At Webull, a long stock at $2.50. Using the table, how much leverage?",
+     "opts": [
+      "4×",
+      "2×",
+      "None (1×)"
+     ],
+     "ans": 2,
+     "why": "Webull FAQ 559: below $2.99 → 100% initial and maintenance → no leverage."
+    },
+    {
+     "q": "Equity $5,641.56. The stock is set to 1/1. Limit $5.80. Max shares?",
+     "opts": [
+      "972",
+      "1,945",
+      "3,890"
+     ],
+     "ans": 0,
+     "why": "$5,641.56 ÷ $5.80 = 972.7 → 972 (Ross's QXL ticket, Dec 3)."
+    },
+    {
+     "q": "A $2,000 margin account, an $80 deficit. Does it count toward a 'practice'?",
+     "opts": [
+      "Yes, every deficit counts",
+      "No: under the $100 de minimis",
+      "Only if it's over $1,000"
+     ],
+     "ans": 1,
+     "why": "De minimis = lesser of 5% of equity or $1,000 = $100 here. Still must be covered."
+    },
+    {
+     "q": "A deficit on Fri Dec 18 2026. Which is the 5th business day after it?",
+     "opts": [
+      "Wed Dec 23",
+      "Fri Dec 25",
+      "Mon Dec 28"
+     ],
+     "ans": 2,
+     "why": "Dec 21, 22, 23, 24 = 1–4; Dec 25 market holiday; Mon Dec 28 = 5."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L09 (Dept C2): FINRA 26-10 intraday margin in detail — and reading your real Webull buying power, stock by stock</h1>\n<p>Video: <code>Lesson09_Intraday_Margin_Real_Buying_Power.mp4</code> (+ <code>.srt</code>). Educational only, paper trading only, no profit promises, not account advice. V = verified this run from an official page or data; R = reported by a secondary source; S = Ross's self-reported material; E = example / made-up numbers; I = inferred / our calculation. \"Real prices, example sizes\" means the prices and times are real and the share counts are ours.</p>\n<h2>1. Capability</h2>\n<p>For any margin account and any stock: compute the <strong>intraday margin level (IML)</strong> before and after a buy, say whether the buy creates an <strong>intraday margin deficit</strong> and how big it is (the deepest dip, not the sum), count the <strong>5th and 15th business days</strong> with holidays, apply the <strong>de minimis</strong> test, and compute the <strong>real</strong> maximum shares from the stock's requirement (Webull price tier or a per-stock override) instead of the big \"Intraday BP\" number. Then read all of it off your own app.</p>\n<h2>2. Prerequisites and connection</h2>\n<p>A3 (L04): equity, buying power, leverage. C1 (L08): cash vs margin, the $2,000 leverage floor, the PDT → 26-10 overview and Webull's conflicting pages (not repeated here). B1 (L02): limit vs market orders (the 115% premarket buffer below). Next: <strong>C3 (L10)</strong> — what a trade really costs: commissions, spread, regulatory fees, slippage, data.</p>\n<h2>3. Explanation</h2>\n<p><strong>The rule text (FINRA Rule 4210 as amended by Regulatory Notice 26-10; read on finra.org Dec 9 2026, V).</strong></p>\n<ul>\n<li><strong>(a)(17) IML</strong> = \"the amount of cash that the customer could withdraw while still having the maintenance margin required\" by Rule 4210 (other than (d)(2)), or, if negative, \"the amount of additional cash … that the customer would need to deposit\".</li>\n<li><strong>(a)(18) IML-reducing transaction</strong> = \"any purchase or sale … that has the effect of reducing the account's IML\", the expiration of a long option that reduces it, and \"any withdrawal of cash or securities\". Examples (RN 26-10): a short sale; a purchase other than to cover a short. Selling a long position usually <em>raises</em> the IML (its requirement is released) (I).</li>\n<li><strong>(a)(19) Intraday margin deficit</strong> = for a day with any IML-reducing transaction, an amount \"not less than the absolute value of the largest negative IML (if any) with respect to any IML-reducing transaction … during such day\". → <strong>the deepest dip, not the sum; no day-trade count.</strong></li>\n<li><strong>(d)(2)(B) computation options</strong> (RN 26-10, V): a member may treat sweep deposits as a credit; may use values more recent than execution price/previous close; may allocate \"as of\" actions; <strong>may treat all deposits/withdrawals and any closing of a position open at the start of the day as occurring at the start of the day</strong>; may treat legs of a spread as simultaneous; and <strong>if the order of activities can't be shown, the IML is computed assuming the order that gives the highest deficit</strong>.</li>\n<li><strong>(d)(2)(C) satisfaction</strong>: \"as promptly as possible\"; satisfied by net deposits or other IML increases \"from the end of such day to the end of a subsequent day\"; outstanding until satisfied or until the close of the <strong>15th business day</strong> after the deficit.</li>\n<li><strong>(d)(2)(D) 90-day freeze</strong>: a customer who <strong>makes a practice</strong> of not satisfying deficits promptly <strong>and</strong> misses the <strong>5th business day</strong> must be prevented from creating/increasing a short position or debit balance for <strong>90 calendar days</strong> after that 5th day (or until satisfied). Not counted as a practice: deficits <strong>≤ the lesser of 5 % of equity or $1,000</strong>, or extraordinary circumstances.</li>\n<li><strong>Enforcement choice</strong> (FINRA investor page, V): real-time monitoring that blocks deficit-creating trades, or a single end-of-day computation and a call, or both. Maintenance (≥ 25 % of long margin-eligible market value) now applies all day; firms may require more.</li>\n<li><strong>$2,000 floor</strong> (Rule 4210(b)(4), V): initial equity of at least $2,000, \"except that cash need not be deposited in excess of the cost of any security purchased\" → under $2,000 you trade your own cash (FINRA investor page, V).</li>\n</ul>\n<p><strong>Leverage from the requirement (I, consistent with Webull FAQ 1117, V).</strong> A buy of $X in a stock with requirement r lowers IML by r·X (at execution price). So the most you can buy with IML = E is E / r: 25 % → 4×, 50 % → 2×, 100 % → 1×. Webull: \"Required Buying Power = Trade Amount ÷ Leverage\", \"Margin Requirement = 1 ÷ Leverage\", \"Intraday Buying Power is calculated as 4X your account's Margin Excess\", \"Overnight Buying Power … 2X the lesser of your account's SMA or Margin Excess\", a 25 % maintenance stock → up to 4×, a 100 % stock → no leverage, and \"the confirmation screen will show you the maximum number of shares you can purchase based on that stock's specific requirements\" (FAQ 1117, V). Margin excess = margin equity − maintenance requirement (FAQ 10950, V; its example: an $8,000 position at 25 % needs $2,000).</p>\n<p><strong>Webull's price tiers (FAQ 559, read Dec 9 2026, V).</strong></p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Long stock price</th>\n<th>Initial</th>\n<th>Maintenance</th>\n<th>\"Day Trade Requirement\" column</th>\n<th>Intraday leverage if it follows maintenance (I)</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>above $5</td>\n<td>50 %</td>\n<td>25 %</td>\n<td>25 %</td>\n<td>4× (overnight 2×)</td>\n</tr>\n<tr>\n<td>$3 – $4.99</td>\n<td>50 %</td>\n<td>50 %</td>\n<td>25 %</td>\n<td>2×</td>\n</tr>\n<tr>\n<td>below $2.99</td>\n<td>100 %</td>\n<td>100 %</td>\n<td>25 %</td>\n<td>1× (none)</td>\n</tr>\n<tr>\n<td>2× / 3× leveraged ETFs</td>\n<td>50 / 75 %</td>\n<td>50 / 75 %</td>\n<td>50 / 75 %</td>\n<td>2× / ≈1.33×</td>\n</tr>\n</tbody>\n</table></div>\n<p>\"Initial and maintenance requirements for any security may change at any time without prior notice\"; \"Requirements for specific stocks may change without prior notice\" (V). <strong>Caveat:</strong> FAQ 559 still has a 25 % \"Day Trade Requirement\" column for every price (probably old-PDT-era day-trading buying power, I). Ross's tickets show <strong>1/1 intraday leverage on GLND at $1.68 and on QXL at $5.80</strong>, which matches the maintenance-based reading, not the 25 % column (I from S). → Trust the order ticket's Max Shares and Leverage.</p>\n<p><strong>Other Webull details (V).</strong> $2,000 margin equity (excluding pending ACH) by <strong>4:00 PM ET (3:00 PM CT)</strong>; if reached intraday by wire, debit card or internal transfer, leverage is active from the next business day's premarket (FAQ 10950). Up to 4× day / 2× overnight; \"some securities may have higher margin requirements or may not be eligible for margin at all\"; the <strong>$ icon</strong> on the quote page shows a stock's max leverage (FAQ 10950). Holding positions above ONBP through 8:00 PM ET can cause a Reg T call (FAQ 1117). Overspending Intraday BP → \"you may receive an Intraday Margin Deficit (IMD) call the following trading day\" (FAQ 1117). Premarket <strong>market</strong> orders need <strong>115 %</strong> of order value in buying power; regular hours +2 % (FAQ 1117) → e.g. $2,000 at 1× → max ≈ $1,739 premarket market order (I). webull.com/pdt-info: \"Intraday appreciation can be used and is immediately added to Intraday Buying Power\"; calls become \"Intraday Margin Deficit (IMD) Calls\". FAQ 10954 still describes the old 3-in-5 counter → which regime applies to his account remains <strong>UNVERIFIED</strong> (L08).</p>\n<h2>4. Cold open (S + V): QXL, Thu Dec 3 2026, 8:39 AM CT</h2>\n<p>Ross's screenshots (pp. 9126, 9141; S): account value (TAV) <strong>$5,641.56</strong>, Intraday BP <strong>$22,566.23</strong> (= 4 × 5,641.56 = 22,566.24, I). Ticket: BUY 3,000 QXL limit <strong>$5.80</strong>, estimated amount $17,400.01 → \"Buying power is insufficient. Please cancel open buy orders (if any) and try again.\" Ticket fields: <strong>Max Shares to Buy (Intraday/Overnight) 972/972</strong>, <strong>Intraday/Overnight Leverage 1/1</strong>. Check (I): 5,641.56 / 5.80 = 972.68 → <strong>972</strong>; 972 × 5.80 = $5,637.60. QXL at $5.80 is in the &gt;$5 tier (25 % maintenance) but was set to 1/1 → a per-stock override. Market at that second (Massive SIP, V): NBBO <strong>$6.48 × $6.51</strong> at 09:39:52 ET (8:39:52 CT); 1,737 trades $6.48–$6.68 in the next 8 s → the $5.80 limit sat below the market (a class demo ticket; no fill implied). Ross's QXL buys that morning (order list, S): 1,275 @ $3.84 = $4,896; 1,184 @ $4.12 = $4,878; 1,184 @ $4.09 = $4,843; 423 @ $5.80 = $2,453; 884 @ $5.55 = $4,906 — each ≤ the prior close account value ≈ $5,137.04 → <strong>all ≈ 1×</strong> despite \"4×\" on screen (I). GLND ticket (p. 9867, S): $2,000 account, Intraday BP $8,000, limit $1.68, Max Shares 1,190/1,190, leverage 1/1; 2,000 / 1.68 = 1,190.48 → <strong>1,190</strong> (I); ticket asked for 2,500 ($4,200.01), over the max; no fill observed.</p>\n<h2>5. Worked example (real prices, example sizes): the bot's Dec 8 trades in a $2,000 margin account</h2>\n<p>Prices/times: ross_match live paper ledger (read-only, V; fills simulated). Tier: FAQ 559 maintenance (V). Sizes: ours (E). P&amp;L before fees (Webull $0 commission; regulatory fees ignored) (I). Equity carries forward trade to trade. IML right after each buy at execution price (I).</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>CT</th>\n<th>Trade (real)</th>\n<th>Tier</th>\n<th>Naive 4× ($8,000 → shares)</th>\n<th>IML after naive buy</th>\n<th>Tier-sized shares</th>\n<th>P&amp;L tier-sized</th>\n<th>1× shares</th>\n<th>P&amp;L 1×</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>6:21</td>\n<td>CRE $3.70 → $3.5879</td>\n<td>50 % · 2×</td>\n<td>2,162 ($7,999.40)</td>\n<td><strong>−$1,999.70</strong></td>\n<td>1,081</td>\n<td>−$121.18</td>\n<td>540</td>\n<td>−$60.53</td>\n</tr>\n<tr>\n<td>6:48</td>\n<td>FRSX $5.39 → $5.0747</td>\n<td>25 % · 4×</td>\n<td>1,304</td>\n<td>+$0.50</td>\n<td>1,394</td>\n<td><strong>−$439.53</strong></td>\n<td>359</td>\n<td>−$113.19</td>\n</tr>\n<tr>\n<td>6:52</td>\n<td>CRE $3.52 → $3.6996</td>\n<td>50 % · 2×</td>\n<td>1,530</td>\n<td>−$1,346.31</td>\n<td>817</td>\n<td>+$146.73</td>\n<td>518</td>\n<td>+$93.03</td>\n</tr>\n<tr>\n<td>7:22</td>\n<td>CRE $3.65 → $3.6107</td>\n<td>50 % · 2×</td>\n<td>1,776</td>\n<td>−$1,619.92</td>\n<td>869</td>\n<td>−$34.15</td>\n<td>525</td>\n<td>−$20.63</td>\n</tr>\n<tr>\n<td>7:42</td>\n<td>CRE $3.67 → $3.7088</td>\n<td>50 % · 2×</td>\n<td>1,690</td>\n<td>−$1,549.67</td>\n<td>845</td>\n<td>+$32.79</td>\n<td>517</td>\n<td>+$20.06</td>\n</tr>\n<tr>\n<td>Day</td>\n<td></td>\n<td></td>\n<td>(blocked in real time)</td>\n<td>deficit = <strong>$1,999.70</strong> (deepest), sum of dips $6,515.60</td>\n<td></td>\n<td><strong>−$415.34 (−20.8 %)</strong></td>\n<td></td>\n<td><strong>−$81.27</strong></td>\n</tr>\n</tbody>\n</table></div>\n<p>Same trades on the bot's $1,000 paper setup: <strong>+$6.86</strong> (L04/L08). Naive 4× (if it had been allowed): −$382.95. Lesson: leverage didn't change any trade; it changed how much of the account each trade could take. De minimis at $2,000 equity = lesser of $100 / $1,000 = <strong>$100</strong> → a $1,999.70 deficit counts.</p>\n<p><strong>Clocks for a deficit on Tue Dec 8 2026 (I, NYSE calendar V):</strong> 5th business day = <strong>Tue Dec 15</strong>; 15th = <strong>Wed Dec 30</strong> (Fri Dec 25 closed; Thu Dec 24 is an early-close business day). A 90-day freeze from Dec 15 (only if a practice) → ≈ <strong>Mon Mar 15 2027</strong> or until satisfied.</p>\n<h2>6. Our paper bot (read-only audit, V; proposals only)</h2>\n<ul>\n<li><code>rossbot/engine.py</code> lines 85–88: <code>buying_power(px) = equity × (1.0 if px &lt; no_leverage_below else buying_power_multiple)</code>; equity = paper_equity unless <code>compound</code>.</li>\n<li>profiles.json account blocks: base/ross_match: paper_equity 1000, <strong>buying_power_multiple 6.0</strong> (P1 \"6x leverage at an international broker\"), <strong>no_leverage_below $5.00</strong> (price-based, from P1 \"I don't have leverage on stocks under $5.00\"). acct25k_5pct, ross_match_25k5 and v2 variants: 25,000, <strong>4.0</strong>, no_leverage_below null, compound true (config caveat already says sub-$5 sizing may be optimistic). ross_match_allmorning_20k: 20,000, 4.0 (position_usd_half/full $500/$1,000 → never leverage-bound).</li>\n<li>Webull reality (V + I): under $2,000 equity → 1× everywhere; ≥ $2,000 → 4× / 2× / 1× by price tier, less for per-stock overrides.</li>\n<li>Entry prices by Webull tier: live paper entries Dec 7–8, all profiles (n = 25): <strong>&lt;$3: 4 · $3–4.99: 19 · $5+: 2</strong> (8 unique entries: 2 / 5 / 1). 'exact' verified backtests Jun–Dec (n = 75): 8 / 10 / 57; median entry $7.52; 13 of 75 had notional above $1,000 (max $2,281.09).</li>\n<li>Fair check: ross_match_25k5 Dec 8 buys were 0.97×, 0.90×, 0.60×, 0.21×, 0.50× equity (biggest CRE 6,578 @ $3.70 = $24,338.60 vs $25,000) → the tier rule would <strong>not</strong> have changed Dec 8 (risk-based sizing kept it under 2×).</li>\n<li><strong>Proposals, not made (owner's yes needed):</strong> (1) size from Webull's price tiers (1 ÷ maintenance) instead of a flat multiple; (2) cap at a per-symbol max-shares figure (Ross's p. 9141 lesson) and log every \"insufficient buying power\" rejection; (3) 1× for any profile meant to copy a U.S. account under $2,000 (repeats L08 proposal 2).</li>\n</ul>\n<h2>7. Ross evidence (S)</h2>\n<p>Challenge account: \"Individual Margin\", NAV $2,000, Intraday BP $8,000, Overnight BP $4,000 (pp. 9727, 9911–9943). Per-symbol 1/1 on GLND (p. 9867/10258, max 1,190) and QXL (p. 9141, max 972). FINAL_SUMMARY C9: the \"small account\" is a leveraged account, not a no-leverage test. Results self-reported, unaudited.</p>\n<h2>8. Counterexample / limits</h2>\n<ul>\n<li>A buy can <em>raise</em> nothing: only sales, deposits and price gains raise IML. A price drop while holding is not an IML-reducing transaction, but it can trigger a normal maintenance call/liquidation (Webull FAQ 559) (I).</li>\n<li>Under $2,000 equity you can't borrow, so a deficit from buying is practically impossible (I); the risk there is cash-account GFVs (L08) or simply losing your own money.</li>\n<li>Whether Webull's intraday leverage follows maintenance (FAQ 1117) or the 25 % \"day trade requirement\" column (FAQ 559) for his account: the tickets say maintenance (S), but <strong>check the ticket</strong>.</li>\n</ul>\n<h2>9. Common mistakes and detection</h2>\n<ol>\n<li>Treating Intraday BP as the limit for every stock → compare the ticket's Max Shares × price with Intraday BP. 2. Summing shortfalls → the deficit is the deepest dip. 3. Forgetting &lt;$2.99 = 100 % → check price tier before sizing. 4. Holding a day-trade-sized position overnight → ONBP is 2× (Reg T call risk after 8 PM ET / 7 PM CT). 5. Assuming 26-10 applies to his account → Day Trades Left counter still there? Ask support in writing.</li>\n</ol>\n<h2>10. Guided practice (answers in key)</h2>\n<ul>\n<li><strong>G1.</strong> $3,000 margin account, flat, stock at $6.20 (25 % tier, no override). Max shares intraday? Overnight?</li>\n<li><strong>G2.</strong> Equity $4,000, flat. Buy $6,000 of a $4.00 stock, then $4,000 of a $2.50 stock, then sell the first at cost. IML after each step? The day's deficit? Does it count toward a practice?</li>\n<li><strong>G3.</strong> A deficit on Wed Dec 23 2026: 5th and 15th business days?</li>\n</ul>\n<h2>Independent practice</h2>\n<ul>\n<li><strong>I1.</strong> Run the six app checks (Webull logo → Detail: cash/margin; Day Trades Left present?; Margin Excess, Intraday BP, Overnight BP; $ icon on 3 watchlist stocks; a paper order ticket's Max Shares + Leverage; Risk Level/IMD). Write the numbers down with the time (CT).</li>\n<li><strong>I2.</strong> For 3 tickers from tomorrow's scanner, predict the tier leverage from price, then compare with the $ icon. Note any 1/1 overrides.</li>\n</ul>\n<h2>11. Assessment</h2>\n<p>Quiz (5) + drill + G1–G3. Pass: 5/5 with reasons and G2 correct. A quiz score is not proof of readiness to trade.</p>\n<h2>12. Remediation</h2>\n<p>Missed Q1/G2 → re-watch Part 3 (deficit chart) and redo the replay table by hand. Missed Q2/Q3 → Part 6, compute Max Shares for three prices. Missed Q4/Q5 → Part 4, count business days on the Dec 2026 calendar.</p>\n<h2>13. Reference sheet</h2>\n<p>IML = margin equity − maintenance requirement (Webull: margin excess) · buy $X at requirement r → IML − r·X · max buy = IML ÷ r · deficit = |deepest negative IML after an IML-reducing transaction| · cover promptly; outstanding to 15th business day; practice + miss 5th → 90-day freeze (no new debit/short) · de minimis = min(5 % equity, $1,000) · Webull: &gt;$5 → 4×, $3–4.99 → 2×, &lt;$2.99 → 1×, overrides any time · ONBP = 2× · premarket market order = 115 % · trust Max Shares + Leverage on the ticket · times: market rules in ET; CT = ET − 1 h.</p>\n<h2>Sources (accessed Dec 9 2026)</h2>\n<ul>\n<li>FINRA Regulatory Notice 26-10: https://www.finra.org/rules-guidance/notices/26-10 (V) · FINRA Rule 4210 (amended text incl. (a)(17)–(19), (b)(4)): https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210 (V; saved work/l9/r4210.txt) · FINRA \"Understanding the New Intraday Margin Requirements\": https://www.finra.org/investors/insights/intraday-margin-requirements (V)</li>\n<li>Webull FAQ 559 Margin Maintenance Requirements: https://www.webull.com/help/faq/559 (V) · FAQ 1117 Margin Buying Power: https://www.webull.com/help/faq/1117 (V) · FAQ 10950 General Margin Questions: https://www.webull.com/help/faq/10950 (V) · FAQ 10954 Day Trading Rules: https://www.webull.com/help/faq/10954 (V) · https://www.webull.com/pdt-info (V)</li>\n<li>Massive SIP QXL Dec 3 1-min bars + NBBO/trades 09:39:30–09:40:30 ET (read-only via the bot's client, script piped over ssh, nothing left on server, key never printed; work/l9/fetch9c.py → raw9c.json)</li>\n<li>Paper-bot ledger/config/engine/log (read-only; work/l9/fetch9.py, fetch9b.py → raw9.json, acct9.json → src/data_l9.py → data/l9.json)</li>\n<li>Ross study: ross_study/gallery/run17_scratch.md pp. 9052–9141, run19_scratch.md p. 9867, FINAL_SUMMARY §Margin/C9, DIGEST (S)</li>\n</ul>",
+   "keyHtml": "<h1>Lesson L09 · Quiz and practice answer key (FINRA 26-10 intraday margin; Webull per-stock leverage)</h1>\n<p>Educational only. Pass mark: 5/5 with the reason for each, plus G2. A quiz score is not proof you're ready to trade.</p>\n<p><strong>Drill.</strong> Margin account $2,500, flat; Intraday BP shows $10,000; stock $4.20, Webull tier 50 %. Max shares for the day? <strong>B — 1,190.</strong> 50 % → 2×; 2 × $2,500 = $5,000; $5,000 / $4.20 = 1,190.48 → 1,190. A (2,380 = $10,000 / $4.20) uses the 4× number that assumes a 25 % stock. C (595) is 1×, allowed but not the max. Buying 2,000 sh ($8,400) → IML = $2,500 − 0.5 × $8,400 = −$1,700 → deficit $1,700 &gt; de minimis $125 (5 % of $2,500). The ticket can show less (per-stock override).</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Q</th>\n<th>Question</th>\n<th>Answer</th>\n<th>Why</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>A day's intraday margin deficit under 26-10?</td>\n<td><strong>B The deepest negative IML after a trade</strong></td>\n<td>Rule 4210(a)(19): not less than the largest negative IML after any IML-reducing transaction; no counting</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Webull, long stock at $2.50, table rule: leverage?</td>\n<td><strong>C None (1×)</strong></td>\n<td>FAQ 559: below $2.99 → 100 % initial and maintenance</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Equity $5,641.56, stock 1/1, limit $5.80: max shares?</td>\n<td><strong>A 972</strong></td>\n<td>5,641.56 / 5.80 = 972.68 → 972 (Ross's QXL ticket)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$2,000 account, $80 deficit: counts toward a practice?</td>\n<td><strong>B No, under the $100 de minimis</strong></td>\n<td>lesser of 5 % × $2,000 = $100 or $1,000; still must be covered</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Deficit Fri Dec 18 2026: 5th business day?</td>\n<td><strong>C Mon Dec 28</strong></td>\n<td>Dec 21, 22, 23, 24 = 1–4; Dec 25 holiday; Dec 28 = 5</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Guided practice.</strong> G1: 4 × $3,000 = $12,000 / $6.20 = 1,935 sh intraday; overnight 2× = $6,000 / $6.20 = 967 sh (if no override; check the ticket). G2: start IML $4,000; buy $6,000 @ 50 % → +$1,000; buy $4,000 @ 100 % → −$3,000; sell the first at cost (releases $3,000) → $0. Deficit = <strong>$3,000</strong> (deepest). De minimis = lesser of $200 / $1,000 = $200 → counts. Under real-time blocking the second buy would be rejected. G3: 5th = Thu Dec 31 2026; 15th = Fri Jan 15 2027 (Dec 25 and Jan 1 closed).</p>\n<p><strong>Rubric I1 (6 pts):</strong> one per app check with the value and time (CT). <strong>Rubric I2 (3 pts):</strong> tier prediction per ticker vs the $ icon, with any override noted.</p>"
+  },
+  {
+   "n": 10,
+   "status": "ready",
+   "title": "What a Trade Really Costs",
+   "short": "What a Trade Really Costs",
+   "unitCode": "C3",
+   "unit": "Accounts, rules, taxes & costs",
+   "duration": "13:55",
+   "video": "videos/lesson10.mp4",
+   "poster": "assets/img/lesson10_poster.jpg",
+   "thumb": "assets/img/lesson10_thumb.jpg",
+   "seconds": 835.3,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 43.4,
+     "label": "PART 1",
+     "title": "Five costs, two kinds"
+    },
+    {
+     "t": 76.1,
+     "label": "PART 2",
+     "title": "Webull's real fees, today"
+    },
+    {
+     "t": 135.0,
+     "label": "PART 3",
+     "title": "One real round trip, line by line"
+    },
+    {
+     "t": 186.0,
+     "label": "PART 4",
+     "title": "The spread is the real bill"
+    },
+    {
+     "t": 233.0,
+     "label": "PART 5",
+     "title": "Slippage: when the price moves while you act"
+    },
+    {
+     "t": 277.5,
+     "label": "PART 6",
+     "title": "Real quotes: the bot's Dec 8 trades, gross vs net"
+    },
+    {
+     "t": 329.6,
+     "label": "PART 7",
+     "title": "The bot's cost model vs reality"
+    },
+    {
+     "t": 387.3,
+     "label": "PART 8",
+     "title": "How costs scale: share price and trade count"
+    },
+    {
+     "t": 440.6,
+     "label": "PART 9",
+     "title": "Ross's own cost records"
+    },
+    {
+     "t": 494.4,
+     "label": "PART 10",
+     "title": "Your break-even move, in cents and in R"
+    },
+    {
+     "t": 526.1,
+     "label": "PART 11",
+     "title": "Data: the fixed monthly cost"
+    },
+    {
+     "t": 556.0,
+     "label": "PART 12",
+     "title": "Your gross-vs-net habit: five checks"
+    }
+   ],
+   "videoAbout": "Ross's Mar 17 2022 statement where costs took 20.9% of gross, Webull's real fee table (commission $0, SEC fee on sells, CAT fee, FINRA TAF paused until Jan 2027), a fee ticket, the spread and slippage as costs, the paper bot's five real Dec 8 trades re-priced on real quotes, the bot's cost model vs reality on 75 backtest trades, how costs scale with share price and trade count, break-even and data subscriptions, a five-step check, a drill and a 5-question quiz.",
+   "learn": [
+    "List Webull's real fees and who pays them, buy or sell.",
+    "See why the spread and slippage are the biggest costs on small caps.",
+    "Compute gross vs net on a trade, and what costs do over a month."
+   ],
+   "takeaways": [
+    "Webull charges $0 commission. The SEC fee ($0.0000206 × dollars sold) is on sells only; the CAT fee is on both sides.",
+    "FINRA's trading fee is paused until Dec 31 2026. From Jan 1 2027 it is $0.000195 a share, capped at $9.79 a trade.",
+    "The spread is the big cost. On the bot's Dec 8 trades it was about $7.35, against about 16¢ of Webull fees (an estimate from real quotes, not fills).",
+    "Per-share costs hurt cheap stocks most: $1,000 at $0.0035 a share each way is $3.50 on a $2 stock, but $0.46 on a $15 stock.",
+    "Costs grow with trade count: 20 round trips a day × about $3.50 × 21 days is about $1,470 a month. Only net is yours."
+   ],
+   "extras": [],
+   "quiz": [
+    {
+     "q": "At Webull today, which fee is charged when you sell, but not when you buy?",
+     "opts": [
+      "The CAT fee",
+      "The SEC fee",
+      "The commission"
+     ],
+     "ans": 1,
+     "why": "SEC fee: $0.0000206 × dollars sold, sells only. CAT: both sides. Commission: $0."
+    },
+    {
+     "q": "You sell 1,000 shares on Jan 4 2027. FINRA's Trading Activity Fee?",
+     "opts": [
+      "$0.00 (still paused)",
+      "≈ $0.195",
+      "$9.79 (the cap)"
+     ],
+     "ans": 1,
+     "why": "1,000 × $0.000195 = $0.195; the pause ended Dec 31 2026; the cap binds above ≈ 50,205 sh."
+    },
+    {
+     "q": "The bot's 5 trades on Dec 8: which cost was biggest?",
+     "opts": [
+      "Regulatory fees",
+      "The spread",
+      "Market data"
+     ],
+     "ans": 1,
+     "why": "Spread ≈ $7.35 vs Webull fees ≈ $0.16 (real quotes; an estimate, not fills)."
+    },
+    {
+     "q": "$1,000 round trip at $0.0035/share each side: $2 stock vs $15 stock?",
+     "opts": [
+      "The same: ≈ $2 each",
+      "$3.50 vs $0.46",
+      "$0.46 vs $3.50"
+     ],
+     "ans": 1,
+     "why": "500 sh × $0.007 = $3.50; 66 sh × $0.007 = $0.46. Per-share costs punish cheap stocks."
+    },
+    {
+     "q": "20 round trips a day × ≈ $3.50 spread, 21 trading days. The month's bill?",
+     "opts": [
+      "$73.50",
+      "$735",
+      "$1,470"
+     ],
+     "ans": 2,
+     "why": "20 × $3.50 × 21 = $1,470: more than a $985 account."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L10 (Dept C3): What a trade really costs — commissions, regulatory fees, spread, slippage, data</h1>\n<p>Educational only · paper trading only · no profit promises. Labels: <strong>V</strong> = verified from a primary source or our own data this run; <strong>I</strong> = our inference/arithmetic; <strong>S</strong> = self-reported (Ross's material); <strong>UNVERIFIED</strong> = not confirmed. All times Central (CT) unless marked ET.</p>\n<h2>1. Capability</h2>\n<p>After this lesson you can compute <strong>gross vs net on a round trip</strong> at prices you could really trade, name which costs are charged on dollars vs shares vs trades vs months, and say why \"$0 commission\" is not \"$0 cost\".</p>\n<h2>2. Prerequisites and connection</h2>\n<p>B1/L02 (bid, ask, spread, how orders fill) — this lesson does <strong>not</strong> re-teach the spread; it <em>measures</em> it as a cost. L03 (PFOF: Webull is paid by wholesalers), L05 (Webull's free quote = Nasdaq Basic), L09 (buying power). Next: C4/L11 taxes &amp; records; later H2 (net expectancy), D3 (slippage stress tests), J13 (post-trade review).</p>\n<h2>3. Explanation</h2>\n<p><strong>Five costs, three kinds.</strong> Explicit (printed on the confirmation): commission, regulatory fees. Implicit (inside the fill price): spread, slippage. Fixed (monthly): data/platform subscriptions. <strong>Net = gross − every cost</strong>, and gross is only honest when measured at the bid you could sell at and the ask you could buy at.</p>\n<p><strong>Webull US fee table, stocks &amp; ETFs (webull.com/pricing, read Dec 9 2026, V):</strong></p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Fee</th>\n<th>Rate</th>\n<th>Charged on</th>\n<th>Side</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Commission</td>\n<td>$0 (US-listed stocks/ETFs)</td>\n<td>—</td>\n<td>—</td>\n</tr>\n<tr>\n<td>SEC fee (Section 31)</td>\n<td>$0.0000206 × notional = <strong>$20.60 per $1M</strong> (SEC rate since Apr 4 2026; stays until 60 days after the FY2027 appropriation)</td>\n<td>dollars</td>\n<td>sells only</td>\n</tr>\n<tr>\n<td>FINRA TAF</td>\n<td><strong>$0 for trades Oct 1–Dec 31 2026</strong> (fee holiday, SR-FINRA-2026-021); <strong>from Jan 1 2027: $0.000195/share, max $9.79/trade</strong>; rate held through 2028 (SR-FINRA-2026-020)</td>\n<td>shares</td>\n<td>sells only</td>\n</tr>\n<tr>\n<td>CAT fee</td>\n<td>$0.000003 × \"total trade volume\" (shares)</td>\n<td>shares</td>\n<td>buys &amp; sells</td>\n</tr>\n<tr>\n<td>Direct routing (optional)</td>\n<td>$0.0040/share, min $0.01/order</td>\n<td>shares</td>\n<td>when you pick the venue</td>\n</tr>\n<tr>\n<td>Equity algo orders (optional)</td>\n<td>$0.0050/share</td>\n<td>shares</td>\n<td>when used</td>\n</tr>\n<tr>\n<td>OTC low-priced (&gt;100k sh under $1)</td>\n<td>$0.0002/share (max 5% of principal)</td>\n<td>shares</td>\n<td>—</td>\n</tr>\n</tbody>\n</table></div>\n<p>Webull's page lists no ECN/exchange access fee for normal (non-directed) routing; its revenue includes PFOF (L03). Exchange \"take\" fees are capped by Rule 610 at $0.0030/share (stocks ≥ $1); the cut to $0.001 was postponed by the SEC to the first business day of Nov 2027 (June 11 2026 order) — relevant to direct-access brokers and to Webull's direct routing, not to default routing (I). Whether Webull rounds each fee line up to the cent is <strong>UNVERIFIED</strong> (Webull UK states a $0.01 minimum SEC fee); our \"rounded\" figures assume round-up per line.</p>\n<p><strong>What each cost is charged on → how it scales:</strong> SEC = dollars sold (flat per $1,000 at any price). TAF, CAT, per-share commissions = shares (a $1,000 position in a $2 stock is 500 shares vs 66 at $15, so per-share costs are ~7.5× heavier on the cheap stock). Spread = cents per share, which as a % of price was 0.28–0.47% (medians) on our stocks. Every per-trade cost scales with <strong>trade count</strong>. Data scales with <strong>months</strong>, not trades.</p>\n<h2>4. Cold open (S): Ross, Thu Mar 17 2022</h2>\n<p>Broker rows: gross $12,103.01 → net $9,578.86; costs $2,524.15 = <strong>20.9% of gross</strong> on a green day (F238, p. 4543, S). He used a per-share-commission broker; costs there are explicit.</p>\n<h2>5. Worked example (real prices, the bot's paper sizes): one round trip, line by line (V data, I arithmetic)</h2>\n<p>CRE, Tue Dec 8, ross_match 178 sh. Real trigger print $3.51 at 6:52:18 CT; NBBO 0.25 s later $3.51 × $3.51 (locked); exit decision 7:02:00 CT, NBBO $3.71 × $3.73. Sale ≈ 178 × $3.71 = $660.38.</p>\n<ul>\n<li>SEC: $660.38 × 0.0000206 = $0.0136 → $0.02 rounded · CAT: 2 × 178 × 0.000003 = $0.0011 → $0.02 rounded (1¢/side) · TAF: $0 now; Jan 2027: 178 × 0.000195 = $0.0347 → $0.04.</li>\n<li><strong>Webull ≈ $0.04 today, ≈ $0.08 from Jan 2027.</strong> The bot's model charged <strong>$1.25</strong> (= 2 × 178 × $0.0035) → ≈ 30×.</li>\n<li>Spread on this trade: ½ spread in = $0 (locked market), ½ out = 1¢ → 178 × $0.01 = <strong>$1.78</strong> — 45× the fees.</li>\n</ul>\n<h2>6. Real data: the bot's 5 trades, Dec 8, three ways (V quotes, I method)</h2>\n<p>Method: buy at the NBBO ask 0.25 s after the first real print ≥ the bot's trigger; sell at the NBBO bid at the exit decision (bar close for indicator exits; the first print ≤ the stop for FRSX). A <strong>quote estimate, not fills</strong>.</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Entry CT</th>\n<th>Sym</th>\n<th>Sh</th>\n<th>Ask in</th>\n<th>Bid out</th>\n<th>Mid→mid</th>\n<th>Real quotes</th>\n<th>Bot gross</th>\n<th>Bot net</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>6:21</td>\n<td>CRE</td>\n<td>65</td>\n<td>$3.69</td>\n<td>$3.59</td>\n<td>−$5.85</td>\n<td>−$6.50</td>\n<td>−$7.28</td>\n<td>−$7.74</td>\n</tr>\n<tr>\n<td>6:48</td>\n<td>FRSX</td>\n<td>41</td>\n<td>$5.35</td>\n<td>$5.09</td>\n<td>−$9.43</td>\n<td>−$10.66</td>\n<td>−$12.92</td>\n<td>−$13.21</td>\n</tr>\n<tr>\n<td>6:52</td>\n<td>CRE</td>\n<td>178</td>\n<td>$3.51</td>\n<td>$3.71</td>\n<td>+$37.38</td>\n<td>+$35.60</td>\n<td>+$31.97</td>\n<td>+$30.72</td>\n</tr>\n<tr>\n<td>7:22</td>\n<td>CRE</td>\n<td>113</td>\n<td>$3.64</td>\n<td>$3.62</td>\n<td>−$1.13</td>\n<td>−$2.26</td>\n<td>−$4.44</td>\n<td>−$5.23</td>\n</tr>\n<tr>\n<td>7:42</td>\n<td>CRE</td>\n<td>73</td>\n<td>$3.67</td>\n<td>$3.72</td>\n<td>+$6.21</td>\n<td>+$3.65</td>\n<td>+$2.83</td>\n<td>+$2.32</td>\n</tr>\n<tr>\n<td><strong>Total</strong></td>\n<td></td>\n<td>470</td>\n<td></td>\n<td></td>\n<td><strong>+$27.18</strong></td>\n<td><strong>+$19.83</strong></td>\n<td><strong>+$10.16</strong></td>\n<td><strong>+$6.86</strong></td>\n</tr>\n</tbody>\n</table></div>\n<p>Spread took <strong>$7.35 = 27% of the mid-to-mid gross</strong>; Webull fees ≈ <strong>$0.16</strong> (exact $0.04; 2027 ≈ $0.28); estimated net ≈ <strong>+$19.67</strong>. The bot's model was harsher than the quotes that day (its 0.3% exit haircut + 1¢ entry slip). FRSX: bid $5.09 at the stop print (6:51:55 CT), $5.02 three seconds later (the L02 case). One day only; proves nothing about edge.</p>\n<p><strong>Size vs what's showing (V):</strong> 6:21:05 CT, 0.25 s after CRE's $3.69 trigger: NBBO $3.68 × $3.69, <strong>500 sh at the ask</strong>. ross_match wanted 65; ross_match_25k5 wanted <strong>6,578 (13×)</strong>. We have no depth data, so we cannot say what the other 6,078 would have paid (no estimate given). At 25k5 sizes the same half-spreads alone ≈ <strong>$352.58</strong> (a floor) vs Webull fees ≈ $1.74 now / $5.50 in 2027; at $0.0035/sh it would be $134.02.</p>\n<h2>7. Our paper bot (read-only audit, V; proposals only)</h2>\n<ul>\n<li>engine.py <code>_exit</code>: <code>fees = 2 × shares × commission_per_share + min(taf_cap, shares × taf_per_share_sold)</code>. Fill model (profiles.json base.orders): entry = trigger + max(1¢, 0.15%); exits (stop and indicator) max(1¢, 0.3%) worse; target limits need a 1¢ trade-through. <strong>No SEC fee, no CAT fee anywhere.</strong></li>\n<li>ross_match / exact: commission $0.0035/sh each side (a direct-access style rate, not Webull's). $25k profiles: commission 0, TAF $0.000166/sh cap $8.30 (the 2024–25 rate; real now $0, then $0.000195 cap $9.79).</li>\n<li>75 trades, bt_insample_verified + bt_oos_verified, profile exact (Jun 3–Dec 4 2026): gross −$223.12, model commission <strong>$64.22</strong>, net −$287.34. Webull fees on the same trades <strong>$2.91</strong> rounded (SEC $1.06 + CAT $0.06 exact; 2027 $5.09) → 22× less. Modeled slippage <strong>$223.90</strong> vs real NBBO half-spreads at the entry/exit minute (:30, 73 of 75 trades) <strong>$278.65</strong>. Totals: model <strong>$288.12</strong> vs reality ≥ <strong>$281.56</strong> → right total, wrong reasons (I). Average cost ≈ $3.84/trade ≈ 0.16R (avg planned risk $24.75).</li>\n<li><strong>Proposals (not made; owner's yes needed):</strong> (1) replace the commission with Webull's fee table by date (SEC on sells by notional, CAT both sides, TAF on/off by date, optional routing fees); (2) charge the real NBBO spread at the simulated fill time (or a price-bucket spread model) instead of a flat %; (3) cap simulated size at the shares displayed at the ask (or a % of it) and log the cap; (4) report gross, fees, spread/slippage and net as separate columns in the daily report.</li>\n</ul>\n<h2>8. Ross evidence (S, self-reported, unaudited)</h2>\n<p>2024 (Lightspeed exhibits, 252 days): commissions $44.4k, regulatory $11.6k, other fees $165.7k = 10.51% of gross; 4 days green before costs, red after (F21). Tradervue all-time: $2.04M commissions + fees on $24.32M gross (8.4%), 35,478 trades ≈ $57/trade. 2026 tag (Jan 1–Nov 22): ≈ $98K on $2.19M (4.5%), 1,198 trades. 2016 $1,000 challenge: ≈ ¼ of gross to commissions (p. 4861). Break-even (F19): 14¢ win / 18¢ loss per share → 56.25%; with 2¢ round-trip cost → 62.5%. \"Other fees = routing/ECN/clearing\" is our reading (I).</p>\n<h2>9. Counterexample / limits</h2>\n<p>Spreads were sampled at minute :30 of each trade minute, not at the exact fill instant; fast moments are wider, so real crossing cost is likely higher (lower bound). Quote estimates assume the order fills at the displayed price and size. 100 trades, mostly $2–$20 stocks; not a sample of all small caps. Webull rounding and the exact CAT definition (\"total trade volume\") are UNVERIFIED — check a real confirmation. Margin interest (overnight debit balances) is a further cost not modeled here; check Webull's margin page.</p>\n<h2>10. Common mistakes and detection</h2>\n<ol>\n<li>\"$0 commission = free\" → compare your fill with the mid at that second. 2. P&amp;L from the chart's last price → recompute at bid (long exit). 3. Ignoring per-share scaling → cost per $1,000 at your share price. 4. Trading more to make up for small trades → weekly cost total vs gross. 5. Stale fee numbers → re-read Webull's page; TAF returns Jan 1 2027.</li>\n</ol>\n<h2>11. Guided practice (answers in key)</h2>\n<p>G1. Sell 2,500 sh at $3.20 on Dec 15 2026 and on Jan 5 2027: compute SEC, TAF, CAT. G2. A $1,000 round trip at $2.50 with a 1¢ spread: spread cost in $ and %, and with $0.0035/sh commission. G3. From the Dec 8 table, explain why \"real quotes\" beat \"bot gross\" on the 6:52 CRE trade.</p>\n<h2>Independent practice</h2>\n<p>I1. Take your next 5 paper trades: log bid/ask at entry and exit, gross at quotes, fees, net; compute costs as % of mid gross. I2. Rubric: 2 pts correct fee lines, 2 pts spread measured at quotes not last price, 1 pt states which costs scale with shares vs dollars.</p>\n<h2>12. Assessment</h2>\n<p>Video drill + 5-question quiz (key: docs/L10_quiz_answer_key.md). Pass: 5/5 with reasons, plus G1.</p>\n<h2>13. Remediation</h2>\n<p>Missed Q1/Q2 → re-read the fee table and the TAF calendar. Missed Q3 → redo §6 waterfall. Missed Q4/Q5 → redo the scaling table: cost per $1,000 = shares × per-share rate; month = trades/day × cost × 21.</p>\n<h2>14. Reference sheet</h2>\n<p>SEC $20.60/M sold · TAF $0 to Dec 31 2026, then $0.000195/sh sold (max $9.79) · CAT $0.000003/sh both sides · Webull commission $0 · direct routing $0.004/sh · algo $0.005/sh · Data: L1 Nasdaq Basic free; TotalView $2.99/mo; NBBO $9.99/mo; overnight L2 $4.99/mo; Premium $3.99/mo or $40/yr (includes TotalView) · Median spreads on our stocks: 1¢ under $5, 2¢ $5–10, 7¢ $10–20 (0.28–0.47%) · Break-even move = cost per share; in R = cost ÷ stop distance.</p>\n<h2>Sources (accessed Dec 9 2026)</h2>\n<ul>\n<li>Webull pricing (fee table): https://www.webull.com/pricing (V)</li>\n<li>Webull FAQ 126 market data: https://www.webull.com/help/faq/126-What-market-data-is-available-on-Webull (V); Nasdaq TotalView/Premium: https://www.webull.com/nasdaq-totalview (V)</li>\n<li>SEC Section 31 fee rate advisory FY2026 (Feb 27 2026): https://www.sec.gov/rules-regulations/fee-rate-advisories/2026-2 (V); advisories index: https://www.sec.gov/rules-regulations/fee-rate-advisories (V)</li>\n<li>FINRA SR-FINRA-2026-021 (TAF pause Oct 1–Dec 31 2026): https://www.finra.org/rules-guidance/rule-filings/sr-finra-2026-021 ; Federal Register 2026-19392 (Rel. 34-106409) (V); Exhibit 5: https://www.sec.gov/files/rules/sro/finra/2026/34-106409-ex5.pdf (V)</li>\n<li>FINRA fee schedule postponement (SR-FINRA-2026-020), Federal Register 2026-19393: https://thefederalregister.org/documents/2026-19393/ (V)</li>\n<li>SEC Chairman statement on access fee caps (Jun 11 2026): https://www.sec.gov/newsroom/speeches-statements/atkins-statement-minimum-pricing-increments-access-fee-caps-061126 (V)</li>\n<li>Massive SIP NBBO quotes + trades (read-only via the bot's client; scripts piped over ssh; nothing left on server; key never printed): work/l10/fetch10.py → work/l10/raw10.json → data/l10.json (src/data_l10.py) (V)</li>\n<li>Bot: ~/ross-bot rossbot/engine.py, config/profiles.json orders, data/ledger.sqlite, logs/2026-12-08.log (read-only) (V)</li>\n<li>Ross: ross_study FINAL_SUMMARY.md, FULL_READ_FINDINGS F19, F21, F206, F238 (S)</li>\n</ul>",
+   "keyHtml": "<h1>Lesson L10 · Quiz and practice answer key (what a trade really costs)</h1>\n<p>Educational only. Pass mark: 5/5 with the reason for each, plus G1. A quiz score is not proof you're ready to trade.</p>\n<p><strong>Drill (Jan 2027, made-up prices, real fee rates).</strong> Buy 400 @ ask $4.02 (bid $4.00); sell 400 @ bid $4.10 (ask $4.12); round each fee line up to 1¢. <strong>B — $31.86.</strong> Gross (4.10 − 4.02) × 400 = $32.00. SEC $1,640 × 0.0000206 = $0.0338 → $0.04; TAF 400 × 0.000195 = $0.078 → $0.08; CAT 400 × 0.000003 = $0.0012 → $0.01 per side = $0.02; fees $0.14 → net $31.86. A ($40.00) is mid→mid (4.11 − 4.01) × 400 and ignores the $8.00 of spread. C ($29.20) is the bot's model: $32.00 − 2 × 400 × $0.0035 = $29.20 (no SEC/CAT/TAF).</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Q</th>\n<th>Question</th>\n<th>Answer</th>\n<th>Why</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>Webull today: charged on sells, not buys?</td>\n<td><strong>B SEC fee</strong></td>\n<td>$0.0000206 × dollars sold; CAT is both sides; commission $0 (TAF is also sell-side but $0 until Dec 31 2026)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Sell 1,000 sh on Jan 4 2027: TAF?</td>\n<td><strong>B ≈ $0.195</strong></td>\n<td>pause ended Dec 31 2026; 1,000 × 0.000195; cap $9.79 binds above ≈ 50,205 sh</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Bot's 5 Dec 8 trades: biggest cost?</td>\n<td><strong>B The spread</strong></td>\n<td>≈ $7.35 vs ≈ $0.16 of fees (quote estimate)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>$1,000 round trip, $0.0035/sh/side, $2 vs $15</td>\n<td><strong>B $3.50 vs $0.46</strong></td>\n<td>500 × 0.007 vs 66 × 0.007</td>\n</tr>\n<tr>\n<td>5</td>\n<td>20 trips/day × $3.50 × 21 days</td>\n<td><strong>C $1,470</strong></td>\n<td>20 × 3.50 × 21</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>G1.</strong> Dec 15 2026: SEC 2,500 × 3.20 × 0.0000206 = $0.1648 → $0.17; TAF $0 (holiday); CAT 2,500 × 0.000003 = $0.0075 → $0.01. Jan 5 2027: SEC $0.17; TAF 2,500 × 0.000195 = $0.4875 → $0.49; CAT $0.01 → total ≈ $0.67 (plus $0.01 CAT on the buy).</p>\n<p><strong>G2.</strong> 400 sh; spread $4.00 = 0.40% of $1,000; commission model 2 × 400 × 0.0035 = $2.80 → $6.80 total under the model vs ≈ $4.02 at Webull (spread + ≈ 2¢ fees).</p>\n<p><strong>G3.</strong> The bot fills at trigger + max(1¢, 0.15%) = $3.52 and exits at close − 0.3% ≈ $3.70; the quote at the decision was $3.71 bid, and the ask was locked at $3.51 — the model's haircuts were larger than the real spread at those seconds (one trade; not a rule).</p>\n<p><strong>Rubric (I2):</strong> 2 pts correct fee lines; 2 pts spread at quotes, not last price; 1 pt names what scales with shares vs dollars.</p>"
+  },
+  {
+   "n": 11,
+   "status": "ready",
+   "title": "Taxes, Wash Sales & Records",
+   "short": "Taxes, Wash Sales & Records",
+   "unitCode": "C4",
+   "unit": "Accounts, rules, taxes & costs",
+   "duration": "17:43",
+   "video": "videos/lesson11.mp4",
+   "poster": "assets/img/lesson11_poster.jpg",
+   "thumb": "assets/img/lesson11_thumb.jpg",
+   "seconds": 1063.3,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 46.2,
+     "label": "PART 1",
+     "title": "Read this first"
+    },
+    {
+     "t": 88.9,
+     "label": "PART 2",
+     "title": "Cost basis and holding period"
+    },
+    {
+     "t": 139.5,
+     "label": "PART 3",
+     "title": "Short-term gains = ordinary income"
+    },
+    {
+     "t": 231.8,
+     "label": "PART 4",
+     "title": "The wash sale rule"
+    },
+    {
+     "t": 281.0,
+     "label": "PART 5",
+     "title": "Dec 8: the bot's real repeat trades"
+    },
+    {
+     "t": 356.4,
+     "label": "PART 6",
+     "title": "How often? 75 backtest trades"
+    },
+    {
+     "t": 441.4,
+     "label": "PART 7",
+     "title": "The calendar and other accounts"
+    },
+    {
+     "t": 478.6,
+     "label": "PART 8",
+     "title": "The forms: 1099-B"
+    },
+    {
+     "t": 583.0,
+     "label": "PART 9",
+     "title": "Estimated taxes"
+    },
+    {
+     "t": 645.5,
+     "label": "PART 10",
+     "title": "Trader tax status · high level"
+    },
+    {
+     "t": 715.2,
+     "label": "PART 11",
+     "title": "Why a trade journal matters"
+    }
+   ],
+   "videoAbout": "The paper bot's Dec 8 CRE loss moving into the next CRE buy, cost basis, 2026 federal brackets with a $10,000 short-term vs long-term example, the $3,000 loss limit, the wash-sale rule and its 61-day window, all five Dec 8 trades before and after wash sales, 75 backtest trades and a CLRO loss that rode 20 days, a calendar of the FRSX window, Form 1099-B boxes, Form 8949 code W, estimated tax due dates, trader tax status and mark-to-market at a high level, why a trade journal matters, a drill and a 5-question quiz.",
+   "learn": [
+    "How short-term trading gains are taxed at the federal level.",
+    "How the wash-sale rule moves a loss into your next buy.",
+    "Which forms and dates matter, and why a trade journal pays for itself."
+   ],
+   "takeaways": [
+    "This is education, not tax advice. It covers federal rules only. Confirm anything you act on with a tax professional.",
+    "Held one year or less is short-term. Net short-term gains are taxed as ordinary income, like wages.",
+    "Wash sale: sell at a loss and buy the same stock within 30 days before or after, and the loss is disallowed now and added to the new shares' basis. It is postponed, not gone. A re-buy in an IRA counts too.",
+    "Net capital losses offset gains, and up to $3,000 a year offsets other income. The rest carries forward.",
+    "The last 2026 estimated tax payment is due Jan 15 2027. The mark-to-market election for 2027 is due Apr 15 2027, and only qualified traders can use it."
+   ],
+   "extras": [],
+   "quiz": [
+    {
+     "q": "You hold a stock for 40 minutes and gain $300. How is the gain taxed (federal)?",
+     "opts": [
+      "Long-term rates (0 / 15 / 20%)",
+      "Ordinary income rates",
+      "Not taxed if you buy again"
+     ],
+     "ans": 1,
+     "why": "≤ 1 year = short-term; net short-term gains are taxed as ordinary income (Topic 409)."
+    },
+    {
+     "q": "You sell CRE at a $50 loss at 7:00 CT, then buy CRE again at 7:20 CT. The $50 loss…",
+     "opts": [
+      "is gone forever",
+      "is added to the new shares' basis",
+      "is doubled"
+     ],
+     "ans": 1,
+     "why": "Wash sale: disallowed now, added to the new shares' basis (Pub 550). Postponed, not gone."
+    },
+    {
+     "q": "Which Form 1099-B box shows the wash sale loss disallowed?",
+     "opts": [
+      "Box 1d",
+      "Box 1e",
+      "Box 1g"
+     ],
+     "ans": 2,
+     "why": "1d = proceeds · 1e = cost basis · 1g = wash sale loss disallowed (same account, same CUSIP)."
+    },
+    {
+     "q": "Tax year 2026: when is the last estimated tax payment due?",
+     "opts": [
+      "Dec 31 2026",
+      "Jan 15 2027",
+      "Apr 15 2027"
+     ],
+     "ans": 1,
+     "why": "Form 1040-ES (2026): Apr 15, Jun 15, Sep 15 2026 and Jan 15 2027."
+    },
+    {
+     "q": "To use mark-to-market for tax year 2027, the election is due by…",
+     "opts": [
+      "Dec 31 2027",
+      "Apr 15 2027",
+      "Any time, with the 2027 return"
+     ],
+     "ans": 1,
+     "why": "Prior year's return due date, no extensions: Apr 15 2027 (Topic 429). Ask a professional."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L11 (Dept C4): Taxes &amp; records — short-term gains, wash sales, 1099-B / Form 8949, estimated tax, trader status (high level), the trade journal</h1>\n<p>Educational only. <strong>Not tax advice.</strong> Federal (U.S.) rules only, read from IRS primary sources on Wed Dec 9 2026; state income tax is not covered and varies by state. Confirm anything that matters with a tax professional (CPA or enrolled agent). Times are Central (CT). Labels: <strong>V</strong> = verified from a primary source or our own data; <strong>I</strong> = our inference/arithmetic; <strong>S</strong> = self-reported (Ross); <strong>U</strong> = unverified.</p>\n<h2>1. Capability</h2>\n<p>Keep trade records a preparer can use, recognize a wash sale on your own trades (including partial and cross-day ones), read Form 1099-B boxes 1a–1g and a Form 8949 row with code W, know the 2026/2027 estimated-tax dates, and know when trader tax status / mark-to-market is a \"talk to a professional\" topic.</p>\n<h2>2. Prerequisites and connection</h2>\n<p>L04 (realized vs unrealized P&amp;L), L10 (gross → fees → net; the bot's Dec 8 trades). L10's gross/fees/net log becomes the base of the tax journal here. Paper trades are not taxed; we use the bot's paper trades only as realistic examples of what real-account trades would look like.</p>\n<h2>3. Explanation</h2>\n<ul>\n<li><strong>Cost basis and gain (V, Topic 409/703).</strong> Gain or loss = amount realized (proceeds) − adjusted basis. Basis is generally cost; commissions and other costs of buying/selling go into basis/proceeds (Topic 429: \"aren't deductible but must be used to figure gain or loss\").</li>\n<li><strong>Holding period (V, Topic 409).</strong> One year or less = short-term; more than one year = long-term; count from the day after acquisition through the day of sale. Every day trade is short-term.</li>\n<li><strong>Short-term = ordinary income (V, Topic 409).</strong> \"Net short-term capital gains are subject to taxation as ordinary income at graduated tax rates.\"</li>\n<li><strong>2026 brackets, single (V, Rev. Proc. 2025-32 / IR-2025-103):</strong> 10% to $12,400 · 12% to $50,400 · 22% to $105,700 · 24% to $201,775 · 32% to $256,225 · 35% to $640,600 · 37% above. MFJ: $24,800 / $100,800 / $211,400 / $403,550 / $512,450 / $768,700. Standard deduction 2026: $16,100 single, $32,200 MFJ, $24,150 HoH. Long-term 0% rate to $49,450 single ($98,900 MFJ), 15% to $545,500 single ($613,700 MFJ), 20% above.</li>\n<li><strong>Losses (V, Topic 409).</strong> Gains and losses net for the year; a net capital loss deducts up to $3,000 ($1,500 MFS) against other income; the excess carries forward (Schedule D / Pub 550 worksheet).</li>\n<li><strong>Wash sale (V, Pub 550 for 2025 returns — the current edition — and 26 U.S.C. §1091).</strong> Sell stock at a loss and within 30 days before or after the sale buy substantially identical stock (or acquire it in a fully taxable trade, acquire a contract/option to buy it, or acquire it for your IRA/Roth IRA); a spouse's or controlled corporation's purchase also counts. The loss is not deductible then; it is added to the basis of the new shares (except the IRA case), and the holding period carries over. If you buy more or fewer shares than you sold, match shares in the order bought (Pub 550 \"More or less stock bought than sold\"). A wash-sale loss can't reduce gains on identical blocks sold the same day.</li>\n<li><strong>IRA trap (V/I).</strong> Pub 550's basis add-back excludes case (4), the IRA/Roth IRA purchase; Rev. Rul. 2008-5 holds the loss is disallowed and the IRA basis is not increased → generally lost for good. Ross's journal shows a \"Roth IRA\" tag (S, FINAL_SUMMARY §12.4), which is why this matters to people who copy him across accounts.</li>\n<li><strong>Form 1099-B (V, Instructions for Form 1099-B, 2027 revision on irs.gov).</strong> Box 1a description, 1b date acquired, 1c date sold, 1d proceeds, 1e cost or other basis, 1g wash sale loss disallowed, box 2 short-term/long-term/ordinary. Brokers must report 1g when the sale and purchase are in the same account and the same CUSIP (covered securities); they may but need not report others. Brokers furnish consolidated statements by Feb 15 (I/secondary; check your Webull Documents tab).</li>\n<li><strong>Webull (V, FAQ 10955 \"Understanding Wash Sales\", read Dec 9 2026):</strong> proceeds and cost basis on its 1099 are adjusted for wash sales; its example adds a $5,000 disallowed loss to the first 1,000 replacement shares; it notes wash sales don't apply under a §475 election and tells customers to download transaction records and consult a tax advisor. Where to find documents (secondary sources, U until he checks): app → Account → Documents → Tax Document; website → My Account → E-Documents.</li>\n<li><strong>Form 8949 (V, 2025 form + instructions, latest final).</strong> Part I short-term; Box A = reported on 1099-B with basis reported to the IRS. Columns: (a) description, (b) date acquired, (c) date sold, (d) proceeds, (e) basis, (f) code, (g) adjustment, (h) gain/loss = (d) − (e) + (g). Wash sale: code <strong>W</strong> in (f), nondeductible loss as a <strong>positive</strong> number in (g). Totals → Schedule D. (2025 forms added Boxes G–I for 1099-DA digital-asset sales.)</li>\n<li><strong>Estimated tax (V, Form 1040-ES 2026; Pub 505; Topic 306).</strong> No one withholds from trading gains. Generally required if you expect to owe ≥ $1,000 after withholding and refundable credits AND withholding/credits &lt; the smaller of 90% of the 2026 tax or 100% of the 2025 tax (110% if 2025 AGI &gt; $150,000; $75,000 MFS). 2026 due dates: Apr 15, Jun 15, Sep 15 2026, Jan 15 2027 (the Jan 15 payment isn't needed if you file the 2026 return by Feb 1 2027 and pay in full). Uneven income: annualized income installment method (Form 2210 Schedule AI; Pub 505). Penalty for underpayment: Topic 306 / Form 2210.</li>\n<li><strong>Trader tax status (V, Topic 429; high level only).</strong> Investor is the default. A securities-trading business needs all three: seek profit from daily market movements (not dividends/interest/appreciation), substantial activity, continuity and regularity. Facts weighed: typical holding periods, frequency and dollar amount of trades, pursuit as a livelihood, time devoted. \"It doesn't matter whether you call yourself a trader or a day trader, you're an investor.\" Traders report expenses on Schedule C; trading gains aren't subject to self-employment tax.</li>\n<li><strong>Mark-to-market §475(f) (V, Topic 429; high level only).</strong> Only traders can elect. Gains/losses become ordinary (Form 4797 Part II); capital loss limits and wash sale rules don't apply (§475(d)(1)). Election due by the due date (no extensions) of the prior year's return → for tax year 2027, by <strong>Apr 15 2027</strong>; late elections generally not allowed; a change of method needs Form 3115 (Rev. Proc. 2025-23 §24.01); revocation needs a notification statement + Form 3115 (§24.02); new taxpayers: statement in books within 2 months 15 days. <strong>Decide only with a tax professional.</strong></li>\n<li><strong>Records (V, Topic 305).</strong> Keep records while they may be material — generally 3 years from filing (6 years if unreported income &gt; 25% of gross income shown; no limit for fraud/no return).</li>\n</ul>\n<h2>4. Cold open (V data, I tax treatment)</h2>\n<p>Tue Dec 8 2026 (note: earlier lessons L6/L10 labelled Dec 8 \"Mon\"; Dec 8 2026 is a <strong>Tuesday</strong>). The paper bot (profile ross_match) sold 65 CRE at 6:33 CT for a $7.29 loss and bought 178 CRE at 6:52 CT. In a real account that is a wash sale.</p>\n<h2>5. Worked example (real prices, the bot's paper fills &amp; sizes; before fees)</h2>\n<p>Values = shares × fill price rounded per line (the bot's simulated fills; L10 shows Webull's real fees are pennies).</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Time CT</th>\n<th>Trade</th>\n<th>Basis</th>\n<th>Proceeds</th>\n<th>Raw G/L</th>\n<th>Wash adj.</th>\n<th>Tax G/L</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>6:21→6:33</td>\n<td>65 CRE</td>\n<td>$240.50</td>\n<td>$233.21</td>\n<td>−$7.29</td>\n<td>$7.29 disallowed → 6:52 lot</td>\n<td>$0.00</td>\n</tr>\n<tr>\n<td>6:48→6:51</td>\n<td>41 FRSX</td>\n<td>$220.99</td>\n<td>$208.06</td>\n<td>−$12.93</td>\n<td>—</td>\n<td>−$12.93</td>\n</tr>\n<tr>\n<td>6:52→7:01</td>\n<td>178 CRE</td>\n<td>$626.56</td>\n<td>$658.53</td>\n<td>+$31.97</td>\n<td>+$7.29 to basis of 65 sh</td>\n<td>+$24.68</td>\n</tr>\n<tr>\n<td>7:22→7:27</td>\n<td>113 CRE</td>\n<td>$412.45</td>\n<td>$408.01</td>\n<td>−$4.44</td>\n<td>73/113 × $4.44 = $2.87 disallowed → 7:42 lot</td>\n<td>−$1.57</td>\n</tr>\n<tr>\n<td>7:42→7:47</td>\n<td>73 CRE</td>\n<td>$267.91</td>\n<td>$270.74</td>\n<td>+$2.83</td>\n<td>+$2.87 to basis</td>\n<td>−$0.04</td>\n</tr>\n<tr>\n<td><strong>Day</strong></td>\n<td></td>\n<td></td>\n<td></td>\n<td><strong>+$10.14</strong></td>\n<td></td>\n<td><strong>+$10.14</strong></td>\n</tr>\n</tbody>\n</table></div>\n<p>Same total: the losses moved into later trades. (Strict \"30 days before\" matching could disallow more of the 7:27 loss, because CRE was also bought at 6:21 and 6:52; we show the forward match, which is the clear case. How a broker matches lots is a professional/broker question.)</p>\n<h2>6. Real data: how often? (V ledger, I method)</h2>\n<p>75 backtest trades (bt_insample_verified + bt_oos_verified, profile exact, Jun 3–Dec 4 2026; real historical prices, simulated fills; the L10 set). 18 tickers traded more than once (CLRO 6, VEEE 6, FCUV 4, VEEA 4, AKAN/CRE/CUPR/QNRX/SMX 3, nine others 2). 50 losing trades, raw losses −$1,119.99. <strong>19 of 50 losing sales</strong> were followed by a re-buy of the same ticker within 30 days → <strong>$400.61 postponed at the moment of sale</strong> (losses chained: a washed loss raises the next trade's basis, which can itself be washed). Over the whole period the total is unchanged (−$223.10). Forward-only matching; including the 30-days-before side gives a higher count (32 losing sales in a naive ±30-day match).\n<strong>Cross-day chain (CLRO):</strong> Tue Oct 27 2026 — 208 sh 6:31→6:31 CT, −$28.64; re-bought 156 sh 6:34, sold 6:35, own −$27.67. $21.48 of the first loss went into the 6:34 lot; $7.16 waited. The second sale's loss (−$27.67 − $21.48 = −$49.15) was 67/156 washed ($21.11) into Mon Nov 16 (20 days later): 119 sh 6:05→6:08 CT, own −$26.86, plus $28.27 carried in → tax loss −$55.13.\n<strong>Calendar:</strong> the bot's Dec 8 FRSX loss (−$12.93) has a window Sun Nov 8 2026 → Thu Jan 7 2027; no FRSX buys Nov 8–Dec 8 in this profile; any FRSX buy by Jan 7 in a real account would move it, possibly into 2027. Example (made-up): sell at a loss Tue Dec 29 2026, re-buy Mon Jan 4 2027 → loss off the 2026 return.</p>\n<h2>7. Our paper bot (read-only, proposals only — no changes made)</h2>\n<p>The ledger already stores date, symbol, setup, entry/exit times and prices, shares, stop, risk, P&amp;L, fees and reason. Proposals for the owner's yes: (P1) add a <code>wash_flag</code> + <code>wash_adj</code> column computed by the matching above, per profile; (P2) a year-end report (from Dec 1) listing open wash-sale windows that cross Dec 31; (P3) an export in Form 8949 column order (a)–(h) for a preparer. None of this is tax filing; paper accounts are not taxed.</p>\n<h2>8. Ross evidence (S, self-reported, unaudited)</h2>\n<p>Ross journals every trade in Tradervue: all-time broad export 35,478 trades, 68.3% winners, avg win $1,808.89 / loss −$1,752.09, fees $1,623,591.86 + commissions $420,727.95; 2026 tag 1,198 trades (FINAL_SUMMARY §12.4). A separate \"Roth IRA\" tag exists — trading the same tickers across a taxable account and an IRA is exactly where the IRA wash-sale trap applies (I). We have no evidence about his tax filings, trader status or elections.</p>\n<h2>9. Counterexample / limits</h2>\n<p>Wash sales don't change a flat-every-night trader's yearly total unless (a) the window crosses Dec 31, (b) the re-buy is in an IRA/Roth IRA, or (c) the replacement is never sold. They still change the 1099 lines and box 1g, so a journal that ignores them won't match the 1099.</p>\n<h2>10. Common mistakes and detection</h2>\n<p>1) \"30 days\" only forward → check 30 days back too. 2) \"Day trader\" = trader status → Topic 429 quote. 3) Ignoring IRA/other-account re-buys → journal the account column. 4) Paying in April on big gains → 1040-ES dates. 5) Trusting the 1099 blindly → reconcile line by line in February.</p>\n<h2>11. Guided practice (answers in key)</h2>\n<p>G1. Buy 200 @ $5.00, sell @ $4.70 at 6:40 CT; re-buy 50 @ $4.80 at 6:55; sell those 50 @ $5.10. Disallowed loss? Tax gain on the 50? Allowed loss on trade 1?\nG2. Write the Form 8949 row for G1's first sale (columns a–h), dates Tue Dec 15 2026.\nG3. You sell XYZ at a loss Thu Dec 31 2026 and buy XYZ Fri Jan 8 2027. Which year's return shows the loss?</p>\n<h2>Independent practice</h2>\n<p>I1. Take the bot's next live CRE-style day; build the ledger table with raw and tax G/L. I2. List the tax-year-2026 estimated-tax dates and which you've passed. I3. Draft the questions you'd bring to a tax professional (estimated payments, accounts, BTC/CFD trading, §475).</p>\n<h2>12. Assessment</h2>\n<p>5-question quiz (video + hub). Pass: 5/5 with reasons + G1 correct.</p>\n<h2>13. Remediation</h2>\n<p>Miss Q1 → re-watch Part 2–3. Miss Q2/drill → Part 4–5 (Pub 550 Example 1 by hand). Miss Q3 → Part 8. Miss Q4 → Part 9. Miss Q5 → Part 10, and remember: professional.</p>\n<h2>14. Reference sheet</h2>\n<p>Short-term ≤ 1 yr (ordinary rates) · net loss deduction ≤ $3,000/yr · wash: ±30 days, disallowed loss → new basis, IRA = lost · 1099-B: 1d proceeds, 1e basis, 1g wash · 8949: code W, (g) positive · 1040-ES 2026: Apr 15 / Jun 15 / Sep 15 / Jan 15 2027 · safe harbor 90% current / 100% (110%) prior · §475(f) for 2027 by Apr 15 2027 · keep records ≥ 3 years.</p>\n<h2>Sources (accessed Wed Dec 9 2026)</h2>\n<ul>\n<li>IRS Topic 409, Capital gains and losses — https://www.irs.gov/taxtopics/tc409 (V)</li>\n<li>IRS Topic 429, Traders in securities — https://www.irs.gov/taxtopics/tc429 (V)</li>\n<li>IRS Publication 550 (for 2025 returns), Wash Sales — https://www.irs.gov/publications/p550 (V)</li>\n<li>26 U.S.C. §1091 — https://www.law.cornell.edu/uscode/text/26/1091 (V)</li>\n<li>IRS Instructions for Form 1099-B (2027) — https://www.irs.gov/instructions/i1099b (V)</li>\n<li>IRS Form 8949 (2025) and Instructions — https://www.irs.gov/pub/irs-pdf/f8949.pdf, https://www.irs.gov/instructions/i8949 (V)</li>\n<li>IRS Form 1040-ES (2026) — https://www.irs.gov/pub/irs-pdf/f1040es.pdf (V)</li>\n<li>IRS Publication 505 — https://www.irs.gov/publications/p505 (V)</li>\n<li>IRS Topic 306, Penalty for underpayment of estimated tax — https://www.irs.gov/taxtopics/tc306 (V)</li>\n<li>IRS Topic 305, Recordkeeping — https://www.irs.gov/taxtopics/tc305 (V)</li>\n<li>IRS Topic 703, Basis of assets — https://www.irs.gov/taxtopics/tc703 (V)</li>\n<li>Rev. Proc. 2025-32 — https://www.irs.gov/pub/irs-drop/rp-25-32.pdf; IR-2025-103 (V)</li>\n<li>Webull FAQ 10955, Understanding Wash Sales — https://www.webull.com/help/faq/10955-Understanding-Wash-Sales (V)</li>\n<li>Rev. Rul. 2008-5 (IRA wash sale) — cited from knowledge, not re-fetched (U until checked)</li>\n<li>Bot ledger (read-only), work/l11/raw11.json → data/l11.json (V)</li>\n</ul>",
+   "keyHtml": "<h1>Lesson L11 · Quiz and practice answer key (taxes &amp; records)</h1>\n<p>Educational only, not tax advice. Pass mark: 5/5 with the reason for each, plus G1.</p>\n<p><strong>Drill (made-up prices, one account).</strong> 7:10 CT buy 100 @ $4.00, sell @ $3.80 (−$20); 7:25 CT buy 60 @ $3.85, later sell @ $4.05. <strong>B — $0.00.</strong> 60 of 100 shares re-bought → 60% × $20 = $12 disallowed, added to basis: 60 × $3.85 = $231 + $12 = $243; proceeds 60 × $4.05 = $243 → $0. Trade 1 keeps −$8 (the 40 shares not re-bought × $0.20). A (+$12) ignores the wash sale; C (−$8) is trade 1's allowed loss.</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Q</th>\n<th>Question</th>\n<th>Answer</th>\n<th>Why</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>1</td>\n<td>40-minute hold, +$300</td>\n<td><strong>B ordinary income rates</strong></td>\n<td>≤ 1 year = short-term; net short-term gains taxed as ordinary income (Topic 409)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>$50 loss 7:00 CT, re-buy 7:20 CT</td>\n<td><strong>B added to new basis</strong></td>\n<td>wash sale postpones (Pub 550)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>1099-B box for wash loss</td>\n<td><strong>C 1g</strong></td>\n<td>1d proceeds, 1e basis</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Last 2026 estimated payment</td>\n<td><strong>B Jan 15 2027</strong></td>\n<td>Form 1040-ES (2026)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>§475(f) for 2027 due</td>\n<td><strong>B Apr 15 2027</strong></td>\n<td>prior year's return due date, no extensions (Topic 429)</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>G1.</strong> Loss on trade 1: 200 × $0.30 = $60. 50 of 200 re-bought → 25% × $60 = <strong>$15 disallowed</strong>; <strong>$45 allowed</strong>. New basis 50 × $4.80 = $240 + $15 = $255; proceeds 50 × $5.10 = $255 → <strong>tax gain $0.00</strong>.</p>\n<p><strong>G2.</strong> (a) 200 sh XYZ · (b) 12/15/2026 · (c) 12/15/2026 · (d) $940.00 · (e) $1,000.00 · (f) W · (g) $15.00 · (h) −$45.00.</p>\n<p><strong>G3.</strong> The loss is disallowed on the 2026 return and added to the Jan 8 2027 shares → it shows up when those are sold (2027 if sold in 2027).</p>\n<p><strong>Rubric (I3):</strong> 2 pts names estimated-payment question, 1 pt lists every account incl. IRA/spouse, 1 pt BTC/CFD question, 1 pt brings journal + 1099s.</p>"
+  },
+  {
+   "n": 12,
+   "status": "ready",
+   "title": "Order Types and the Premarket Checklist",
+   "short": "Order Types and the Premarket Checklist",
+   "unitCode": "D1",
+   "unit": "Orders & execution",
+   "duration": "16:29",
+   "video": "videos/lesson12.mp4",
+   "poster": "assets/img/lesson12_poster.jpg",
+   "thumb": "assets/img/lesson12_thumb.jpg",
+   "seconds": 988.7,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 59.3,
+     "label": "PART 1",
+     "title": "The anatomy of an order"
+    },
+    {
+     "t": 86.6,
+     "label": "PART 2",
+     "title": "Market orders: fill now, any price"
+    },
+    {
+     "t": 173.4,
+     "label": "PART 3",
+     "title": "Limit orders: your price or better"
+    },
+    {
+     "t": 201.5,
+     "label": "PART 4",
+     "title": "The marketable limit"
+    },
+    {
+     "t": 260.0,
+     "label": "PART 5",
+     "title": "Stop orders: an alarm, then a market order"
+    },
+    {
+     "t": 311.7,
+     "label": "PART 6",
+     "title": "Stop-limit: a price floor, maybe no exit"
+    },
+    {
+     "t": 353.6,
+     "label": "PART 7",
+     "title": "Trailing stops"
+    },
+    {
+     "t": 405.6,
+     "label": "PART 8",
+     "title": "Time in force and sessions"
+    },
+    {
+     "t": 465.7,
+     "label": "PART 9",
+     "title": "Brackets and OCO"
+    },
+    {
+     "t": 541.3,
+     "label": "PART 10",
+     "title": "This morning, reconstructed"
+    },
+    {
+     "t": 597.2,
+     "label": "PART 11",
+     "title": "The premarket order checklist"
+    },
+    {
+     "t": 693.8,
+     "label": "PART 12",
+     "title": "Our bot's orders, and three proposals"
+    },
+    {
+     "t": 735.8,
+     "label": "PART 13",
+     "title": "Choose an order, name how it fails"
+    }
+   ],
+   "videoAbout": "This morning's four duplicate GDHG buys parked by 'Include Extended Hours: False', the parts of an order, a market buy into a real 37-cent premarket spread, a limit and a marketable limit at ask plus 10 cents, a stop, a stop-limit and a trailing stop on real GDHG prices, time in force and sessions in Central time, a bracket with OCO exits, the morning rebuilt second by second, an 8-step premarket order checklist on our own generic ticket, the paper bot's order design, a drill and a 5-question quiz.",
+   "learn": [
+    "Pick the right order for your goal: market, limit, marketable limit, stop, stop-limit, trailing and bracket.",
+    "Know how each one fails, and what Webull allows in each session (in CT).",
+    "Use the premarket checklist so this morning's mistakes don't repeat."
+   ],
+   "takeaways": [
+    "Outside 8:30 AM–3:00 PM CT, Webull takes limit orders only, and you must choose extended hours.",
+    "With \"Include Extended Hours: False\", a premarket limit is treated as a regular DAY order and sent at the 8:30 AM CT open. That is why this morning's four duplicate GDHG buys sat unfilled.",
+    "A marketable limit fills now but never past its cap. Ross's hotkeys (educator evidence): buy at ask + $0.10, sell at bid − $0.05.",
+    "Stops and stop-limits don't work premarket at Webull. Your stop is a price you watch plus a sell limit ready to send. A stop-limit may not fill at all.",
+    "Before you sell, clear the Orders tab. A leftover working order makes a new sell look like reversing into a short, which the broker rejects."
+   ],
+   "extras": [
+    {
+     "heading": "Premarket order checklist",
+     "text": "",
+     "steps": [
+      {
+       "title": "Turn One-tap trading off",
+       "detail": "Every order gets a confirmation screen."
+      },
+      {
+       "title": "Use the full order panel, not the quick Buy/Sell buttons",
+       "detail": "The quick buttons don't show the session."
+      },
+      {
+       "title": "Choose LIMIT",
+       "detail": "Market orders aren't accepted outside 8:30 AM–3:00 PM CT."
+      },
+      {
+       "title": "Price it at the quote",
+       "detail": "Buy at the ask (or a few cents above); sell at the bid (or a few cents below)."
+      },
+      {
+       "title": "Turn extended hours on",
+       "detail": "TradingView: Limit tab → Extra settings → check \"Fill order outside RTH\". Webull app: Trade → Trading Hours dropdown → \"Include Ext.\" (accept the extended-hours agreement the first time)."
+      },
+      {
+       "title": "Read the button",
+       "detail": "It should say Buy … LIMIT, not MARKET."
+      },
+      {
+       "title": "Check the Orders tab",
+       "detail": "Exactly one order, extended hours yes. No fill in a few seconds: modify or cancel. Never send another."
+      },
+      {
+       "title": "Know your exit before you buy",
+       "detail": "Stops don't trigger premarket at Webull: your stop is a price you watch plus a sell limit at the bid you're ready to send."
+      }
+     ]
+    },
+    {
+     "heading": "Getting out fast",
+     "text": "Added after this morning's 3-minute exit, when a leftover premarket Market sell blocked every new limit sell with \"This order cannot be entered because it will reverse an existing position\". These six were added after the video was rendered.",
+     "steps": [
+      {
+       "title": "Set your defaults once, before the session",
+       "detail": "Order type Limit, Include Extended Hours on, and your usual share size, so every ticket opens ready."
+      },
+      {
+       "title": "Price exits aggressively",
+       "detail": "Sell a few cents under the bid; buy a few cents above the ask. A limit at the bid can sit while the price falls."
+      },
+      {
+       "title": "Place the exit order right after the fill",
+       "detail": "Have the sell limit prepared the moment you're in, instead of building it while the stock moves."
+      },
+      {
+       "title": "Before you sell, clear the Orders tab",
+       "detail": "Cancel any working order on that symbol first (a leftover Market order parked for 8:30 counts). Working sells plus your new sell can add up to more shares than you own, which the broker reads as reversing into a short."
+      },
+      {
+       "title": "Turn off the TP/SL bracket toggles when exiting by hand",
+       "detail": "Attached exits are extra orders on the same shares and can block a manual sell."
+      },
+      {
+       "title": "Turn One-tap trading back on only after the defaults are right",
+       "detail": "With Limit, extended hours and size preset, one tap sends a good order. With the wrong defaults, it sends a bad one, maybe four times."
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "6:15 AM CT. Your limit buy shows 'Include Extended Hours: False'. What happens?",
+     "opts": [
+      "It fills now at your limit",
+      "It waits and goes to market at 8:30 AM CT",
+      "It's rejected at once"
+     ],
+     "ans": 1,
+     "why": "Webull FAQ 10960: treated as a regular DAY order, sent at the 8:30 AM CT open."
+    },
+    {
+     "q": "At Webull, which order type can you use at 7:00 AM CT?",
+     "opts": [
+      "Market",
+      "Stop",
+      "Limit, with extended hours on"
+     ],
+     "ans": 2,
+     "why": "Outside 8:30 AM–3:00 PM CT, Webull accepts limit orders only (choose extended hours)."
+    },
+    {
+     "q": "Sell stop-limit: stop $4.50, limit $4.48. The bid drops $4.50 → $4.34 in 2 seconds. The risk?",
+     "opts": [
+      "It fills below $4.48",
+      "It may not fill, and you're still in",
+      "It turns into a market order"
+     ],
+     "ans": 1,
+     "why": "A stop-limit never sells below its limit. GDHG 6:00:51 CT: ≥ $4.48 lasted 0.3 s."
+    },
+    {
+     "q": "Ross's buy hotkey = LIMIT at ask + $0.10. Ask $3.99: the most you'd pay?",
+     "opts": [
+      "$3.99",
+      "$4.09",
+      "No limit"
+     ],
+     "ans": 1,
+     "why": "$3.99 + $0.10 = $4.09 ceiling. A marketable limit fills now but never above its limit."
+    },
+    {
+     "q": "In a bracket, the take-profit fills. What happens to the stop-loss?",
+     "opts": [
+      "It stays open",
+      "It's cancelled automatically",
+      "It becomes a market order"
+     ],
+     "ans": 1,
+     "why": "OCO = one cancels the other: when one exit fills, the other is cancelled."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L12 (Dept D1): Order types — market, limit, marketable limit, stop, stop-limit, trailing, time in force, sessions, brackets/OCO, and the premarket order checklist</h1>\n<p>Educational only, not advice. Paper first; a stop on every trade. Times are Central (CT) unless marked ET. Labels: <strong>V</strong> = verified from a primary source or our own data; <strong>I</strong> = our inference/arithmetic; <strong>S</strong> = Ross's self-reported/class material (unaudited). Real data: GDHG on <strong>Wed Dec 9 2026</strong>, Massive SIP quotes and trades pulled read-only through the paper bot's feed (nice 19, nothing written on the server) → <code>data/l12.json</code> (built by <code>src/data_l12.py</code> from <code>work/l12/raw12.json</code>, <code>raw12b.json</code>). Dec 8 2026 was a <strong>Tuesday</strong>.</p>\n<h2>1. Capability</h2>\n<p>Choose an order type for a goal and name its failure mode; set time in force and session correctly; place a premarket order that can actually fill (limit + extended hours) without duplicates; explain why a stop or a bracket's stop leg is not protection in premarket at Webull.</p>\n<h2>2. Prerequisites and connection</h2>\n<p>L02 (bid/ask, how market/limit/stop fill on a fast small cap — only a brief callback here), L05 (the book and the tape), L06 (sessions), L07 (halts). Next: L13 / D2, the life of an order (submit → ack → trigger → fill/cancel, partials, rejections, reconciling orders to positions).</p>\n<h2>3. Explanation</h2>\n<ul>\n<li><strong>An order = side · quantity · type · price(s) · time in force · session.</strong> One wrong field (session) is enough to make a correct order useless (this morning).</li>\n<li><strong>Market (V Webull API docs: \"Execute immediately at the best available price\").</strong> Fill certainty, no price control. On a thin premarket stock the \"best available\" can be far away (§5).</li>\n<li><strong>Limit (V API: \"at the specified price or better\").</strong> Buy limit fills at the limit or lower, never higher; no fill guarantee. Traps: (1) a limit below the market sits while the stock runs; (2) a print at your price ≠ your fill (queue priority) — Ross's own recaps show both (S/V, FINAL_SUMMARY §4: PIXY \"a price printing at your limit is not a fill\"; DXR offers unfilled while price fell).</li>\n<li><strong>Marketable limit (I definition; S Ross practice).</strong> A limit priced through the market (buy above the ask / sell below the bid): fills now like a market order but with a ceiling/floor. Ross's Webull small-account hotkeys (S, class screenshots, FINAL_SUMMARY §4, p. 10252, pp. 9944–9951): <strong>Buy = LIMIT at Ask + $0.10, DAY, Extended Hours YES, Stop-Loss box unchecked</strong>; <strong>Sell Bid = LIMIT at Bid − $0.05, 100% of position, Extended Hours YES</strong>. \"Order type = marketable limits, not market orders.\" A marketable limit that misses becomes a resting limit — cancel it if the move is gone (§5 stale-fill case).</li>\n<li><strong>Stop (stop-market) (V API: \"Trigger a market order when the stop price is reached\").</strong> Sure exit, unknown price. L02 callback: FRSX Dec 8, 3 s of delay cost 7¢/share.</li>\n<li><strong>Stop-limit (V API: \"Trigger a limit order when the stop price is reached\").</strong> Known worst price, no sure exit. Good for entries (no fill = no trade); risky as protection on a fast small cap.</li>\n<li><strong>Trailing stop (V API: TRAILING_STOP_LOSS, amount or %, \"Only supports DAY time in force\").</strong> The stop follows the high and never moves down. Too tight = shaken out; too loose = give back more (§5).</li>\n<li><strong>Time in force (V).</strong> DAY: cancelled at 4:00 PM ET (3:00 PM CT), or 8:00 PM ET (7:00 PM CT) if extended hours are included (Webull Learn \"GTC vs Day Order\"). GTC: until filled or cancelled; Webull Learn says open GTC orders generally expire 90 calendar days after placement; Webull's developer docs say \"typically up to 60 days\" — check your app (gap). Webull Singapore's FAQ says GTC is available for limit, stop and stop-limit (other entity; not verified for Webull US).</li>\n<li><strong>Sessions (V, Webull FAQ 10960, ET → CT).</strong> Regular 9:30–4:00 ET = <strong>8:30 AM–3:00 PM CT</strong>; extended = pre-market 4:00–9:30 ET (<strong>3:00–8:30 AM CT</strong>) and after-hours 4:00–8:00 PM ET (<strong>3:00–7:00 PM CT</strong>); overnight 8:00 PM–4:00 AM ET (<strong>7:00 PM–3:00 AM CT</strong>, eligible stocks only). \"Only limit orders can be placed outside of regular trading hours.\" \"During extended hours, only limit orders are accepted, and you must choose Extended Hours when placing your order.\" <strong>\"If Extended Hours is not selected, your order will be treated as a regular DAY order and will be routed to the market at the start of the next regular trading session.\"</strong> First extended-hours trade: you must acknowledge the extended-hours agreement once. Extended hours: no order-protection rule (trades need not execute at the best price across exchanges). \"24 Hour Market\" in the Trading Hours dropdown = all sessions (limit orders).</li>\n<li><strong>How to turn extended hours on (V).</strong> Webull mobile: Trade → Trading Hours dropdown → <strong>Include Ext.</strong> (desktop: Trading Hours → Include Extended Hours; WebTrade: Extended Hours → Yes) — FAQ 10960. TradingView order panel (TradingView support 43000647250): <strong>\"Fill order outside RTH\"</strong> (limit orders) and <strong>\"Fill take profit outside RTH\"</strong> (only if a take-profit is enabled); check the Orders tab to see which orders can execute outside RTH. The article lists <strong>no</strong> outside-RTH option for stop-loss orders.</li>\n<li><strong>Bracket / OCO / OTOCO (V API: combo types OTO, OCO, OTOCO; TradingView order panel Take Profit / Stop Loss boxes).</strong> A bracket = entry + take-profit (limit) + stop-loss; the exits are OCO (one fills → the other is cancelled). Failure mode: each leg only works in the sessions its order type is allowed in — premarket, the take-profit can work (TradingView option above), the stop-loss leg is not working at Webull (limit-only outside RTH).</li>\n</ul>\n<h2>4. Cold open: this morning (V order times/states from the trader's screenshots as relayed by the parent conversation; V quotes)</h2>\n<p>Wed Dec 9 2026, iPad, TradingView connected to Webull, <strong>One-tap trading ON</strong>. Tapping the quick Buy button sent <strong>four</strong> GDHG buy orders at <strong>6:15:38, 6:15:57, 6:15:59, 6:16:13 CT</strong> (order of entry as relayed). All four showed <strong>\"Include Extended Hours: False\"</strong> → parked as regular DAY orders for 8:30 AM CT; none filled; he cancelled all four before 8:30. Real NBBO at each tap (V): $4.21 × $4.22 · $4.22 × $4.23 · $4.21 × $4.22 · $4.20 × $4.21. The bid broke under $4.15 at <strong>6:16:23 CT</strong> (10 s after the last tap); 6:18 low $4.03; <strong>6:35 low $3.93</strong> (−6.9% vs $4.22, I). Had all four been left, they could all have filled at the 8:30 open at 4× the intended size at an unknown price.</p>\n<h2>5. Worked examples on real GDHG prices (V data; I arithmetic)</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Case</th>\n<th>Real data (CT)</th>\n<th>Lesson</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Market buy at a thin quote</td>\n<td>3:00:22.583 bid $3.69 × 100 / ask $4.06 × 100 (spread $0.37 ≈ 9.5% of mid); 3:00 bar volume 11,964 sh</td>\n<td>Market buy pays $4.06; sell at the bid $3.69 → −9.1% before any move</td>\n</tr>\n<tr>\n<td>Ask jump</td>\n<td>3:02:06 ask $3.99 → 3:02:07 ask $4.22 (+23¢ in 1 s); 3:02 bar low $3.76 / high $5.10 (204,975 sh)</td>\n<td>A market order could fill almost anywhere in that range</td>\n</tr>\n<tr>\n<td>Marketable limit</td>\n<td>Ask + $0.10 at 3:02:06 → limit $4.09: fills $3.99–$4.09 or waits</td>\n<td>Ceiling works; but left alone it fills at <strong>3:07:28 at $4.09</strong> on the way down (3:07 low $3.8415) → cancel stale limits</td>\n</tr>\n<tr>\n<td>Sell stop $4.50</td>\n<td>First print ≤ $4.50 at 6:00:51.392 ($4.49); prints that second $4.41–$4.49; 2.5 s later $4.27</td>\n<td>Sure exit, unknown price (that second: up to 8¢ below the stop)</td>\n</tr>\n<tr>\n<td>Sell stop-limit $4.50 / $4.48</td>\n<td>Prints ≥ $4.48 after the trigger: 2,777 sh, last at 6:00:51.693 (0.3 s); then $4.27</td>\n<td>Known price, no sure exit; queue position decides</td>\n</tr>\n<tr>\n<td>Trailing stop from a 5:55:00 buy at $4.52</td>\n<td>10¢ trail: high $4.58, fires 5:55:31 at $4.48 (before the run). 20¢ trail: follows to $4.80, fires 6:00:32 at $4.60; 6:00 bar low $4.27</td>\n<td>Too tight shakes out; too loose gives back more</td>\n</tr>\n<tr>\n<td>Drill quote</td>\n<td>6:20 CT bid $4.10 × 400 / ask $4.12 × 300</td>\n<td>Limit at ask + $0.10 = $4.22, DAY, EXT on</td>\n</tr>\n</tbody>\n</table></div>\n<p>Premarket spread context (V): median NBBO spread 6:15–6:45 CT = $0.01; 3:00–3:04 CT median $0.06 (the first minutes of the session). Stops/trailing examples are <strong>mechanics on real prices</strong>: at Webull these order types would not be working premarket.</p>\n<h2>6. The premarket order checklist (the deliverable)</h2>\n<ol>\n<li>One-tap trading <strong>OFF</strong> (every order gets a confirmation screen).</li>\n<li>Open the <strong>full order panel</strong>, not the quick buy/sell buttons (quick buttons don't show the session).</li>\n<li>Choose <strong>LIMIT</strong> (market orders aren't accepted outside regular hours).</li>\n<li>Price: buy at the ask (or a few cents above); sell at the bid (or a few cents below).</li>\n<li>Extended hours <strong>ON</strong>: TradingView → Extra settings → check <strong>\"Fill order outside RTH\"</strong>; Webull app → Trade → <strong>Trading Hours</strong> dropdown → <strong>Include Ext.</strong> (first time: accept the extended-hours agreement).</li>\n<li><strong>Read the button</strong>: \"Buy 10 GDHG LIMIT\", not MARKET.</li>\n<li><strong>Orders tab</strong>: exactly ONE order, extended hours = yes. No fill in a few seconds → modify or cancel; never send another.</li>\n<li><strong>Know your exit first</strong>: stops won't work premarket → your stop is a price you watch plus a sell limit you're ready to send (bid − a few cents).\nThe video's ticket is our own generic illustration (no Webull/TradingView UI copied).</li>\n</ol>\n<p><strong>Added after the render, from 7:20–7:30 AM CT today (V as relayed by the parent conversation; I for the explanation).</strong> Getting out took about 3 minutes. A leftover premarket Market sell was still working, and each new limit sell was refused with \"This order cannot be entered because it will reverse an existing position\". The fix was to cancel the working orders first and turn off the TP/SL bracket toggles. Why (I): working sells plus the new sell added up to more shares than the position, so the broker treated the new order as flipping the account short.</p>\n<ol start=\"9\">\n<li>Set defaults once before the session: Limit + Include Extended Hours + your usual share size.</li>\n<li>Price exits aggressively: a few cents under the bid to sell, a few cents above the ask to buy.</li>\n<li>Place the exit order right after the fill.</li>\n<li>Before selling, cancel every working order on that symbol (including a parked Market order).</li>\n<li>Turn off the TP/SL bracket toggles when exiting by hand.</li>\n<li>Turn One-tap trading back on only after the defaults are correct.\nThese six are on Hub 2 and in these notes; the video shows steps 1–8 (not re-rendered).</li>\n</ol>\n<h2>7. Our paper bot (read-only, proposals only — no changes made)</h2>\n<ul>\n<li><strong>Simulated fills (V, engine.py <code>_try_fill</code>, <code>_walk</code>; profiles.json base orders block):</strong> entry = stop-limit (trigger = last candle high + 1¢; limit = trigger − tick + max(limit_over_high, trigger × limit_over_pct) → +2¢ base, about ask + 10¢ / ~2% on ross_match); no fill if the bar opens above the limit (\"skip_chase\"); fill = min(bar high, limit, max(trigger, open) + max(1¢, 0.15%)); stop exits = max(bar low, stop − max(1¢, 0.3%)); gap below the stop → exit at the gap open minus slippage.</li>\n<li><strong>Webull design (V, webull.py docstring + <code>ross_entry_bracket</code>; the order guard is OFF, no real orders):</strong> regular hours = OTOCO: MASTER BUY STOP_LOSS_LIMIT (trigger, trigger + chase) + STOP_LOSS leg + STOP_PROFIT limit at 2R, DAY, session CORE. Pre-market = plain BUY LIMIT trigger + chase, session ALL; the bot manages its own stop and indicator exits as marketable SELL LIMIT (bid − a few cents), session ALL. The docstring itself flags that stop orders premarket must be verified in the sandbox.</li>\n<li><strong>Proposals (need the owner's yes):</strong> <strong>P1 duplicate guard</strong> — one working entry per symbol; an identical order (symbol/side/qty/price) inside 5 s is blocked (this morning's failure mode). <strong>P2 session check</strong> — before 8:30 AM CT any order must be LIMIT with session ALL, otherwise refuse (prevents \"Extended Hours: False\"). <strong>P3 realistic premarket exits in paper</strong> — model premarket stop exits as a marketable sell limit at the real bid − 5¢ placed after a 1–3 s detection delay, checked against SIP quotes (L02/L10 fill-model findings), instead of a stop fill.</li>\n</ul>\n<h2>8. Ross evidence (S, class screenshots and recaps; unaudited)</h2>\n<p>Marketable-limit hotkeys (above); stops are mental — no resting stop on any frame-exact trade, the hotkeys carry no stop, none work in extended hours; \"5 Rules for Selling Losers Faster\": exit hotkey at bid − 10¢, use auto-stops while practicing small; order-handling realities: a print at your limit is not a fill, unfilled offers while price fell, \"Cannot exceed buying power\" rejections (FINAL_SUMMARY §4).</p>\n<h2>9. Counterexample / limits</h2>\n<p>A stop-market can be the better protection when you can't watch the screen in regular hours; a market order on a liquid large cap in regular hours usually fills near the quote. A marketable limit can still fill at the top of a spike (ask $5.00 at 3:02:22 → limit $5.10 still fills; the 3:02:23 prints reached $5.10). The duplicate-order risk is a workflow problem, not an order-type problem.</p>\n<h2>10. Common mistakes and detection</h2>\n<p>One-tap trading left on (detect: several identical orders seconds apart) · extended hours off (detect: Orders tab \"Include Extended Hours: False\" / status working with no fills) · resending instead of modifying · trusting a stop in premarket (detect: stop order shows \"working\" but price is through it) · stale limits (detect: open orders after the setup is gone).</p>\n<h2>11. Guided practice (answers in key)</h2>\n<p>G1. 6:20 CT quote $4.10 × $4.12: write the full ticket for 10 shares now (type, price, TIF, session). G2. You see two identical GDHG buy orders working at 6:16. What do you do first? G3. Your bracket entry filled at 7:10 CT at $4.22 with a stop-loss at $4.15. At 7:25 the bid is $4.10. What is your stop doing, and what do you do?</p>\n<h2>Independent practice</h2>\n<p>On paper, during premarket, place one limit buy with extended hours off and one with it on; screenshot both Orders-tab rows; cancel both. Then place one marketable limit (ask + 2¢) for 1 share on paper and confirm it filled once.</p>\n<h2>12. Assessment</h2>\n<p>Video quiz Q1–Q5 (key in <code>docs/L12_quiz_answer_key.md</code>) + the drill. Pass mark 5/5 with reasons.</p>\n<h2>13. Remediation</h2>\n<p>Missed Q1/Q2 → re-read FAQ 10960 lines quoted in §3 and redo checklist step 5. Missed Q3 → replay the 6:00:51 table in §5. Missed Q4 → compute ask + $0.10 for three quotes. Missed Q5 → draw a bracket and cross out the cancelled leg.</p>\n<h2>14. Reference sheet</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Goal</th>\n<th>Order</th>\n<th>How it fails</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Fill now</td>\n<td>Market</td>\n<td>Bad price (not accepted outside regular hours at Webull)</td>\n</tr>\n<tr>\n<td>My price</td>\n<td>Limit</td>\n<td>No fill; print ≠ fill</td>\n</tr>\n<tr>\n<td>Fill now, capped</td>\n<td>Marketable limit (ask + x / bid − x)</td>\n<td>No fill if the price runs past the cap; stale fills later</td>\n</tr>\n<tr>\n<td>Get me out</td>\n<td>Stop</td>\n<td>Bad price; not working premarket at Webull</td>\n</tr>\n<tr>\n<td>Out with a floor</td>\n<td>Stop-limit</td>\n<td>No exit</td>\n</tr>\n<tr>\n<td>Protect a run</td>\n<td>Trailing stop</td>\n<td>Too tight / too loose; DAY only (API docs)</td>\n</tr>\n<tr>\n<td>Exits on autopilot</td>\n<td>Bracket / OCO / OTOCO</td>\n<td>Only as good as each leg's session</td>\n</tr>\n</tbody>\n</table></div>\n<p>Sessions CT: pre 3:00–8:30 AM · regular 8:30 AM–3:00 PM · after 3:00–7:00 PM · overnight 7:00 PM–3:00 AM. DAY = until 3 PM CT (7 PM CT with extended hours). GTC = until filled/cancelled (Webull: ~90 days; API docs: up to ~60).</p>\n<h2>Sources (accessed Wed Dec 9 2026)</h2>\n<ul>\n<li>Webull FAQ 10960 \"Regular and Extended Hours Trading Sessions\" — https://www.webull.com/help/faq/10960 (V)</li>\n<li>TradingView support 43000647250 \"How to trade during extended hours\" — https://www.tradingview.com/support/solutions/43000647250-how-to-trade-during-extended-hours/ (V)</li>\n<li>Webull Learn \"GTC vs Day Order\" — https://www.webullapp.com/learn/kwyIcZ/RnEsWd/GTC-vs-Day-Order (V)</li>\n<li>Webull developer docs \"Stock Trading\" (order types, TIF, sessions, combos) — https://developer.webull.com/apis/docs/trade-api/stock (V)</li>\n<li>Webull Singapore FAQ 1288 (DAY/GTC; GTC order types) — https://www.webull.com.sg/help/faq/1288-What-does-a-Day-Order-or-Good-Til-Canceled-Order-mean (V, other entity)</li>\n<li>Massive SIP quotes/trades and 1-minute bars for GDHG, Dec 9 2026, via the paper bot feed (V)</li>\n<li>/workspace/ross_study/FINAL_SUMMARY.md §4 (S)</li>\n<li>~/ross-bot/rossbot/engine.py, webull.py, config/profiles.json (read-only) (V)</li>\n</ul>",
+   "keyHtml": "<h1>Lesson L12 · Quiz and practice answer key (order types)</h1>\n<p><strong>Drill (6:20 CT, GDHG $4.10 × $4.12, 10 shares now, premarket, capped):</strong> B — LIMIT $4.22 (ask + $0.10), DAY, extended hours ON: fills now near $4.12, never above $4.22. A: market orders aren't accepted outside regular hours at Webull. C: a stop won't work until 8:30 AM CT (and GTC doesn't change that).</p>\n<ul>\n<li>Q1 <strong>B</strong> — \"Include Extended Hours: False\" → treated as a regular DAY order, routed at the next regular session = 8:30 AM CT (Webull FAQ 10960).</li>\n<li>Q2 <strong>C</strong> — Limit with extended hours on; outside 8:30 AM–3:00 PM CT Webull accepts limit orders only.</li>\n<li>Q3 <strong>B</strong> — It may not fill at all; a stop-limit never sells below its limit (real GDHG 6:00:51 CT: prints ≥ $4.48 lasted 0.3 s, then $4.27).</li>\n<li>Q4 <strong>B</strong> — $4.09 ($3.99 + $0.10); a limit is a ceiling; if the ask runs past it, the order waits — cancel it if the move is gone (a forgotten $4.09 limit filled at 3:07:28 on the way down).</li>\n<li>Q5 <strong>B</strong> — Cancelled automatically (OCO, one cancels the other).</li>\n</ul>\n<p><strong>Guided practice.</strong> G1: BUY 10 GDHG · LIMIT $4.14–$4.22 (ask to ask + $0.10) · DAY · extended hours ON (TradingView \"Fill order outside RTH\" / Webull \"Include Ext.\"); read the button; check the Orders tab. G2: Cancel the duplicates first (keep at most one, or cancel both and re-enter deliberately); never tap again to \"make it go\". G3: At Webull the stop-loss leg is not working premarket, so the $4.15 stop has not fired with the bid at $4.10; you exit by hand with a sell limit at the bid or a few cents below (e.g. $4.05–$4.10) and accept the slippage — then journal why the stop failed. Rubric: correct type + session + a reason naming the failure mode.</p>"
+  },
+  {
+   "n": 13,
+   "status": "ready",
+   "title": "The Life of an Order",
+   "short": "The Life of an Order",
+   "unitCode": "D2",
+   "unit": "Orders & execution",
+   "duration": "13:23",
+   "video": "videos/lesson13.mp4",
+   "poster": "assets/img/lesson13_poster.jpg",
+   "thumb": "assets/img/lesson13_thumb.jpg",
+   "seconds": 803.1,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 54.8,
+     "label": "PART 1",
+     "title": "Every order has a life"
+    },
+    {
+     "t": 102.4,
+     "label": "PART 2",
+     "title": "Submit, and the broker's checks"
+    },
+    {
+     "t": 150.4,
+     "label": "PART 3",
+     "title": "Working is not filled"
+    },
+    {
+     "t": 189.4,
+     "label": "PART 4",
+     "title": "Triggers, and orders that wait for a parent"
+    },
+    {
+     "t": 237.0,
+     "label": "PART 5",
+     "title": "Partial fills"
+    },
+    {
+     "t": 304.3,
+     "label": "PART 6",
+     "title": "A cancel is a request"
+    },
+    {
+     "t": 343.7,
+     "label": "PART 7",
+     "title": "Rejections, and this morning's"
+    },
+    {
+     "t": 402.2,
+     "label": "PART 8",
+     "title": "What three minutes can cost"
+    },
+    {
+     "t": 449.4,
+     "label": "PART 9",
+     "title": "The clean exit sequence"
+    },
+    {
+     "t": 485.3,
+     "label": "PART 10",
+     "title": "Reconcile orders to your position"
+    },
+    {
+     "t": 534.0,
+     "label": "PART 11",
+     "title": "Our bot's orders, and three proposals"
+    }
+   ],
+   "videoAbout": "Submitted, working, triggered, partial fills, cancelled, rejected, and reconciling orders to your position, built on this morning's GDHG orders.",
+   "learn": [
+    "Where an order is in its life: working, filled, cancelled or rejected.",
+    "Why your sell was refused this morning, and the clean way out.",
+    "How to match your order history to your position, to the share."
+   ],
+   "takeaways": [
+    "Only fills change your position; a working order owns nothing.",
+    "A cancel is a request, so check it says Cancelled before you send anything new.",
+    "Working sells can never add up to more than the shares you own, or the new one is rejected.",
+    "To exit: cancel every working order on the stock, confirm, turn TP/SL off, then send one limit sell a few cents under the bid with extended hours on."
+   ],
+   "extras": [
+    {
+     "heading": "The clean exit, step by step",
+     "text": "",
+     "steps": [
+      {
+       "title": "Open the Orders tab",
+       "detail": "See every order on the stock, not just the chart."
+      },
+      {
+       "title": "Cancel every working order on that stock",
+       "detail": "Buys and sells, including an old market order."
+      },
+      {
+       "title": "Wait until each one says Cancelled",
+       "detail": "A cancel is a request until it shows."
+      },
+      {
+       "title": "Turn the TP/SL switches off",
+       "detail": "They add extra orders to the ticket."
+      },
+      {
+       "title": "Send one limit sell for the whole position",
+       "detail": "A few cents under the bid, extended hours on in premarket."
+      },
+      {
+       "title": "Confirm Filled and position 0",
+       "detail": "Practice on paper until it takes about 15 seconds."
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "You own 9 shares. A sell for 9 is still working. You send another sell for 9. What happens?",
+     "opts": [
+      "Both fill, and you're flat",
+      "It's rejected: it would reverse your position",
+      "The first one is replaced"
+     ],
+     "ans": 1,
+     "why": "9 working + 9 new = 18 to sell, but you own 9. If both filled you'd be short 9, so the broker refuses it. This is this morning's message."
+    },
+    {
+     "q": "A buy limit for 300 shows 'partially filled 120'. You cancel it. What's your position?",
+     "opts": [
+      "0 shares",
+      "120 shares",
+      "300 shares"
+     ],
+     "ans": 1,
+     "why": "A cancel removes only the 180 unfilled shares. The 120 that filled stay yours (Webull FAQ 418)."
+    },
+    {
+     "q": "At 6:16 AM CT your buy order shows Working. Do you own the shares?",
+     "opts": [
+      "Yes",
+      "No, not until it fills",
+      "Half of them"
+     ],
+     "ans": 1,
+     "why": "Working means accepted and waiting. Only a fill changes your position."
+    },
+    {
+     "q": "You tap Cancel, and the stock jumps before the app confirms. What do you do before entering again?",
+     "opts": [
+      "Tap Buy again",
+      "Check the Orders tab: cancelled or filled?",
+      "Nothing, a cancel is instant"
+     ],
+     "ans": 1,
+     "why": "A cancel is a request. The order may have filled before the cancel arrived."
+    },
+    {
+     "q": "Filled: buy 100, buy 50, sell 60. Working: a sell limit for 90. What's your position?",
+     "opts": [
+      "90 shares",
+      "150 shares",
+      "0 shares"
+     ],
+     "ans": 0,
+     "why": "150 bought − 60 sold = 90. The working sell doesn't count until it fills."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L13 (Dept D2): The life of an order: submit → ack → working → trigger → partial/filled → cancelled/expired/rejected; reconciling orders to a position</h1>\n<p>Educational only, not advice. Paper first, and a stop on every trade. Times are Central (CT) unless marked ET. Labels: <strong>V</strong> = verified from a primary source or our own data; <strong>I</strong> = our inference or arithmetic; <strong>S</strong> = Ross's self-reported or class material (unaudited). Real data: GDHG on <strong>Wed Dec 9 2026</strong>, Massive SIP 1-minute bars, quotes and trades pulled read-only through the paper bot's feed (nice 19, script piped over ssh stdin, nothing written on the server, keys never printed) → <code>data/l13.json</code> (built by <code>src/data_l13.py</code> from <code>work/l13/raw13.json</code>). The trader's own order events come from his screenshots as relayed by the parent conversation (subagent did not open the private screenshots). <strong>Real prices, example sizes</strong> wherever a share count is not his or the bot's.</p>\n<h2>1. Capability</h2>\n<p>Name the state of any order (submitted/working, triggered, partially filled, filled, cancelled, expired, rejected), say what each state means for your position, exit cleanly when other orders are working, and reconcile an order history to a position to the share.</p>\n<h2>2. Prerequisites and connection</h2>\n<p>L12 / D1 (order types, TIF, sessions, brackets/OCO, premarket checklist), L05 (queue, tape). Next: L14 / D3, slippage, latency and when protective orders fail. Later: J9 (order handling: acks, partials, rejections, duplicates), L1 (journal reconciliation), O2 (bot supervision).</p>\n<h2>3. Explanation</h2>\n<ul>\n<li><strong>The map (I, standard broker behavior).</strong> Submit → the broker checks it → accepted (working) or rejected. A working order ends in one of three ways: filled (at once or in pieces), cancelled by you, or expired (its time in force ran out, and the broker cancels it).</li>\n<li><strong>Webull's own status words (V, developer.webull.com).</strong> Open-orders list <code>status</code>: PENDING, SUBMITTED, CANCELLED, FILLED, FAILED (\"a failed order, such as REJECTED\"), PARTIAL_FILLED. Trading API FAQ #14: \"SUBMITTED means the order has been accepted and is working on Webull's servers. This includes standalone stop orders that have not triggered yet.\" \"There is no EXPIRED status. Expired orders … are reported with the canceled status.\" The app's wording may differ (Working / Partially Filled / Filled / Cancelled / Failed); read your Orders tab.</li>\n<li><strong>Submit and the ack (V).</strong> Webull API FAQ #10: an HTTP 200 only means the request passed gateway checks; risk and clearing checks run afterwards, and an order that fails them ends FAILED. FAQ #11: if you get no response, \"Do not resubmit blindly, because the first request may have created the order\"; query the order by client_order_id, then check open orders and order history. (I) The app version of this rule: never tap again; look at the Orders tab.</li>\n<li><strong>Working is not filled (V/I).</strong> A working order is a live promise. Only fills change your position. This morning's 4 one-tap buys (6:15:38, 6:15:57, 6:15:59, 6:16:13 CT) were all accepted and working with \"Include Extended Hours: False\", so they were parked for 8:30 AM CT (Webull FAQ 10960); 0 shares were bought; he cancelled them. Left alone, all four could have filled at the open: 4× the intended size. GDHG's low was $3.93 at 6:35 CT.</li>\n<li><strong>Triggers (V API docs, L12).</strong> A stop is working but dormant until its trigger, then becomes a market order (a limit order for a stop-limit). Real example: the paper bot's stop $3.92 on its 6:37 CT GDHG entry; the 6:54 CT bar's low was $3.91, and the v2_noclock profiles logged a stop exit at $3.91 at 6:55:05 CT.</li>\n<li><strong>Parent and child orders (V API combo types OTO/OCO/OTOCO; I).</strong> In a bracket the entry is the parent; the take-profit and stop-loss are children that only become active after the parent fills; they are OCO (one fills → the other is cancelled). (I) On a sell ticket that is meant to close a position, TP/SL switches attach exits as if the sell opened a new trade. Close by hand with the switches off.</li>\n<li><strong>Partial fills (V Webull FAQ 418).</strong> \"Partial fills occur when there isn't enough available offer to completely execute your order at a specific time or price … the unfilled portion remains active … If you decide to cancel the order, only the unfilled shares will be affected.\" Same-price orders fill by price-time priority (\"orders received before yours will be filled first\").</li>\n<li><strong>A cancel is a request (I; V API events CANCEL_SUCCESS / CANCEL_FAILED).</strong> Between the tap and the answer the order can still fill. Three outcomes: cancelled (nothing filled), partly filled then cancelled (you own the filled part), too late (filled). Modify/replace: think \"cancel + new order glued together\"; it fails if the old order filled first (API event MODIFY_FAILED). DAY orders not filled by the close are cancelled (L12: 3:00 PM CT, or 7:00 PM CT with extended hours).</li>\n<li><strong>Rejections (V Webull FAQ 418; I).</strong> The broker says no before anything trades: buying power; a market order outside regular hours (L12); an aggressive or invalid limit far from the NBBO (FAQ 418); an order that doesn't fit your position.</li>\n</ul>\n<h2>4. This morning's exit, rebuilt (order events as relayed; I for the explanation)</h2>\n<p>About 7:20–7:30 CT he held <strong>9 GDHG</strong> (avg about $4.10, app showed about −$1.37 at one point). A <strong>premarket MARKET sell for 9</strong> was still working (parked: market orders can't fill outside regular hours at Webull). Each new <strong>limit sell for 9</strong> was refused: \"This order cannot be entered because it will reverse an existing position.\" (I) Working sells (9) + the new sell (9) = 18 &gt; 9 held; if both filled he'd be short 9, so the broker refused the new one. TP/SL toggles on the sell ticket can add more legs. He got out after cancelling the working order(s) and turning off the TP/SL toggles, with a <strong>limit sell for 9 at $3.90, extended hours on</strong>; about 3 minutes in all. The exact exit fill price is in his Webull order history (not available to us).</p>\n<h2>5. Worked examples on real data (V data; I arithmetic)</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Case</th>\n<th>Real data (CT)</th>\n<th>Lesson</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Delay cost, this time</td>\n<td>Bid 7:27–7:30:59 between <strong>$3.88 and $3.93</strong> (SIP NBBO)</td>\n<td>Sideways: the 3 minutes cost pennies on 9 shares</td>\n</tr>\n<tr>\n<td>Delay cost, another minute</td>\n<td>Bid <strong>$4.04 at 7:20:00 → $3.96 at 7:21:00</strong> (8¢); $3.92 at 7:22:00</td>\n<td>8¢ × 9 sh = $0.72; × 1,000 sh (example size) = $80</td>\n</tr>\n<tr>\n<td>Partial-fill risk</td>\n<td>Bot ENTRY 6:37:04 CT @ $4.02; 25k5 profile simulated <strong>3,155 sh</strong> filled instantly. Real prints at ≤ $4.02 in the next 10 s: <strong>2,621 sh</strong> (≤ $4.03: 3,459) for all buyers combined; whole 6:37 bar 10,986 sh</td>\n<td>A real order that size would likely fill in part; 3,155 ≈ 29% of the whole minute's volume</td>\n</tr>\n<tr>\n<td>Partial then cancel (example size)</td>\n<td>1,200 of 3,155 fill → own 1,200; cancel removes 1,955</td>\n<td>Only unfilled shares are cancelled</td>\n</tr>\n<tr>\n<td>Average price (example size)</td>\n<td>1,200 × $4.02 + 800 × $4.03 = $8,048 / 2,000 = <strong>$4.024</strong>; stop $3.92 → $0.104/sh × 2,000 = $208 risk</td>\n<td>Risk is measured from the average</td>\n</tr>\n<tr>\n<td>Stop trigger</td>\n<td>Bot stop $3.92; 6:54 bar low $3.91; logged exit $3.91 at 6:55:05</td>\n<td>Dormant until touched, then a market order (in paper)</td>\n</tr>\n</tbody>\n</table></div>\n<h2>6. The clean exit sequence (the deliverable)</h2>\n<ol>\n<li>Open the Orders tab. 2. Cancel every working order on the symbol, buys and sells (including a parked market order and bracket legs). 3. Wait until each says CANCELLED. 4. TP/SL switches off. 5. One limit sell for the whole position, a few cents under the bid, extended hours on in premarket. 6. Confirm FILLED and position = 0. Practice it on paper until it takes about 15 seconds.</li>\n</ol>\n<h2>7. Reconciling (I)</h2>\n<p>Position = sum of filled buys − sum of filled sells. Working, cancelled and rejected orders don't count. Second check: open sell orders must never add up to more than your position; if they do, something is left over (a bracket leg, an old market order, a duplicate). This morning: 4 buys cancelled (0) · 1 buy filled (+9) · market sell working → cancelled (0) · limit sells rejected (0) · last limit sell filled (−9) → position 0.</p>\n<h2>8. Our paper bot (read-only; proposals only, no changes made)</h2>\n<ul>\n<li><strong>Webull adapter (V, rossbot/webull.py docstring and <code>stock_order</code>):</strong> every order gets a unique <code>client_order_id</code> (≤ 32 chars); cancel is <code>POST /trading/orders/cancel {account_id, client_order_id}</code>; open orders and history endpoints listed; <code>ENABLED = False</code> hard-coded (\"Do not change without the owner's explicit written approval\"). Regular hours = OTOCO (MASTER stop-limit buy + STOP_LOSS + STOP_PROFIT); premarket = plain BUY LIMIT, bot-managed exits as marketable SELL LIMIT.</li>\n<li><strong>Simulator (V, engine.py; L12 §7):</strong> fills are full and immediate once triggered; no queue, no partials.</li>\n<li><strong>Today's paper GDHG trades (V, logs/2026-12-09.log, ET → CT):</strong> 6:37:04 ENTRY all 4 profiles @ $4.02, stop $3.92, target $4.48 (125 / 124 / 3,155 sh); 6:48:06 allmorning + allmorning_20k EXIT @ $4.00 decreasing volume (−$3.44 / −$3.41); 6:55:05 v2_noclock + v2_noclock_25k5 EXIT @ $3.91 stop (−$14.62 / −$347.57); 7:16:05 allmorning + allmorning_20k ENTRY @ $4.16 stop $4.04 (103 / 120 sh); 7:17:05 EXIT @ $4.03 stop (−$14.38 / −$16.75).</li>\n<li><strong>Proposals (need the owner's yes):</strong> <strong>P4 partial fills in paper</strong>: cap each simulated fill at a share (e.g. 20–25%) of real SIP volume at or better than our limit in the next N seconds; leave the rest working or cancel it per the entry rule. <strong>P5 exit sequence</strong>: before any exit, cancel and confirm every working order on the symbol, then send one marketable sell limit; refuse a sell whose quantity + working sells &gt; position. <strong>P6 no blind resend</strong>: on a timeout, query the order by client_order_id and the open-orders list before any retry. (Adds to L12's P1 duplicate guard, P2 session check, P3 realistic premarket exits.)</li>\n</ul>\n<h2>9. Ross evidence (S, unaudited)</h2>\n<p>Order-handling realities from his recaps (L12 §8, FINAL_SUMMARY §4): \"a price printing at your limit is not a fill\"; offers left unfilled while price fell; \"Cannot exceed buying power\" rejections; exit hotkeys sell 100% of the position at bid − a few cents. Nothing in our sources shows his exact order-status workflow.</p>\n<h2>10. Counterexample / limits</h2>\n<p>A rejection can be the broker protecting you (the 7:27 refusal stopped an accidental short). On liquid large caps in regular hours partial fills of small orders are rare. A cancel usually wins in calm markets; the race matters most on fast movers. Our \"reverse an existing position\" explanation (I) matches the message and the fix that worked; Webull's exact rule text for it was not found.</p>\n<h2>11. Common mistakes and detection</h2>\n<p>Treating working as filled (detect: Positions shows 0 while an order shows Working) · tapping again on silence (detect: identical orders seconds apart) · new sell before the old one is cancelled (detect: \"reverse an existing position\") · bracket switches adding orders (detect: extra legs in Orders) · never reconciling (detect: open sells &gt; position).</p>\n<h2>12. Guided practice (answers in key)</h2>\n<p>G1. Orders: BUY LMT 500 @ $4.02 partially filled 300, then cancelled; SELL LMT 300 @ $4.20 working; SELL STP 300 @ $3.92 working (OCO with the limit). Position? Open sells vs position? G2. You own 50. A SELL STP 50 is working and you want out now in premarket at the bid $3.95. Write the steps. G3. You tapped Buy at 6:20 and nothing happened for 10 seconds. What do you check, in what order?</p>\n<h2>Independent practice</h2>\n<p>On paper: place a limit buy below the market, partially fill it if your paper platform allows, cancel, and screenshot the order history and position. Then run the 6-step clean exit with a deliberately left-over working sell; time it.</p>\n<h2>13. Assessment</h2>\n<p>Video quiz Q1–Q5 + drill (key in <code>docs/L13_quiz_answer_key.md</code>). Pass mark 5/5 with reasons.</p>\n<h2>14. Remediation</h2>\n<p>Missed Q1 → redo §4 with bar blocks (owned vs working + new sells). Missed Q2 → re-read FAQ 418's partial-fill paragraph. Missed Q3 → §3 \"Working is not filled\". Missed Q4 → §3 \"A cancel is a request\". Missed Q5 → §7 reconcile formula on three made-up histories.</p>\n<h2>Reference sheet</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>State</th>\n<th>Meaning</th>\n<th>Position effect</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Submitted / working</td>\n<td>accepted, waiting (incl. untriggered stops)</td>\n<td>none</td>\n</tr>\n<tr>\n<td>Triggered</td>\n<td>a stop woke up and became a market/limit order</td>\n<td>none until it fills</td>\n</tr>\n<tr>\n<td>Partially filled</td>\n<td>some shares filled, rest working</td>\n<td>filled shares only</td>\n</tr>\n<tr>\n<td>Filled</td>\n<td>all shares filled</td>\n<td>full quantity</td>\n</tr>\n<tr>\n<td>Cancelled</td>\n<td>pulled by you; or expired (shown as cancelled)</td>\n<td>none for unfilled shares</td>\n</tr>\n<tr>\n<td>Rejected / failed</td>\n<td>broker said no</td>\n<td>none</td>\n</tr>\n</tbody>\n</table></div>\n<p>Rules: only fills count · a cancel is a request · open sells ≤ shares held · cancel, confirm, then sell.</p>\n<h2>Sources (accessed Wed Dec 9 2026)</h2>\n<ul>\n<li>Webull API \"List Open Orders\" (status values) — https://developer.webull.com/apis/docs/reference/broker-fd-api/order-open/ (V)</li>\n<li>Webull Trading API FAQ (#10, #11, #14) — https://developer.webull.com/apis/docs/trade-api/faq (V)</li>\n<li>Webull API Trade Events (FILLED, FINAL_FILLED, PLACE_FAILED, MODIFY_<em>, CANCEL_</em>) — https://developer.webull.com/apis/docs/reference/fd-events/trading-events (V)</li>\n<li>Webull FAQ 418 \"Why didn't my order execute immediately?\" (rejections, partial fills, price-time priority) — https://www.webull.com/help/faq/418-Why-didn-t-my-order-execute-immediately (V)</li>\n<li>Webull FAQ 10960 (sessions, extended hours) — https://www.webull.com/help/faq/10960 (V)</li>\n<li>Massive SIP bars, quotes and trades for GDHG, Dec 9 2026, via the paper bot feed (V)</li>\n<li>~/ross-bot/rossbot/webull.py, logs/2026-12-09.log (read-only) (V)</li>\n</ul>",
+   "keyHtml": "<h1>Lesson L13 · Quiz and practice answer key (the life of an order)</h1>\n<p><strong>Drill (real prices, example sizes):</strong> BUY LMT 300 @ $4.03 → filled 200, rest cancelled · SELL LMT 100 @ $4.10 → filled · SELL STP 100 @ $3.92 → working · BUY LMT 300 @ $4.00 → cancelled. <strong>A — 100 shares</strong>: filled buys 200 − filled sells 100. The working stop and the cancelled buy don't count; the 100-share stop matches the 100 held. B forgets the sell; C counts unfilled orders.</p>\n<ul>\n<li>Q1 <strong>B</strong> — Rejected: 9 working + 9 new = 18 to sell vs 9 owned; it would reverse the position (this morning's message).</li>\n<li>Q2 <strong>B</strong> — 120 shares; the cancel removes only the unfilled 180 (Webull FAQ 418).</li>\n<li>Q3 <strong>B</strong> — No. Working = accepted and waiting; only a fill changes the position.</li>\n<li>Q4 <strong>B</strong> — Check the Orders tab: cancelled or filled? A cancel is a request; the order may have filled first.</li>\n<li>Q5 <strong>A</strong> — 90 shares: 150 bought − 60 sold; the working sell doesn't count until it fills.</li>\n</ul>\n<p><strong>Guided practice.</strong> G1: position 300 (filled buys 300, no filled sells). Open sells: the OCO pair counts as one 300-share exit (one cancels the other), so exits = position: clean. G2: Orders tab → cancel the SELL STP 50 → confirm CANCELLED → TP/SL off → SELL LMT 50 at about $3.90–$3.93 (bid − a few cents), extended hours ON → confirm FILLED, position 0. G3: Orders tab first (is there a working or filled order?), then Positions, then the order's details (Extended Hours? type?); never tap again until you know. Rubric: correct state + its effect on the position + the next safe action.</p>"
+  },
+  {
+   "n": 14,
+   "status": "ready",
+   "title": "Slippage, Latency, and When Protective Orders Fail",
+   "short": "Slippage, Latency, and When Protective Orders Fail",
+   "unitCode": "D3",
+   "unit": "Orders & execution",
+   "duration": "14:12",
+   "video": "videos/lesson14.mp4",
+   "poster": "assets/img/lesson14_poster.jpg",
+   "thumb": "assets/img/lesson14_thumb.jpg",
+   "seconds": 852.4,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 57.3,
+     "label": "PART 1",
+     "title": "Planned price vs filled price"
+    },
+    {
+     "t": 97.4,
+     "label": "PART 2",
+     "title": "The spread at entry"
+    },
+    {
+     "t": 147.7,
+     "label": "PART 3",
+     "title": "Latency: the price moves while you react"
+    },
+    {
+     "t": 212.5,
+     "label": "PART 4",
+     "title": "A stop is a trigger, not a price"
+    },
+    {
+     "t": 274.5,
+     "label": "PART 5",
+     "title": "Size: your order eats the book"
+    },
+    {
+     "t": 318.6,
+     "label": "PART 6",
+     "title": "Premarket: when the stop doesn't exist"
+    },
+    {
+     "t": 375.3,
+     "label": "PART 7",
+     "title": "Stop-limits can be skipped"
+    },
+    {
+     "t": 441.2,
+     "label": "PART 8",
+     "title": "Halts: no price in between"
+    },
+    {
+     "t": 498.7,
+     "label": "PART 9",
+     "title": "Stress-test the plan"
+    },
+    {
+     "t": 556.9,
+     "label": "PART 10",
+     "title": "Your first green trade, measured"
+    },
+    {
+     "t": 597.9,
+     "label": "PART 11",
+     "title": "Our paper bot, honestly"
+    }
+   ],
+   "videoAbout": "The spread at entry, reaction delay, stops that gap, Webull's premarket stop rule, stop-limits that get skipped, halts, and stress-testing a trade's size.",
+   "learn": [
+    "Where slippage comes from: the spread, speed, size, and gaps.",
+    "Why a Webull stop does nothing before 8:30 AM CT, and what to do instead.",
+    "How to stress-test a trade and size it from the real risk, not the planned one."
+   ],
+   "takeaways": [
+    "A stop is a trigger, not a price: once touched it sells at whatever the bid is.",
+    "On Webull, stops don't trigger premarket, so before 8:30 AM CT your stop is you, with a limit sell under the bid.",
+    "A stop-limit protects your price but can be skipped; a halt skips every stop.",
+    "So size from planned risk plus slippage in and out, and cut size or pass if a premarket exit, a wide spread or a halt could break your account."
+   ],
+   "extras": [
+    {
+     "heading": "Stress-test every trade before you take it",
+     "text": "",
+     "steps": [
+      {
+       "title": "Planned risk per share = entry − stop",
+       "detail": "Example: GDHG entry $4.02, stop $3.92 = 10¢."
+      },
+      {
+       "title": "Add slippage going in",
+       "detail": "About half to a full spread; much more on a spike (XHG's spread hit 59¢)."
+      },
+      {
+       "title": "Add slippage coming out",
+       "detail": "A few cents through the stop; more on a fast stock. 10¢ + 1¢ + 2¢ = 13¢."
+      },
+      {
+       "title": "Size = max loss ÷ the stressed number",
+       "detail": "$25 ÷ 13¢ = 192 shares, not 250. Real prices, example sizes."
+      },
+      {
+       "title": "Ask: is it premarket?",
+       "detail": "No Webull stop until 8:30 AM CT. Can you watch it and exit by hand?"
+      },
+      {
+       "title": "Ask: what if it halts?",
+       "detail": "If a 50% gap would break your account, cut size or pass."
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Bid $4.02, ask $4.03. Your buy limit at $4.05 fills at once. What's the likely fill?",
+     "opts": [
+      "$4.02",
+      "$4.03",
+      "$4.05"
+     ],
+     "ans": 1,
+     "why": "A marketable limit buys at the best ask available, up to your limit. That was GDHG's quote at 6:37:04 CT this morning."
+    },
+    {
+     "q": "7:00 AM CT. Your Webull stop is $3.92 and the stock prints $3.91. What happens?",
+     "opts": [
+      "You're sold at $3.92",
+      "You're sold at $3.91",
+      "Nothing: Webull stops don't trigger premarket"
+     ],
+     "ans": 2,
+     "why": "Webull stops don't trigger from 3:00 to 8:30 AM CT. You have to sell by hand with a limit a few cents under the bid, extended hours on."
+    },
+    {
+     "q": "Stop-limit: stop $4.80, limit $4.75. The bid drops from $4.90 to $4.70 and keeps falling. What can happen?",
+     "opts": [
+      "It may never fill, and you still own the shares",
+      "It fills at $4.80",
+      "It fills at $4.70"
+     ],
+     "ans": 0,
+     "why": "A stop-limit protects your price, not your exit. XHG never traded at $4.75 again after 7:03:40 CT and hit $3.06 by 7:06."
+    },
+    {
+     "q": "A stock is halted at $2.74. Your stop is $2.60. It reopens at $0.69. Where does your stop market fill?",
+     "opts": [
+      "$2.60",
+      "Near $0.69",
+      "It's cancelled"
+     ],
+     "ans": 1,
+     "why": "A stop can't fill during a halt. It fills at the reopen. That's SXTC on Dec 7."
+    },
+    {
+     "q": "Planned risk is 10¢ a share. The spread is 1¢ and stops slip about 2¢. What's your real risk per share?",
+     "opts": [
+      "10¢",
+      "11¢",
+      "13¢"
+     ],
+     "ans": 2,
+     "why": "10¢ planned + 1¢ in + 2¢ out = 13¢. Size from that number, not the 10¢."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L14 (Dept D3): Slippage, latency, and when protective orders fail; stress-testing a plan for adverse fills</h1>\n<p>Educational only, not advice. Paper first, and a stop on every trade. No profit promises. Times are Central (CT) unless marked ET. Labels: <strong>V</strong> = verified from a primary source or our own data; <strong>I</strong> = our inference or arithmetic; <strong>S</strong> = Ross's self-reported or class material (unaudited). Real data: GDHG and XHG on <strong>Wed Dec 9 2026</strong> and SXTC on <strong>Mon Dec 7 2026</strong>, Massive SIP 1-minute bars, quotes and trades pulled read-only through the paper bot's feed (nice 19, script piped over ssh stdin, nothing written on the server, keys never printed) → <code>data/l14.json</code> (built by <code>src/data_l14.py</code> from <code>work/l13/raw13.json</code>, <code>work/l14/raw14.json</code>, <code>data/l7.json</code>). <strong>Real prices, example sizes</strong> wherever a share count is not his or the bot's.</p>\n<h2>1. Capability</h2>\n<p>Say where slippage comes from (spread, speed, size, gaps/halts), measure it as planned price vs filled price, name the cases where a protective order fails (Webull premarket, stop-limit skipped, halt gap), and <strong>stress-test a plan</strong>: size from planned risk + realistic slippage in and out, then check the premarket/halt/wide-spread cases.</p>\n<h2>2. Prerequisites and connection</h2>\n<p>L13 / D2 (order lifecycle), L12 / D1 (order types, sessions), L10 / C3 (costs, the spread as a cost), L07 (halts, LULD), L05 (book, queue, tape). Next: L15 / E1 (candles and timeframes, reading a candle without hindsight). Later: H2 (net expectancy), J9 (order handling drills), J13 (post-trade review), O2 (bot supervision).</p>\n<h2>3. Explanation</h2>\n<ul>\n<li><strong>Slippage (I).</strong> Buy: fill − planned price. Sell: planned price − fill. It sits inside the fill price and never prints as a fee. Four sources: <strong>spread</strong> (you cross it), <strong>speed/latency</strong> (the price moves while you or the bot react), <strong>size</strong> (your order takes more than the best price offers), <strong>gaps</strong> (no trades between two prices: fast prints, halts, overnight).</li>\n<li><strong>A stop is a trigger, not a price (V Webull/IBKR docs, L12).</strong> Touched → it becomes a market order (stop) or a limit order (stop-limit). A market sell takes the bid at that moment, whatever it is.</li>\n<li><strong>Webull premarket (V, Webull FAQ 10960, L12).</strong> Webull stops don't trigger in premarket (3:00–8:30 AM CT); only limit orders work in extended hours. Your premarket \"stop\" is you: watch the level and send a limit sell a few cents under the bid with extended hours on.</li>\n<li><strong>Premarket stop alternatives (V).</strong> Interactive Brokers: for a stop-limit (or trailing stop-limit) choose \"Allow this order to be triggered or filled outside of regular trading hours\"; the other choice (\"filled during pre-open\") does not trigger it outside RTH (IBKR FAQ 38460526). DAS Trader Pro (Guardian Trading post; also offered via brokers such as Cobra): the <strong>LimitP</strong> stop type \"is intended for extended hours trading\"; it is \"a limit order type by design … and comes with all its disadvantages\"; \"not every broker supports it\"; Guardian's hotkey example sets the limit 0.5% below the trigger and notes fast stocks and sub-$1 stocks need a different offset. Not an endorsement; costs and account requirements differ from Webull.</li>\n<li><strong>Stop-limit vs stop-market (I).</strong> A stop-limit protects your price, not your exit (it can be skipped). A stop-market protects your exit, not your price (it can fill far below).</li>\n<li><strong>Halts (V L7 data).</strong> No trades during a halt, so a stop can't fill until the reopen; it then fills near the reopen price. Premarket has no LULD bands (L7), so premarket drops don't pause.</li>\n</ul>\n<h2>4. Worked examples on real data (V data; I arithmetic)</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Case</th>\n<th>Real data (CT)</th>\n<th>Lesson</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Spread at entry</td>\n<td>Paper bot ENTRY 6:37:04 @ <strong>$4.02</strong>; NBBO then <strong>$4.02 × $4.03</strong> (sizes 200 × 700)</td>\n<td>A real buyer pays the ask: 1¢ more. × 9 sh = $0.09; × 3,155 sh (25k5 paper size) = <strong>$31.55</strong></td>\n</tr>\n<tr>\n<td>Spread on a spike</td>\n<td>XHG high <strong>$5.47</strong> at 7:03:30.182; NBBO then <strong>$4.88 × $5.47</strong> (59¢ ≈ 11.4% of the mid). Widest: $4.00 × $5.11 at 7:03:32.664. Median spread 7:01–7:03 26¢ (7.1%), 7:03 minute 20¢ (4.8%), 7:05–7:10 <strong>6¢ (1.6%)</strong></td>\n<td>Measure the spread in %; wait for it to tighten</td>\n</tr>\n<tr>\n<td>Feed latency</td>\n<td>XHG quotes: SIP timestamp − exchange timestamp median <strong>0.19 ms</strong>, p99 0.36 ms; trades median 0.35 ms, p99 273 ms (off-exchange reports)</td>\n<td>The feed is fast; the human (≈1 s+, typical, not measured) is the slow part</td>\n</tr>\n<tr>\n<td>Price motion vs reaction time</td>\n<td>XHG mid-quote, sampled every 0.25 s. 1 s: calm 7:00:15–7:02 median 0¢ / p90 0¢ / max 49¢ (thin, wide quotes); spike 7:03–7:06 median <strong>2.5¢ / p90 13.5¢ / max $1.11</strong>. 3 s spike: median 5.5¢ / p90 <strong>18¢</strong> / max $1.48. 10 s spike: p90 37.5¢ / max $1.60</td>\n<td>A slow exit on a fast tape is expensive; L13's 3-minute exit was cheap only because GDHG went sideways</td>\n</tr>\n<tr>\n<td>Bot latency</td>\n<td>GDHG first print ≤ $3.92 at <strong>6:54:50.390</strong> (exactly $3.92); bot logged the stop exit at 6:55:05 → <strong>14.6 s</strong> (bar-based: 6:54 bar closes 6:55:00). Next stop: touch 7:16:49.852 → log 7:17:05 → 15.1 s</td>\n<td>Bots lag too</td>\n</tr>\n<tr>\n<td>Stop, kind case</td>\n<td>GDHG stop $3.92: bid <strong>$3.92</strong> × $3.93 (200 × 200) at the touch; bid $3.92 at 6:55:05; min print next 90 s $3.91</td>\n<td>Slippage ≈ 0; paper charged itself $3.91 (1¢ harsher than the bid)</td>\n</tr>\n<tr>\n<td>Stop, unkind case</td>\n<td>GDHG stop $4.04 (entry $4.16 at 7:16:05): first $4.04 print 7:16:49.852, NBBO <strong>$4.02 × $4.04</strong>; prints to $4.01 before 7:17:06; paper logged $4.03</td>\n<td>Bid already 2¢ under the stop; paper 1¢ too kind</td>\n</tr>\n<tr>\n<td>Stop on a spike</td>\n<td>XHG stop $5.00 (example): first print ≤ $5.00 after the high = <strong>$4.89</strong> at 7:03:30.226 (44 ms after $5.47), NBBO $4.88 × $5.47 → ≈12¢ through. Largest print-to-print jump: <strong>$5.46 → $4.7604 in 157 ms</strong> at 7:03:31.585. Min print within 1 s of the high $4.89, 5 s $4.28, 30 s <strong>$3.76</strong></td>\n<td>A stop is a trigger, not a price</td>\n</tr>\n<tr>\n<td>Size</td>\n<td>At the $3.92 touch only <strong>200</strong> shares were at the bid. All sellers together printed <strong>6,793</strong> shares at ≤ $3.92 in the next 90 s; a 3,155-share stop ≈ 46% of that. (Depth below the NBBO is not in our quote data)</td>\n<td>Size slippage grows with share count</td>\n</tr>\n<tr>\n<td>Stop-limit skipped</td>\n<td>XHG stop $4.80 / limit $4.75 (example): triggered 7:03:31.301 (print $4.7362, NBBO $4.70 × $5.47). Prints ≥ $4.75 continued until <strong>7:03:40.146</strong> (10,030 sh, all buyers/sellers); after that XHG never traded ≥ $4.75 again through 8:09 CT (7:04 bar high $4.48; later high $4.3499 at 8:05). 7:06 bar low <strong>$3.06</strong></td>\n<td>Maybe filled (queue), maybe not; unfilled = you still own it</td>\n</tr>\n<tr>\n<td>Halt gap</td>\n<td>SXTC Mon Dec 7: halted <strong>12:10:15 CT at $2.74</strong>, reopened <strong>13:15:15 CT at $0.69</strong> (−74.8%, 65 min); close $0.2183, low $0.1701 (L7). Example: 100 sh from $2.74, stop $2.60 → plan −$14; fill near the reopen ≈ $0.69 → <strong>≈ −$205 (≈ 14.6× the plan)</strong>. Stop-limit $2.55 → never fills</td>\n<td>Size is the only protection that works in every case</td>\n</tr>\n<tr>\n<td>His first green trade</td>\n<td>≈ 8:05 CT, <strong>+$5 as he reported</strong> (we did not see his fills). XHG NBBO 8:05:00 <strong>$4.15 × $4.19</strong>; 8:00–8:10 median spread <strong>3¢ (0.74%)</strong>, max 13¢. Example: 20 sh (the size on his XHG ticket earlier) → one full spread (buy at ask + sell at bid) ≈ <strong>$0.60</strong></td>\n<td>Journal planned vs got on every trade</td>\n</tr>\n</tbody>\n</table></div>\n<h2>5. The stress test (the deliverable)</h2>\n<ol>\n<li>Planned risk/share = entry − stop. 2. Add realistic slippage in (half to full spread, more on a spike) and out (a few cents through the stop; more on fast tape). 3. Size = max loss ÷ stressed risk/share. 4. Ask the ugly questions: a 10% spread? Premarket at Webull (stop can't trigger: can you exit by hand)? A halt (could the gap break the account)? If any answer breaks the account, cut size or pass.\nWorked (real prices, example sizes): GDHG 6:37 entry $4.02, stop $3.92 → 10¢; + 1¢ spread in + 2¢ through the stop out = <strong>13¢ (+30%)</strong>. Max loss $25: 10¢ → 250 sh; 13¢ → <strong>192 sh</strong>.</li>\n</ol>\n<h2>6. Our paper bot (read-only; proposals only, no changes made)</h2>\n<ul>\n<li><strong>Model (V, rossbot/engine.py <code>slip</code>, <code>_try_fill</code>, <code>_walk</code>; L12 §7):</strong> entry fill = min(bar high, limit, base + max(1¢, slippage_pct)); stop exit = max(bar low, stop − max(1¢, stop_slippage_pct (0.3%))); gap below the stop → max(bar low, gap open − slippage) (\"stop_gap\"). Works on 1-minute bars (decision ≈ bar close + ~5 s).</li>\n<li><strong>vs today's real quotes (V/I):</strong> 6:37 entry $4.02 vs ask $4.03 → 1¢ too kind · 6:54 stop $3.91 vs bid $3.92 → 1¢ too harsh · 7:16 stop $4.03 vs bid at the touch $4.02 → 1¢ too kind. Not modeled: Webull premarket stops that can't trigger; the ~15 s bar delay.</li>\n<li><strong>Proposals (need the owner's yes):</strong> <strong>P7</strong> fill paper stops at the real SIP bid at the first touch (walk the size against displayed size / prints). <strong>P8</strong> add a reaction delay (decision → fill) using tick data. <strong>P9</strong> premarket: treat a stop as a manual limit sell after a delay (Webull doesn't trigger stops before 8:30 CT). <strong>P10</strong> re-report every paper trade with 2× slippage alongside the normal result. (Adds to L12 P1–P3, L13 P4–P6, L10 cost proposals.) Real Webull orders stay off (ENABLED = False).</li>\n</ul>\n<h2>7. Ross evidence (S, unaudited)</h2>\n<p>His recaps (L12 §8, L13 §9) describe exits by hotkey at bid − a few cents and losses that run past the planned stop on fast names and halts. Nothing in our sources gives his measured slippage; treat any \"it always fills at my stop\" claim as unverified.</p>\n<h2>8. Counterexample / limits</h2>\n<p>On liquid large caps in regular hours a small stop usually fills within a cent. One morning on three tickers is a sample, not a law. Human reaction time is a typical figure, not measured on him. Our quote data is NBBO only (no depth), so size slippage below the bid is estimated from prints. The \"never ≥ $4.75 again\" check runs through 8:09 CT (data pulled at 8:10 CT).</p>\n<h2>9. Common mistakes and detection</h2>\n<p>Sizing from the planned stop only (detect: losses regularly &gt; 1R) · trusting a Webull stop premarket (detect: a stop line on the chart before 8:30 CT) · stop-limit with no room on a fast stock (detect: limit within a few cents of the trigger on a 5%+ spread) · trading when the spread is a big slice of the risk (detect: spread ≥ 20% of entry − stop) · big size into a halt (detect: size where a 50% gap is more than your daily max loss).</p>\n<h2>10. Guided practice (answers in key)</h2>\n<p>G1. Entry $3.96, stop $3.85, spread 2¢, expect 3¢ through the stop. Max loss $30. Stressed risk and shares? G2. 7:10 AM CT on Webull, long 50 sh, your level is $4.00, bid $4.01 × ask $4.03 and falling. Write your exit steps. G3. A stock you hold is halted at $6.00; your plan risk is $0.20 × 100 sh. It could reopen 30% lower. What is the loss, and how many times the plan?</p>\n<h2>Independent practice</h2>\n<p>For your next 5 paper trades, journal planned entry, actual entry, planned stop, actual exit, and the spread at entry (bid × ask screenshot). Compute your average slippage in and out; then redo one sizing with that number.</p>\n<h2>11. Assessment</h2>\n<p>Video quiz Q1–Q5 + drill (key in <code>docs/L14_quiz_answer_key.md</code>). Pass mark 5/5 with reasons.</p>\n<h2>12. Remediation</h2>\n<p>Missed Q1 → §3 slippage + L02 marketable limits. Missed Q2 → §3 Webull premarket. Missed Q3 → §4 \"Stop-limit skipped\". Missed Q4 → §4 \"Halt gap\". Missed Q5/drill → §5 stress test on three made-up plans.</p>\n<h2>Reference sheet</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Failure</th>\n<th>What happens</th>\n<th>Defense</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Wide spread</td>\n<td>you pay the ask / sell the bid</td>\n<td>measure in %; wait for it to tighten; marketable limits</td>\n</tr>\n<tr>\n<td>Fast tape</td>\n<td>price moves while you react</td>\n<td>smaller size; pre-set orders; exits planned at entry</td>\n</tr>\n<tr>\n<td>Stop-market gap</td>\n<td>fills far through the stop</td>\n<td>size from stressed risk</td>\n</tr>\n<tr>\n<td>Stop-limit skipped</td>\n<td>no fill, still holding</td>\n<td>give the limit room; watch it; manual exit</td>\n</tr>\n<tr>\n<td>Webull premarket</td>\n<td>stops don't trigger</td>\n<td>you are the stop: limit sell under the bid, ext hours on</td>\n</tr>\n<tr>\n<td>Halt</td>\n<td>no fills until the reopen</td>\n<td>size so a big gap can't break the account</td>\n</tr>\n</tbody>\n</table></div>\n<p>Rule: <strong>size = max loss ÷ (planned risk + slippage in + slippage out)</strong>.</p>\n<h2>Sources (accessed Wed Dec 9 2026)</h2>\n<ul>\n<li>Interactive Brokers FAQ \"When will my Stop Limit order work if I select Allow Pre-Open?\" — https://www.interactivebrokers.com/support/faq/content/will-stop-limit-order-work-38460526 (V)</li>\n<li>Guardian Trading \"DAS Trader Pro Stop loss orders\" (LimitP) — https://www.guardiantrading.com/das-trader-pro-stop-loss-orders/ (V)</li>\n<li>Webull FAQ 10960 (sessions, extended hours; stops in premarket per L12) — https://www.webull.com/help/faq/10960 (V)</li>\n<li>Massive SIP bars, quotes and trades for GDHG and XHG (Dec 9 2026) and SXTC (Dec 7 2026, via L7) through the paper bot feed (V)</li>\n<li>~/ross-bot/rossbot/engine.py (slippage lines), logs/2026-12-09.log (read-only) (V)</li>\n</ul>",
+   "keyHtml": "<h1>Lesson L14 · Quiz and practice answer key (slippage, latency, when protective orders fail)</h1>\n<p><strong>Drill (real prices, example sizes):</strong> XHG entry $5.00, stop $4.80, max loss $20, expected total slippage 5¢. <strong>B — 80 shares</strong>: 20¢ + 5¢ = 25¢; $20 ÷ $0.25 = 80. A (100) forgets the slippage; C (133) subtracts it ($20 ÷ 15¢).</p>\n<ul>\n<li>Q1 <strong>B</strong> — $4.03. A marketable buy limit fills at the best ask available, up to the limit (GDHG 6:37:04 NBBO $4.02 × $4.03).</li>\n<li>Q2 <strong>C</strong> — Nothing: Webull stops don't trigger premarket (3:00–8:30 AM CT). Sell by hand with a limit under the bid, extended hours on.</li>\n<li>Q3 <strong>A</strong> — It may never fill and you still own the shares (XHG 7:03: after 7:03:40 no prints ≥ $4.75; low $3.06 at 7:06).</li>\n<li>Q4 <strong>B</strong> — Near $0.69: a stop can't fill during a halt; it fills at the reopen (SXTC Dec 7).</li>\n<li>Q5 <strong>C</strong> — 13¢: 10¢ planned + 1¢ in + 2¢ out.</li>\n</ul>\n<p><strong>Guided practice.</strong> G1: 11¢ + 2¢ + 3¢ = 16¢; $30 ÷ $0.16 = 187 sh (round down). G2: it's premarket, so no stop will trigger: Orders tab → cancel any working sells on the symbol → TP/SL off → SELL LMT 50 at about $3.97–$3.99 (a few cents under the bid), extended hours ON → confirm FILLED, position 0. G3: 30% of $6.00 = $1.80 × 100 = $180 vs a $20 plan = 9× the plan. Rubric: correct number + the failure mode named + the defense (size, limit room, manual exit).</p>"
+  },
+  {
+   "n": 15,
+   "status": "soon",
+   "title": "Candles and Timeframes",
+   "short": "Candles and Timeframes",
+   "unitCode": "E1",
+   "unit": "Charts & data",
+   "duration": "",
+   "video": "",
+   "poster": "",
+   "thumb": "",
+   "seconds": 0,
+   "chapters": [],
+   "videoAbout": "",
+   "learn": [],
+   "takeaways": [],
+   "extras": [],
+   "quiz": [],
+   "notesHtml": "",
+   "keyHtml": ""
+  }
+ ],
+ "sources": [
+  {
+   "title": "Types of Orders",
+   "site": "investor.gov (SEC)",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders"
+  },
+  {
+   "title": "Stop Order (glossary)",
+   "site": "investor.gov (SEC)",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.investor.gov/introduction-investing/investing-basics/glossary/stop-order"
+  },
+  {
+   "title": "Regulatory Notice 26-10: intraday margin standards replace day-trading margin rules",
+   "site": "FINRA",
+   "date": "Apr 20 2026",
+   "href": "https://www.finra.org/rules-guidance/notices/26-10"
+  },
+  {
+   "title": "Momentum Day Trading Strategies for Beginners (educator material)",
+   "site": "Warrior Trading",
+   "date": "updated Jan 9 2025",
+   "href": "https://www.warriortrading.com/momentum-day-trading-strategy/"
+  },
+  {
+   "title": "Understanding the New Intraday Margin Requirements",
+   "site": "FINRA",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.finra.org/investors/insights/intraday-margin-requirements"
+  },
+  {
+   "title": "Regular and Extended Hours Trading Sessions (FAQ 10960)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/10960"
+  },
+  {
+   "title": "How do I trade during extended hours? (FAQ 10953)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/10953"
+  },
+  {
+   "title": "All About Overnight Trading (FAQ 10988)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/10988-All-about-overnight-trading"
+  },
+  {
+   "title": "Trading API FAQ: stop orders work only in regular hours (#7)",
+   "site": "Webull developer docs",
+   "date": "accessed Dec 9 2026",
+   "href": "https://developer.webull.com/apis/docs/trade-api/faq.md"
+  },
+  {
+   "title": "What is a Stop Order? (FAQ 1425, UK)",
+   "site": "Webull UK",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull-uk.com/help/faq/1425"
+  },
+  {
+   "title": "Day trade without the $25K minimum (PDT change)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/pdt-info"
+  },
+  {
+   "title": "Day Trading Rules (FAQ 10954, older text)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/10954"
+  },
+  {
+   "title": "General Margin Questions (FAQ 10950)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/10950"
+  },
+  {
+   "title": "Margin Buying Power (FAQ 1117)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/1117-Margin-Buying-Power"
+  },
+  {
+   "title": "Margin Maintenance Requirements (FAQ 559)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/559"
+  },
+  {
+   "title": "Buying Power: cash, settlement, GFV (FAQ 11160)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/11160-Buying-Power"
+  },
+  {
+   "title": "Where Do Stocks Trade?",
+   "site": "FINRA",
+   "date": "updated Jul 17 2024",
+   "href": "https://www.finra.org/investors/insights/where-do-stocks-trade"
+  },
+  {
+   "title": "Executing an Order",
+   "site": "investor.gov (SEC)",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/executing-order"
+  },
+  {
+   "title": "Market Makers (glossary)",
+   "site": "investor.gov (SEC)",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.investor.gov/introduction-investing/investing-basics/glossary/market-makers"
+  },
+  {
+   "title": "17 CFR 242.612, minimum pricing increment (Rule 612)",
+   "site": "Cornell LII",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.law.cornell.edu/cfr/text/17/242.612"
+  },
+  {
+   "title": "Payment for Order Flow and Order Routing disclosure (Rule 606/607)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://pic.webull.com/PDFs/Disclosure%20of%20Payment%20for%20Order%20flow%20and%20Order%20Routing%20Information%20(Rule%20606%20and%20607).pdf"
+  },
+  {
+   "title": "Webull Rule 606 reports (Q3 2026)",
+   "site": "S3 / Quantum5 for Webull",
+   "date": "generated Oct 23 2026",
+   "href": "https://public.s3.com/rule606/webull/"
+  },
+  {
+   "title": "Investor Bulletin: An Introduction to Short Sales",
+   "site": "investor.gov (SEC)",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-51"
+  },
+  {
+   "title": "Key Points About Regulation SHO",
+   "site": "SEC",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.sec.gov/investor/pubs/regsho.htm"
+  },
+  {
+   "title": "17 CFR 242.201, short-sale circuit breaker (Rule 201)",
+   "site": "Cornell LII",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.law.cornell.edu/cfr/text/17/242.201"
+  },
+  {
+   "title": "Day Trading (glossary)",
+   "site": "investor.gov (SEC)",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.investor.gov/introduction-investing/investing-basics/glossary/day-trading"
+  },
+  {
+   "title": "Investor Bulletin: Understanding Margin Accounts",
+   "site": "investor.gov (SEC)",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-understanding-margin-accounts"
+  },
+  {
+   "title": "Margin Calls",
+   "site": "FINRA",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.finra.org/investors/insights/margin-calls"
+  },
+  {
+   "title": "Profit and Loss (FAQ 10691)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/10691-Profit-and-Loss"
+  },
+  {
+   "title": "What is short selling? (FAQ 253)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/253-Short-Selling"
+  },
+  {
+   "title": "Hard-To-Borrow Securities and Reg SHO (FAQ 505)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/505-Hard-To-Borrow-Securities-and-Reg-SHO"
+  },
+  {
+   "title": "What market data can I use with Webull? (FAQ 126: Level 1, Level 2, NBBO, Time & Sales colours)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/126-What-market-data-is-available-on-Webull"
+  },
+  {
+   "title": "What Can You Get with Level 2 Quotes?",
+   "site": "Webull Learn",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/learn/WM1Dok/oS4Xf0/What-Can-You-Get-with-Level-2-Quotes"
+  },
+  {
+   "title": "Nasdaq Basic",
+   "site": "Nasdaq",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.nasdaq.com/solutions/nasdaq-basic"
+  },
+  {
+   "title": "Equity 4 rules: 4702 Reserve Size, 4757 Book Processing",
+   "site": "Nasdaq Rulebook",
+   "date": "accessed Dec 9 2026",
+   "href": "https://listingcenter.nasdaq.com/rulebook/nasdaq/rules/Nasdaq%20Equity%204"
+  },
+  {
+   "title": "Potential Manipulation Report (layering and spoofing definitions)",
+   "site": "FINRA",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.finra.org/compliance-tools/report-center/cross-market-equities-supervision/potential-manipulation-report"
+  },
+  {
+   "title": "Holidays & Trading Hours 2026–2028",
+   "site": "NYSE",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.nyse.com/trade/hours-calendars"
+  },
+  {
+   "title": "Opening and Closing Crosses quick reference guide",
+   "site": "Nasdaq Trader",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.nasdaqtrader.com/content/technicalsupport/specifications/TradingProducts/openclosequickguide.pdf"
+  },
+  {
+   "title": "Closing Cross FAQs",
+   "site": "Nasdaq Trader",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.nasdaqtrader.com/content/ETFs/closing_cross_faqs.pdf"
+  },
+  {
+   "title": "When Nasdaq's 23-Hour Trading Starts and How the Night Session Works",
+   "site": "Stock Titan",
+   "date": "Dec 6 2026",
+   "href": "https://www.stocktitan.net/articles/nasdaq-23-hour-trading-night-session-december-2026"
+  },
+  {
+   "title": "23/5 Trading Begins December 6",
+   "site": "Sidley Austin",
+   "date": "Dec 4 2026",
+   "href": "https://www.sidley.com/en/insights/newsupdates/2026/12/235-trading-begins-december-6-a-reminder-for-nasdaq-and-new-york-stock-exchangelisted-companies"
+  },
+  {
+   "title": "12 CFR 220.8: cash account (Regulation T)",
+   "site": "eCFR",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.ecfr.gov/current/title-12/chapter-II/subchapter-A/part-220/section-220.8"
+  },
+  {
+   "title": "Freeriding",
+   "site": "investor.gov (SEC)",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.investor.gov/introduction-investing/investing-basics/glossary/freeriding"
+  },
+  {
+   "title": "SEC finalizes T+1 settlement (press release 2024-62)",
+   "site": "SEC",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.sec.gov/newsroom/press-releases/2024-62"
+  },
+  {
+   "title": "Margin Calls in a Cash Account (FAQ 10775)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/10775-Margin-Calls-in-a-Cash-Account"
+  },
+  {
+   "title": "Limit Up-Limit Down Plan: overview, bands and limit states",
+   "site": "LULD Plan",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.luldplan.com/"
+  },
+  {
+   "title": "Cboe Limit Up/Down FAQ",
+   "site": "Cboe",
+   "date": "accessed Dec 9 2026",
+   "href": "https://cdn.cboe.com/resources/techspec/technical-specifications-cboe-limit-updown-faq.pdf"
+  },
+  {
+   "title": "Trading halt codes",
+   "site": "Nasdaq Trader",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.nasdaqtrader.com/Trader.aspx?id=TradeHaltCodes"
+  },
+  {
+   "title": "Current trading halts",
+   "site": "Nasdaq Trader",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.nasdaqtrader.com/Trader.aspx?id=TradeHalts"
+  },
+  {
+   "title": "Trading halts RSS feed (Nov 23–Dec 8 saved on the box)",
+   "site": "Nasdaq Trader",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.nasdaqtrader.com/rss.aspx?feed=tradehalts"
+  },
+  {
+   "title": "Market-wide circuit breaker levels",
+   "site": "Nasdaq Trader",
+   "date": "read Dec 9 2026",
+   "href": "https://www.nasdaqtrader.com/Trader.aspx?id=CircuitBreaker"
+  },
+  {
+   "title": "Market-wide circuit breakers FAQ",
+   "site": "NYSE",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.nyse.com/publicdocs/nyse/NYSE_MWCB_FAQ.pdf"
+  },
+  {
+   "title": "Stock market circuit breakers",
+   "site": "investor.gov (SEC)",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.investor.gov/introduction-investing/investing-basics/glossary/stock-market-circuit-breakers"
+  },
+  {
+   "title": "Report of the MWCB Working Group on the March 2020 events",
+   "site": "SEC (NYSE filing exhibit)",
+   "date": "Mar 31 2021",
+   "href": "https://www.sec.gov/rules/sro/nyse/2021/34-92428-ex3.pdf"
+  },
+  {
+   "title": "Rule 4210: Margin Requirements (amended text, incl. (a)(17)–(19) and (d)(2))",
+   "site": "FINRA",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4210"
+  },
+  {
+   "title": "Margin Buying Power (FAQ 1117)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/1117"
+  },
+  {
+   "title": "Pricing: commissions and fees",
+   "site": "Webull",
+   "date": "read Dec 9 2026",
+   "href": "https://www.webull.com/pricing"
+  },
+  {
+   "title": "Nasdaq TotalView",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/nasdaq-totalview"
+  },
+  {
+   "title": "Fee Rate Advisory: Section 31 fees, $20.60 per million from Apr 4 2026",
+   "site": "SEC",
+   "date": "Feb 27 2026",
+   "href": "https://www.sec.gov/rules-regulations/fee-rate-advisories/2026-2"
+  },
+  {
+   "title": "SR-FINRA-2026-021: TAF paused Oct 1–Dec 31 2026 (Rel. 34-106409)",
+   "site": "FINRA",
+   "date": "2026",
+   "href": "https://www.finra.org/rules-guidance/rule-filings/sr-finra-2026-021"
+  },
+  {
+   "title": "SR-FINRA-2026-020: 2026 fee rates held through 2028 (FR 2026-19393)",
+   "site": "Federal Register (FR 2026-19393)",
+   "date": "2026",
+   "href": "https://thefederalregister.org/documents/2026-19393/"
+  },
+  {
+   "title": "Statement on the access fee cap compliance date (Chairman Atkins)",
+   "site": "SEC",
+   "date": "Jun 11 2026",
+   "href": "https://www.sec.gov/newsroom/speeches-statements/atkins-statement-minimum-pricing-increments-access-fee-caps-061126"
+  },
+  {
+   "title": "Topic 409: Capital gains and losses",
+   "site": "IRS",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.irs.gov/taxtopics/tc409"
+  },
+  {
+   "title": "Publication 550: Investment income and expenses (wash sales)",
+   "site": "IRS",
+   "date": "for 2025 returns",
+   "href": "https://www.irs.gov/publications/p550"
+  },
+  {
+   "title": "26 U.S.C. §1091: Loss from wash sales",
+   "site": "Cornell LII",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.law.cornell.edu/uscode/text/26/1091"
+  },
+  {
+   "title": "Instructions for Form 1099-B",
+   "site": "IRS",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.irs.gov/instructions/i1099b"
+  },
+  {
+   "title": "Instructions for Form 8949",
+   "site": "IRS",
+   "date": "2025",
+   "href": "https://www.irs.gov/instructions/i8949"
+  },
+  {
+   "title": "Form 1040-ES (2026): Estimated tax for individuals",
+   "site": "IRS",
+   "date": "2026",
+   "href": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf"
+  },
+  {
+   "title": "Topic 429: Traders in securities",
+   "site": "IRS",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.irs.gov/taxtopics/tc429"
+  },
+  {
+   "title": "Topic 306: Penalty for underpayment of estimated tax",
+   "site": "IRS",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.irs.gov/taxtopics/tc306"
+  },
+  {
+   "title": "Topic 305: Recordkeeping",
+   "site": "IRS",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.irs.gov/taxtopics/tc305"
+  },
+  {
+   "title": "Rev. Proc. 2025-32: 2026 inflation adjustments",
+   "site": "IRS",
+   "date": "Oct 2025",
+   "href": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"
+  },
+  {
+   "title": "Understanding Wash Sales (FAQ 10955)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/10955-Understanding-Wash-Sales"
+  },
+  {
+   "title": "How to trade during extended hours (43000647250)",
+   "site": "TradingView",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.tradingview.com/support/solutions/43000647250-how-to-trade-during-extended-hours/"
+  },
+  {
+   "title": "GTC vs Day Order",
+   "site": "Webull Learn",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webullapp.com/learn/kwyIcZ/RnEsWd/GTC-vs-Day-Order"
+  },
+  {
+   "title": "Stock trading API: order types, time in force, sessions, combos",
+   "site": "Webull developer docs",
+   "date": "accessed Dec 9 2026",
+   "href": "https://developer.webull.com/apis/docs/trade-api/stock"
+  },
+  {
+   "title": "Day order and Good-Til-Canceled order (FAQ 1288)",
+   "site": "Webull Singapore",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com.sg/help/faq/1288-What-does-a-Day-Order-or-Good-Til-Canceled-Order-mean"
+  },
+  {
+   "title": "List Open Orders (order status values)",
+   "site": "Webull API docs",
+   "date": "accessed Dec 9 2026",
+   "href": "https://developer.webull.com/apis/docs/reference/broker-fd-api/order-open/"
+  },
+  {
+   "title": "Trading API FAQ (#10, #11, #14)",
+   "site": "Webull API docs",
+   "date": "accessed Dec 9 2026",
+   "href": "https://developer.webull.com/apis/docs/trade-api/faq"
+  },
+  {
+   "title": "Trade Events (FILLED, FINAL_FILLED, PLACE_FAILED, MODIFY_*, CANCEL_*)",
+   "site": "Webull API docs",
+   "date": "accessed Dec 9 2026",
+   "href": "https://developer.webull.com/apis/docs/reference/fd-events/trading-events"
+  },
+  {
+   "title": "Why didn't my order execute immediately? (FAQ 418)",
+   "site": "Webull",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.webull.com/help/faq/418-Why-didn-t-my-order-execute-immediately"
+  },
+  {
+   "title": "When will my Stop Limit order work if I select Allow Pre-Open?",
+   "site": "Interactive Brokers",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.interactivebrokers.com/support/faq/content/will-stop-limit-order-work-38460526"
+  },
+  {
+   "title": "DAS Trader Pro stop loss orders (LimitP)",
+   "site": "Guardian Trading",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.guardiantrading.com/das-trader-pro-stop-loss-orders/"
+  }
+ ],
+ "courseMapHtml": "<h1>Stock School · Curriculum map (v1, Dec 9 2026)</h1>\n<p>Hours are planning ranges (study + practice), not promises. \"→\" = prerequisite. Core-strategy department J (plus its casebook drills in Q) is designed to take about half of all practice and assessment time — a design target, not a claim of optimality. Status: L01 (A1), L02 (B1), L03 (A2), L04 (A3), L05 (B2), L06 (B3), L07 (B4), L08 (C1), L09 (C2), L10 (C3), L11 (C4), L12 (D1), L13 (D2) DELIVERED (L07–L12 on Course Hub 2, now full; L13 on Course Hub 3); next D3 (L14: slippage, latency, when protective orders fail, on Course Hub 3); everything else PLANNED.</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Lesson</th>\n<th>Prereqs</th>\n<th>You will be able to…</th>\n<th>Hours</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>A</strong></td>\n<td><strong>Trading foundations</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>L01 · A1</td>\n<td>How a stock trade works; position value vs planned risk vs actual possible loss</td>\n<td>—</td>\n<td>size a trade from a stop and explain why real loss can exceed plan</td>\n<td>2–3</td>\n</tr>\n<tr>\n<td>A2</td>\n<td>Stocks, ETFs, indexes, exchanges, brokers, market makers</td>\n<td>L01</td>\n<td>trace who is on the other side of an order</td>\n<td>2</td>\n</tr>\n<tr>\n<td>L04 · A3</td>\n<td>Long/short, investing vs trading, realized/unrealized P&amp;L, equity, buying power</td>\n<td>L01</td>\n<td>compute account equity and buying power after trades</td>\n<td>2–3</td>\n</tr>\n<tr>\n<td><strong>B</strong></td>\n<td><strong>How markets operate</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>L02 · B1</td>\n<td>Quotes: bid, ask, spread; how market/limit/stop orders fill on a fast small cap</td>\n<td>L01</td>\n<td>predict a fill price range for each order type from a quote</td>\n<td>2–3</td>\n</tr>\n<tr>\n<td>L05 · B2</td>\n<td>Level 1 vs Level 2, order book, queues, time &amp; sales, hidden liquidity</td>\n<td>B1</td>\n<td>say what the book does and does NOT reveal</td>\n<td>3</td>\n</tr>\n<tr>\n<td>B3</td>\n<td>Sessions: premarket, regular, after-hours, overnight; holidays; auctions</td>\n<td>B1</td>\n<td>list which orders/protections work in each session (ET and CT)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>B4</td>\n<td>Halts, LULD bands, circuit breakers, reopening risk</td>\n<td>B3</td>\n<td>plan a position for a halt and estimate gap risk</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>C</strong></td>\n<td><strong>Accounts, rules, taxes, costs</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>C1</td>\n<td>Cash vs margin, settlement, settled funds, cash-account violations</td>\n<td>A3</td>\n<td>avoid a good-faith/free-riding violation</td>\n<td>2</td>\n</tr>\n<tr>\n<td>C2</td>\n<td>FINRA Notice 26-10 intraday margin (replaced PDT, eff. Jun 4 2026, phase-in to Oct 20 2027); Webull house rules (verify)</td>\n<td>C1</td>\n<td>read your account's real buying power and per-symbol limits</td>\n<td>2</td>\n</tr>\n<tr>\n<td>C3</td>\n<td>Costs: commissions, spread, regulatory fees, slippage, data</td>\n<td>B1</td>\n<td>compute gross vs net on a round trip</td>\n<td>2</td>\n</tr>\n<tr>\n<td>L11 · C4</td>\n<td>Taxes &amp; records: cost basis, wash sales, when to ask a tax professional</td>\n<td>C3</td>\n<td>keep records that a preparer can use</td>\n<td>1–2</td>\n</tr>\n<tr>\n<td><strong>D</strong></td>\n<td><strong>Orders and execution</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>D1</td>\n<td>Market, limit, stop, stop-limit, trailing, bracket, OCO; TIF; session eligibility</td>\n<td>B1</td>\n<td>choose an order for a goal and name its failure mode</td>\n<td>3</td>\n</tr>\n<tr>\n<td>D2</td>\n<td>Order lifecycle: submit → ack → trigger → fill → cancel; partials; rejections</td>\n<td>D1</td>\n<td>reconcile an order history to a position</td>\n<td>2</td>\n</tr>\n<tr>\n<td>D3</td>\n<td>Slippage, latency, when protective orders fail</td>\n<td>D2, B4</td>\n<td>stress-test a plan for adverse fills</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>E</strong></td>\n<td><strong>Charts and data</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>E1</td>\n<td>OHLCV, candles, timeframes (10 s/1 m/5 m/daily), intrabar vs completed</td>\n<td>L01</td>\n<td>read a candle without hindsight</td>\n<td>2</td>\n</tr>\n<tr>\n<td>E2</td>\n<td>Trend, range, support/resistance, gaps, opening range, half/whole dollars</td>\n<td>E1</td>\n<td>mark decision-relevant levels before the open</td>\n<td>3</td>\n</tr>\n<tr>\n<td>E3</td>\n<td>Decision-time vs hindsight charts; splits, adjusted data, missing bars</td>\n<td>E2</td>\n<td>spot look-ahead bias in a chart</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>F</strong></td>\n<td><strong>Volume and indicators</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>F1</td>\n<td>Volume, dollar volume, relative volume (state the baseline), float rotation</td>\n<td>E1</td>\n<td>compute RVOL two ways and explain the difference</td>\n<td>3</td>\n</tr>\n<tr>\n<td>F2</td>\n<td>VWAP (session reset), 9/20/200 EMA</td>\n<td>F1</td>\n<td>compute VWAP by hand from bars</td>\n<td>2</td>\n</tr>\n<tr>\n<td>F3</td>\n<td>MACD, ATR, RSI; lag and redundancy</td>\n<td>F2</td>\n<td>explain why two correlated indicators ≠ two confirmations</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>G</strong></td>\n<td><strong>Companies, catalysts, context</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>G1</td>\n<td>Float vs shares outstanding, market cap, dilution, offerings, warrants, reverse splits</td>\n<td>F1</td>\n<td>check float as-of date and dilution risk</td>\n<td>3</td>\n</tr>\n<tr>\n<td>G2</td>\n<td>News quality and timing: fresh vs stale, roundups, sympathy, latency</td>\n<td>G1</td>\n<td>grade a headline at decision time</td>\n<td>2</td>\n</tr>\n<tr>\n<td>G3</td>\n<td>EDGAR checks: 424B5, S-1/F-1, 6-K, Form 25</td>\n<td>G1</td>\n<td>find an offering filing in under 2 minutes</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>H</strong></td>\n<td><strong>Risk mathematics</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>H1</td>\n<td>Sizing from risk; R multiples; caps by cash, liquidity, exposure</td>\n<td>L01</td>\n<td>size any trade and state the binding constraint</td>\n<td>2–3</td>\n</tr>\n<tr>\n<td>H2</td>\n<td>Win rate, payoff, expectancy, costs (no double counting)</td>\n<td>H1, C3</td>\n<td>compute net expectancy and break-even win rate</td>\n<td>3</td>\n</tr>\n<tr>\n<td>H3</td>\n<td>Variance, drawdown, losing streaks, recovery math, risk of ruin</td>\n<td>H2</td>\n<td>simulate a streak and size so it is survivable</td>\n<td>3</td>\n</tr>\n<tr>\n<td>H4</td>\n<td>Daily limits; why an income target must not force trades</td>\n<td>H3</td>\n<td>write a daily stop policy and defend it</td>\n<td>1–2</td>\n</tr>\n<tr>\n<td><strong>I</strong></td>\n<td><strong>Strategy families</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>I1</td>\n<td>Momentum, breakouts, pullbacks</td>\n<td>E2, F2</td>\n<td>state the hypothesis and invalidation of each</td>\n<td>2</td>\n</tr>\n<tr>\n<td>I2</td>\n<td>Mean reversion, reversals, opening range, VWAP strategies</td>\n<td>I1</td>\n<td>explain why they conflict with momentum rules</td>\n<td>2</td>\n</tr>\n<tr>\n<td>I3</td>\n<td>News-driven trading</td>\n<td>G2, I1</td>\n<td>list execution needs and no-trade conditions</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>J</strong></td>\n<td><strong>Core strategy apprenticeship (Ross-inspired small-cap momentum, as our bot implements it)</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>J1</td>\n<td>Session preparation (calendar, news, account, risk budget, stand-aside reasons)</td>\n<td>C2, H4</td>\n<td>run a pre-market checklist</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J2</td>\n<td>Universe definition (exchanges, types, price band, exclusions)</td>\n<td>G1</td>\n<td>define the tradeable universe in writing</td>\n<td>1–2</td>\n</tr>\n<tr>\n<td>J3</td>\n<td>Discovery: 5 Pillars and every variant (C1–C7)</td>\n<td>F1, G2</td>\n<td>grade a scanner hit at decision time</td>\n<td>3</td>\n</tr>\n<tr>\n<td>J4</td>\n<td>Ranking: leader vs laggard</td>\n<td>J3</td>\n<td>pick 1–3 names and defend the choice</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J5</td>\n<td>Context: daily levels, VWAP, dilution, spread, liquidity</td>\n<td>J4</td>\n<td>separate known from inferred</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J6</td>\n<td>Setups: first/micro pullback, bull flag, flat top, level break, curl (evidence-labeled)</td>\n<td>J5, E2</td>\n<td>tell a stock in play from a setup</td>\n<td>4</td>\n</tr>\n<tr>\n<td>J7</td>\n<td>Entry preparation: trigger, order, max chase, too-late rules</td>\n<td>J6, D1</td>\n<td>write an entry ticket before the trigger</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J8</td>\n<td>Sizing for this strategy: small vs big account; share caps vs dollar risk</td>\n<td>H1, J7</td>\n<td>size within cash, per-symbol BP, liquidity</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J9</td>\n<td>Order handling: acks, partials, rejections, duplicates, reconciliation</td>\n<td>D2</td>\n<td>handle a rejected entry correctly</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J10</td>\n<td>Position management: hard vs mental stops, adds, stalls</td>\n<td>J9</td>\n<td>decide what changes risk and what doesn't</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J11</td>\n<td>Exits: stop, target, partials, candle/MACD/volume exits, end-of-session</td>\n<td>J10</td>\n<td>name what each exit protects and sacrifices</td>\n<td>3</td>\n</tr>\n<tr>\n<td>J12</td>\n<td>Re-entry and shutdown: per-symbol caps, 3 losers, max loss, give-back</td>\n<td>J11, H4</td>\n<td>apply walk-away rules on a replay</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J13</td>\n<td>Post-trade review: planned vs actual risk, fills, costs, errors</td>\n<td>J12, L1</td>\n<td>reconstruct one day from logs</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J14</td>\n<td>Casebook: Dec 1–3 2026 challenge days, Dec 2 small +$944 vs big −$73.5K, ANT, NVDA, QXL/GIXI</td>\n<td>J13</td>\n<td>make decisions before outcomes (progressive reveal)</td>\n<td>6–10</td>\n</tr>\n<tr>\n<td>J15</td>\n<td>Our bot as a state machine + pseudocode (scan→qualify→arm→submit→manage→exit→reconcile)</td>\n<td>J13, O1</td>\n<td>trace any log line to a state transition</td>\n<td>3</td>\n</tr>\n<tr>\n<td>J16</td>\n<td>Contradictions workshop C1–C24</td>\n<td>J3–J12</td>\n<td>choose and justify a rule version</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>K</strong></td>\n<td><strong>Research and evidence</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>K1</td>\n<td>Hypotheses, point-in-time data, selection/survivorship bias</td>\n<td>H2, E3</td>\n<td>write a preregistered test plan</td>\n<td>2</td>\n</tr>\n<tr>\n<td>K2</td>\n<td>Backtests, replay, walk-forward, overfitting, multiple testing, dependence</td>\n<td>K1</td>\n<td>critique a backtest's fill model</td>\n<td>3</td>\n</tr>\n<tr>\n<td>K3</td>\n<td>Our evidence: BACKTEST.md, BASELINE.md, retail-trader outcome research</td>\n<td>K2</td>\n<td>classify a result as supported / inconclusive / rejected</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>L</strong></td>\n<td><strong>Journaling and performance</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>L1</td>\n<td>Journal design; reconciling orders, fills, positions, cash</td>\n<td>D2</td>\n<td>reconcile a paper day to the cent</td>\n<td>2</td>\n</tr>\n<tr>\n<td>L2</td>\n<td>Metrics: expectancy, PF, drawdown, MFE/MAE, by setup/session/regime</td>\n<td>L1, H2</td>\n<td>build a weekly review</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>M</strong></td>\n<td><strong>Psychology and operations</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>M1</td>\n<td>FOMO, revenge, re-entries, overconfidence — as observable behaviors</td>\n<td>J12</td>\n<td>write interventions with measurable adherence</td>\n<td>2</td>\n</tr>\n<tr>\n<td>M2</td>\n<td>Walk-away rules, lockouts (and why a lockout must not block exits)</td>\n<td>M1</td>\n<td>design and test a lockout</td>\n<td>1–2</td>\n</tr>\n<tr>\n<td><strong>N</strong></td>\n<td><strong>Platforms and workflow</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>N1</td>\n<td>Charting platform vs broker vs data feed vs simulator vs journal</td>\n<td>B2</td>\n<td>map our TradingView/Webull/StockScan setup</td>\n<td>1–2</td>\n</tr>\n<tr>\n<td>N2</td>\n<td>Webull desktop and iPad workflow, hotkeys (from current Webull docs)</td>\n<td>N1, D1</td>\n<td>place and cancel paper orders correctly</td>\n<td>2</td>\n</tr>\n<tr>\n<td>N3</td>\n<td>Troubleshooting: disconnects, rejected stops, stale data, session settings</td>\n<td>N2</td>\n<td>recover from a disconnect with a position open</td>\n<td>1–2</td>\n</tr>\n<tr>\n<td><strong>O</strong></td>\n<td><strong>Automation and bot supervision</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>O1</td>\n<td>Rules → deterministic conditions; what stays subjective</td>\n<td>J6</td>\n<td>rewrite a vague rule as a testable one</td>\n<td>2</td>\n</tr>\n<tr>\n<td>O2</td>\n<td>Supervision: dedupe, reconciliation, partial fills, restart, kill switch, paper/live separation</td>\n<td>O1, D2</td>\n<td>respond to 6 failure drills</td>\n<td>3</td>\n</tr>\n<tr>\n<td>O3</td>\n<td>Our profiles and paper results (exact, ross_match, allmorning, allmorning_20k)</td>\n<td>O2, K3</td>\n<td>read the daily report and judge it honestly</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>P</strong></td>\n<td><strong>Comparative literacy (electives)</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>P1</td>\n<td>Short selling mechanics, borrow, SSR</td>\n<td>B4, C1</td>\n<td>explain why shorts have unlimited loss</td>\n<td>2</td>\n</tr>\n<tr>\n<td>P2</td>\n<td>Options basics, assignment, expiry</td>\n<td>P1</td>\n<td>price risk of a long call vs stock</td>\n<td>3</td>\n</tr>\n<tr>\n<td>P3</td>\n<td>Futures and leveraged/inverse ETFs</td>\n<td>P2</td>\n<td>explain daily reset decay</td>\n<td>2</td>\n</tr>\n<tr>\n<td>P4</td>\n<td>FX and crypto (incl. BTC CFDs on TradeLocker)</td>\n<td>P3</td>\n<td>compare leverage, sessions, liquidation</td>\n<td>2</td>\n</tr>\n<tr>\n<td>P5</td>\n<td>Simple investing comparison and opportunity cost</td>\n<td>H3</td>\n<td>compare day-trading outcomes to an index baseline</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Q</strong></td>\n<td><strong>Capstones</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Q1</td>\n<td>Blind full-session decision lab</td>\n<td>J14</td>\n<td>prepare, decide, and review a full session blind</td>\n<td>6</td>\n</tr>\n<tr>\n<td>Q2</td>\n<td>Strategy defense</td>\n<td>J16</td>\n<td>defend every rule, source and rejected trade</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Q3</td>\n<td>Reproducible research report</td>\n<td>K3</td>\n<td>run and report one preregistered test</td>\n<td>8</td>\n</tr>\n<tr>\n<td>Q4</td>\n<td>Paper-system acceptance exercise</td>\n<td>O3</td>\n<td>show correct bot behavior under failures</td>\n<td>4</td>\n</tr>\n</tbody>\n</table></div>\n<p>Total planning range ≈ 170–200 hours.</p>",
+ "glossary": [
+  {
+   "term": "Ask (offer)",
+   "lessons": [
+    2,
+    1
+   ],
+   "def": "The lowest price a seller is waiting to take. When you want to buy now, you buy at the ask."
+  },
+  {
+   "term": "ATS / dark pool",
+   "lessons": [
+    3,
+    5
+   ],
+   "def": "An ATS matches multiple buyers and sellers but isn't an exchange. A dark pool is an ATS without public quotes."
+  },
+  {
+   "term": "Bid",
+   "lessons": [
+    2,
+    1
+   ],
+   "def": "The highest price a buyer is currently waiting to pay. When you want to sell now, you sell at the bid."
+  },
+  {
+   "term": "Bracket / OCO",
+   "lessons": [
+    12,
+    13
+   ],
+   "def": "A bracket is an entry plus a take-profit (limit) and a stop-loss. The exits are OCO: when one fills, the other is cancelled. Each leg only works in the sessions its order type allows."
+  },
+  {
+   "term": "Buying power",
+   "lessons": [
+    4,
+    9
+   ],
+   "def": "The most your broker lets you buy right now. It's a ceiling, not a size: your risk sets the size."
+  },
+  {
+   "term": "Cancel",
+   "lessons": [
+    13
+   ],
+   "def": "A request, not an instant action: the order can still fill before the cancel arrives. Check it says Cancelled before you send anything new."
+  },
+  {
+   "term": "Cash account",
+   "lessons": [
+    8
+   ],
+   "def": "You pay for buys 100% with your own money. No leverage and no shorting; day trades are unlimited with settled cash."
+  },
+  {
+   "term": "Cost basis",
+   "lessons": [
+    11
+   ],
+   "def": "Generally what you paid, with buying costs included. Gain or loss = proceeds − adjusted basis."
+  },
+  {
+   "term": "Equity",
+   "lessons": [
+    4
+   ],
+   "def": "Cash account: cash + market value of your positions. Margin account: the value of your securities less what you owe the broker."
+  },
+  {
+   "term": "Estimated tax",
+   "lessons": [
+    11
+   ],
+   "def": "No one withholds tax from trading gains. 2026 due dates: Apr 15, Jun 15 and Sep 15 2026, and Jan 15 2027."
+  },
+  {
+   "term": "ETF",
+   "lessons": [
+    3
+   ],
+   "def": "A fund holding many investments whose shares trade on an exchange like a stock."
+  },
+  {
+   "term": "Extended hours",
+   "lessons": [
+    2,
+    6,
+    12
+   ],
+   "def": "Premarket (3:00–8:30 AM CT) and after-hours (3:00–7:00 PM CT). On Webull only limit orders work, you must choose Extended Hours on the order, and stops don't trigger."
+  },
+  {
+   "term": "Free riding",
+   "lessons": [
+    8
+   ],
+   "def": "Buying a stock and selling it before paying for it, so the sale pays for the purchase. One time is enough for a 90-day freeze."
+  },
+  {
+   "term": "Good Faith Violation (GFV)",
+   "lessons": [
+    8
+   ],
+   "def": "Buying with unsettled funds and selling before those funds settle. On Webull, 3 GFVs mean settled cash only for 90 days; 4 mean liquidate only for 90 days."
+  },
+  {
+   "term": "Intraday margin deficit",
+   "lessons": [
+    9
+   ],
+   "def": "Under FINRA's new rule, the deepest negative IML after an IML-reducing trade during the day: the deepest dip, not the sum. It must be covered as promptly as possible."
+  },
+  {
+   "term": "Last price",
+   "lessons": [
+    1,
+    2
+   ],
+   "def": "The most recent trade. It's history, not necessarily the price you can trade at now."
+  },
+  {
+   "term": "Latency",
+   "lessons": [
+    14
+   ],
+   "def": "The delay between your decision and your fill. The price keeps moving while you react."
+  },
+  {
+   "term": "Level 1",
+   "lessons": [
+    5
+   ],
+   "def": "Top of book: best bid, best ask, the size at each, and the last trade. Webull's free Level 1 is Nasdaq Basic, which is not the consolidated NBBO."
+  },
+  {
+   "term": "Level 2",
+   "lessons": [
+    5
+   ],
+   "def": "On Webull, Nasdaq TotalView: the best 50 bids and offers in Nasdaq's own book. Other exchanges' books and off-exchange liquidity aren't in it."
+  },
+  {
+   "term": "Leverage",
+   "lessons": [
+    9
+   ],
+   "def": "Buying power beyond your cash. It needs $2,000 margin equity, and on Webull it depends on the stock's price (above $5 up to 4×, $3–$4.99 2×, below $2.99 none). Trust Max Shares on the order ticket."
+  },
+  {
+   "term": "Limit order",
+   "lessons": [
+    2,
+    12
+   ],
+   "def": "Fills at your price or better, but a fill isn't guaranteed. A print at your limit price doesn't mean your order filled: orders ahead of you in the queue fill first."
+  },
+  {
+   "term": "Long",
+   "lessons": [
+    4
+   ],
+   "def": "Buy first, sell later. P&L = (exit − entry) × shares. Worst case: the stock goes to $0 and you lose what you paid."
+  },
+  {
+   "term": "LULD",
+   "lessons": [
+    7
+   ],
+   "def": "Limit Up-Limit Down price bands, 8:30 AM–3:00 PM CT only. If the quote sits at a band for 15 seconds, the stock gets a 5-minute pause (often longer). Most small caps above $3 have 10% bands."
+  },
+  {
+   "term": "Margin account",
+   "lessons": [
+    8
+   ],
+   "def": "The broker may lend against your securities. Leverage and shorting need at least $2,000 in equity."
+  },
+  {
+   "term": "Market maker",
+   "lessons": [
+    3
+   ],
+   "def": "A firm that stands ready to buy or sell at publicly quoted prices. In fast news spikes, market makers widen or pull their quotes."
+  },
+  {
+   "term": "Market order",
+   "lessons": [
+    2,
+    12
+   ],
+   "def": "Executes promptly at the best available prices. The price isn't guaranteed, and it can walk the book. Webull doesn't accept it outside regular hours."
+  },
+  {
+   "term": "Market-wide circuit breaker",
+   "lessons": [
+    7
+   ],
+   "def": "If the S&P 500 falls 7% or 13% from the prior close, trading halts 15 minutes (before 2:25 PM CT). At 20%, trading ends for the day."
+  },
+  {
+   "term": "Marketable limit",
+   "lessons": [
+    2,
+    12
+   ],
+   "def": "A limit priced through the market (buy above the ask, sell below the bid). It fills now like a market order but with a ceiling or floor. Whatever the cap can't reach stays open."
+  },
+  {
+   "term": "NBBO",
+   "lessons": [
+    2,
+    5
+   ],
+   "def": "The national best bid and offer: the best bid and best offer across all exchanges."
+  },
+  {
+   "term": "Overnight session",
+   "lessons": [
+    6
+   ],
+   "def": "On Webull, 8:00 PM–4:00 AM ET (7:00 PM–3:00 AM CT), Sunday to Thursday. Limit orders only, and it isn't supported on the iPad HD version of the app."
+  },
+  {
+   "term": "Partial fill",
+   "lessons": [
+    13
+   ],
+   "def": "Some shares filled and the rest is still working. If you cancel, only the unfilled shares are removed."
+  },
+  {
+   "term": "Pattern day trader (PDT)",
+   "lessons": [
+    8,
+    9
+   ],
+   "def": "The old margin-account rule: 4+ day trades in 5 business days required $25,000 equity. FINRA Notice 26-10 replaces it (effective Jun 4 2026, phase-in until Oct 20 2027). Which rule applies to your Webull account is unverified."
+  },
+  {
+   "term": "Payment for order flow (PFOF)",
+   "lessons": [
+    3
+   ],
+   "def": "Some market makers pay brokers for routing orders to them. Brokers still owe you best execution."
+  },
+  {
+   "term": "Planned risk",
+   "lessons": [
+    1,
+    14
+   ],
+   "def": "Shares × (entry − stop): what you expect to lose if you're wrong and the stop fills exactly at its price. The actual possible loss can be bigger."
+  },
+  {
+   "term": "Position value",
+   "lessons": [
+    1
+   ],
+   "def": "Shares × entry price. The first of the three numbers of every trade."
+  },
+  {
+   "term": "Premarket",
+   "lessons": [
+    6,
+    7
+   ],
+   "def": "4:00–9:30 AM ET = 3:00–8:30 AM CT. Limit orders only on Webull, stops don't trigger, and there are no LULD pauses."
+  },
+  {
+   "term": "Price improvement",
+   "lessons": [
+    3
+   ],
+   "def": "An execution better than the current quote. An opportunity, not a guarantee."
+  },
+  {
+   "term": "Queue priority",
+   "lessons": [
+    5
+   ],
+   "def": "Price first; at the same price, displayed orders by time, then hidden orders. A resting limit fills only after everything ahead of it."
+  },
+  {
+   "term": "R (R-multiple)",
+   "lessons": [
+    1
+   ],
+   "def": "Result ÷ planned risk. A +2R trade made twice what it planned to risk."
+  },
+  {
+   "term": "Realized P&L",
+   "lessons": [
+    4
+   ],
+   "def": "Fixed when the position closes. Net = gross − fees."
+  },
+  {
+   "term": "Regular hours",
+   "lessons": [
+    6
+   ],
+   "def": "9:30 AM–4:00 PM ET = 8:30 AM–3:00 PM CT. All order types work, and order protection and LULD apply."
+  },
+  {
+   "term": "Rejected order",
+   "lessons": [
+    13
+   ],
+   "def": "The broker said no before anything traded. For example: not enough buying power, a market order outside regular hours, or a sell that would reverse your position."
+  },
+  {
+   "term": "Rule 201 (short-sale circuit breaker)",
+   "lessons": [
+    4
+   ],
+   "def": "If a stock falls 10% or more from the prior close, short sales can't execute at or below the national best bid for the rest of that day and the next trading day."
+  },
+  {
+   "term": "SEC fee",
+   "lessons": [
+    10
+   ],
+   "def": "$20.60 per $1 million sold, charged on sells only."
+  },
+  {
+   "term": "Settlement (T+1)",
+   "lessons": [
+    8
+   ],
+   "def": "Since May 28 2024, most US stock trades settle one business day after the trade date. A Friday trade settles Monday."
+  },
+  {
+   "term": "Short",
+   "lessons": [
+    4
+   ],
+   "def": "Borrow shares, sell them now, buy them back later. P&L = (entry − exit) × shares, with no ceiling on the loss. Webull requires a margin account with at least $2,000."
+  },
+  {
+   "term": "Short-term capital gain",
+   "lessons": [
+    11
+   ],
+   "def": "A gain on something held one year or less, taxed as ordinary income. Every day trade is short-term."
+  },
+  {
+   "term": "Slippage",
+   "lessons": [
+    10,
+    14
+   ],
+   "def": "The gap between the price you planned and the price you got. It comes from the spread, speed, size, and gaps, and it's a cost hidden inside the fill price."
+  },
+  {
+   "term": "Spoofing",
+   "lessons": [
+    5
+   ],
+   "def": "Orders entered to create a false picture of supply or demand, then cancelled. It's illegal, and size in the book is not a promise."
+  },
+  {
+   "term": "Spread",
+   "lessons": [
+    2,
+    10
+   ],
+   "def": "Ask − bid. Buying and selling right away costs the spread × shares even if nothing moved. Measure it against your risk per share: spread ÷ (entry − stop)."
+  },
+  {
+   "term": "Stop (stop-market)",
+   "lessons": [
+    2,
+    12,
+    14
+   ],
+   "def": "Becomes a market order once the stop price is reached: a sure exit at an unknown price. A stop is a trigger, not a price. On Webull, stops don't trigger in extended hours."
+  },
+  {
+   "term": "Stop-limit",
+   "lessons": [
+    2,
+    12,
+    14
+   ],
+   "def": "Becomes a limit order once the stop price is reached, so it may not fill. It protects your price, not your exit."
+  },
+  {
+   "term": "Stress test",
+   "lessons": [
+    14
+   ],
+   "def": "Size from planned risk plus slippage in and out, not the planned risk alone. Example: 10¢ planned + 1¢ in + 2¢ out = 13¢ a share."
+  },
+  {
+   "term": "Time & sales",
+   "lessons": [
+    5
+   ],
+   "def": "The list of trades as they print. On Webull, green = at the ask, red = at the bid, white = in between. Colour shows where the print happened versus the quote, not price direction."
+  },
+  {
+   "term": "Time in force (DAY / GTC)",
+   "lessons": [
+    12
+   ],
+   "def": "DAY orders are cancelled at 3:00 PM CT, or 7:00 PM CT with extended hours included. GTC orders last until filled or cancelled; Webull Learn says open GTC orders generally expire 90 days after placement."
+  },
+  {
+   "term": "Trading halt",
+   "lessons": [
+    7,
+    14
+   ],
+   "def": "A stop in trading, for example for pending news; news halts can happen any time, including premarket. Stops can't fill during a halt: they fill at the reopen, which can be far away."
+  },
+  {
+   "term": "Trailing stop",
+   "lessons": [
+    12
+   ],
+   "def": "A stop that follows the high and never moves down. Too tight and you get shaken out; too loose and you give back more. DAY time in force only (Webull API docs)."
+  },
+  {
+   "term": "Unrealized (open) P&L",
+   "lessons": [
+    4
+   ],
+   "def": "(Last price − average cost) × shares. It's a mark: you sell at the bid, so it can overstate what you'd actually get."
+  },
+  {
+   "term": "Wash sale",
+   "lessons": [
+    11
+   ],
+   "def": "Selling at a loss and buying substantially identical stock within 30 days before or after. The loss isn't deductible then; it's added to the new shares' basis. If the buy is in an IRA, the loss is generally lost for good."
+  },
+  {
+   "term": "Working order",
+   "lessons": [
+    13
+   ],
+   "def": "Accepted and waiting, including stops that haven't triggered. It owns nothing: only fills change your position."
+  }
+ ]
+};
