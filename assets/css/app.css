@@ -296,6 +296,9 @@ a.lrow:active{transform:scale(.99)}
 .doc h3{font-size:15px;color:var(--ink);margin:var(--sp4) 0 var(--sp2)}
 .doc a{color:var(--acc-ink);text-decoration:underline;text-underline-offset:2px}
 .doc strong{color:var(--ink)}
+.doc blockquote{margin:var(--sp3) 0;padding:12px 16px;border-left:4px solid var(--up);background:var(--up-soft);border-radius:10px}
+.doc blockquote p{margin:0 0 6px}
+.doc blockquote ol{margin:6px 0 0}
 .doc code{font:13px var(--f-mono);background:var(--s2);padding:1px 5px;border-radius:5px}
 .doc ul,.doc ol{padding-left:20px}
 .tw{overflow-x:auto;margin:var(--sp3) 0;border:1px solid var(--line);border-radius:12px;-webkit-overflow-scrolling:touch}
