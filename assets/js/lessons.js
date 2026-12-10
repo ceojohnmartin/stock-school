@@ -3334,6 +3334,351 @@ window.STOCK_SCHOOL={
    ],
    "notesHtml": "<h1>Stock School · Lesson L20 (Unit S2): Stock Selection, Part 2 — red flags, day and time, buy / don't buy / sell, the checklist</h1>\n<p>Educational only, not advice. Paper first, and a stop on every trade. No profit promises. Times are Central (CT) unless marked ET. Labels: <strong>V</strong> = verified from a primary source or our own data; <strong>I</strong> = our inference or arithmetic; <strong>S</strong> = Ross's self-reported or class material (unaudited), restated in our own words. Real data: XHG, CODX, GDHG and TROO on <strong>Wed Dec 9 2026</strong>, Massive SIP 1-minute bars and reference data pulled read-only (nothing written on the server, keys never printed). Halts are <strong>inferred from gaps in the 1-minute bars</strong> (I), not from an official halt feed. <strong>Real prices, example sizes</strong>: no one is claimed to have taken these trades. Not affiliated with or endorsed by Ross Cameron.</p>\n<h2>1. Capability</h2>\n<p>Run a red-flag check on any scanner hit in under two minutes (dilution, reverse splits, foreign micro-IPOs, phantom data, sub-$2, stale runners, no news); know which hours give the best odds in Central time; state when to buy, when not to, and when to sell; and use a printable checklist plus daily drills.</p>\n<h2>2. The opening case (V data)</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Stock</th>\n<th>Scanner said</th>\n<th>Underneath</th>\n<th>Close</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>GDHG</td>\n<td>+100% at 3:02 AM CT, ~99× volume</td>\n<td>China-based · 1-for-80 reverse split Nov 30 · float data dated May</td>\n<td>$2.05 (−20%)</td>\n</tr>\n<tr>\n<td>CODX</td>\n<td>+216% premarket</td>\n<td>1-for-25 reverse split Nov 24, then −70% in two weeks · sub-$2 · no news</td>\n<td>$1.36 (−63% from its high)</td>\n</tr>\n<tr>\n<td>XHG</td>\n<td>+230% at the high</td>\n<td>Foreign ADS · 1-for-20 splits in Nov 2024 and May 2025 · no float or news data</td>\n<td>$7.92 (−25% from its high)</td>\n</tr>\n</tbody>\n</table></div>\n<p>The % column doesn't show red flags. You have to look.</p>\n<h2>3. Red flags</h2>\n<p><strong>1 · Dilution.</strong> An <strong>offering</strong> means the company sells new shares, often at a discount and often right after a pop — supply jumps and the move dies. A <strong>shelf registration (S-3)</strong> lets it sell later; an <strong>at-the-market (ATM) program</strong> lets it sell gradually <strong>into</strong> a rally. <strong>Warrants</strong> are rights to buy shares at a set price; holders tend to sell once the stock trades above it. How to check: search the company on <a target=\"_blank\" rel=\"noopener\" href=\"https://www.sec.gov/edgar/search/\">SEC EDGAR</a> and look for recent <strong>S-1, S-3, F-1/F-3, 424B</strong> (prospectus) and <strong>8-K/6-K</strong> filings; your platform's news may also flag offerings.</p>\n<p><strong>2 · Recent reverse split.</strong> Shares combined (e.g. 25 → 1) to keep the price above Nasdaq's $1 minimum bid. It often comes before an offering, and it makes old float data wrong. Real: CODX 1-for-25 on Nov 24 2026, then −70% in two weeks; GDHG 1-for-80 on Nov 30 2026 (and 1-for-15 in Aug 2025).</p>\n<p><strong>3 · Tiny China-based / foreign IPOs.</strong> Nasdaq's rule filing reported that from Aug 2022 to Apr 2025, <strong>70%</strong> of its referrals of potential manipulation to the SEC or FINRA involved Chinese emerging-market companies, while they were <strong>under 10%</strong> of listings; the SEC approved a <strong>$25M minimum IPO</strong> for China-based companies in May 2026 (<a target=\"_blank\" rel=\"noopener\" href=\"https://www.federalregister.gov/documents/2026/05/19/2026-09966/self-regulatory-organizations-the-nasdaq-stock-market-llc-notice-of-filing-of-amendment-no-3-and\">Federal Register, May 19 2026</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.nasdaq.com/press-release/nasdaq-proposes-changes-its-listing-standards-2025-09-03\">Nasdaq, Sept 2025</a>). (V) Note: Ross does trade some foreign-listed runners himself (e.g. <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=vcfpJWEqaTU\">A Lesson on How to Manage Risk in a HOT Market...</a>), so treating them as higher-risk — smaller size, faster exits, or a pass — is <strong>our</strong> caution, not a rule he states.</p>\n<p><strong>4 · Phantom gainers.</strong> A stock shows +2,000% because a split wasn't adjusted, there was a bad print, or the prior close is wrong. If the chart and volume don't show the move, it isn't real.</p>\n<p><strong>5 · Under $2.</strong> Thinner, sloppier, often a stock decaying after a split (CODX).</p>\n<p><strong>6 · Stale runners.</strong> The move happened hours ago or yesterday (GDHG peaked at 3:02 AM CT).</p>\n<p><strong>7 · No news you can find.</strong> Assume it can reverse at any moment.</p>\n<p><strong>Also:</strong> he avoids trading into halts on NYSE American names because their halts often show no indicated resumption price, making them harder to read (<a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=zZPvL7Qrlkc\">Stock Selection in a Hot Market vs Cold Market</a>; S).</p>\n<h2>4. Day of week and time of day</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>CT</th>\n<th>What it's like</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>3:00–6:00</td>\n<td>Early premarket: thin, wide spreads. Watch; rarely trade.</td>\n</tr>\n<tr>\n<td>6:00–8:30</td>\n<td>Gappers and news build. He's said 7:00–9:30 ET (6:00–8:30 CT) gives his cleanest action (<a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=spaw93SAySQ\">How I Turned $2,000 into $105,951.28 in 46 Days (Day Trading Strategy)</a>; S).</td>\n</tr>\n<tr>\n<td>8:30–9:00</td>\n<td>The open: most volume, most volatility, most halts.</td>\n</tr>\n<tr>\n<td>9:00–10:30</td>\n<td>Slows down. In one review he said trades past the open hurt his results and he regretted them (S).</td>\n</tr>\n<tr>\n<td>10:30–2:00</td>\n<td>Midday chop; lower odds. XHG's Dec 9 run was the exception, not the rule.</td>\n</tr>\n<tr>\n<td>2:00–3:00</td>\n<td>The close: a different game.</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Day of week:</strong> there's no magic day. He tells students to review their own results by day of week and time of day (<a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=8SWCCRLg1p0\">Ultimate Guide to Trading in a Small Account</a>; S). Holiday weeks tend to bring less fresh news, so trade less (<a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=0AcHTBTN35E\">Home Runs vs Base Hits (Hot Market vs Cold Market)</a>; S). Track your own numbers and size down where you're weakest.</p>\n<h2>5. Buy, don't buy, sell</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Buy when…</th>\n<th>Don't buy when…</th>\n<th>Sell when…</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>It passes the pillars and the red-flag check</td>\n<td>There's a red flag you can't explain</td>\n<td>The target hits: sell about half</td>\n</tr>\n<tr>\n<td>It's the leader, in your window</td>\n<td>It's stretched far above VWAP / the 9 EMA</td>\n<td>Your stop is hit — no debate</td>\n</tr>\n<tr>\n<td>A clean pullback forms on light volume</td>\n<td>It just spiked, or just reopened from a halt</td>\n<td>An exit signal appears (L17)</td>\n</tr>\n<tr>\n<td>The trigger fires (first new-high candle)</td>\n<td>Room to the high is less than 2× your risk</td>\n<td>The MACD turns negative: no new buys</td>\n</tr>\n<tr>\n<td>You already know your stop and size</td>\n<td>You're past max loss or 3 strikes</td>\n<td>Your window closes</td>\n</tr>\n</tbody>\n</table></div>\n<h2>6. The printable checklist</h2>\n<p>See the <strong>Stock selection checklist</strong> below the video. If a box stays empty, size down or skip.</p>\n<h2>7. Drills (15 minutes a day, no money needed)</h2>\n<ol>\n<li>At 7:30 AM CT, write your top 3 gappers and grade each A / B / skip.</li>\n<li>For each, find the headline and its time stamp: A-grade or fluff?</li>\n<li>Look up float (and its date), recent splits and filings on EDGAR. Any red flags?</li>\n<li>At 9:30 AM CT, check: did your #1 actually lead? Write why or why not.</li>\n<li>Weekly: compare your grades with what happened. Which pillar predicted best for you?</li>\n</ol>\n<h2>8. Common mistakes</h2>\n<p>Buying a \"+300%\" gainer without opening its chart · trusting a pre-split float · ignoring an S-3/ATM · trading a stale runner because it's still green · trading past your window because one stock is still moving.</p>\n<h2>9. Practice (answers in the key)</h2>\n<ol>\n<li>A stock is +65% premarket; EDGAR shows a 424B5 prospectus filed at 7:05 AM CT today. What does that probably mean?</li>\n<li>Your scanner shows +3,800%, volume 2,000 shares. What do you do?</li>\n<li>Room to the high is 18¢; your stop is 10¢ away. Buy?</li>\n<li>It's 10:45 AM CT; the leader just broke out again. What do the timing rules say?</li>\n</ol>\n<h2>Sources</h2>\n<ul>\n<li>Ross Cameron (YouTube, accessed Dec 9 2026): <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=zZPvL7Qrlkc\">Stock Selection in a Hot Market vs Cold Market</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=spaw93SAySQ\">How I Turned $2,000 into $105,951.28 in 46 Days (Day Trading Strategy)</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=8SWCCRLg1p0\">Ultimate Guide to Trading in a Small Account</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=0AcHTBTN35E\">Home Runs vs Base Hits (Hot Market vs Cold Market)</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=LZEBsgHn-OA\">Top 3 Catalysts That Produced +$339k in November (GAME PLAN for December)</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=m5zu_X-_51I\">How I Made $1,000,000 in 51 Days of Day Trading (Full Training)</a>.</li>\n<li>Nasdaq listing-standards proposal (Sept 3 2025); SEC approval order, Federal Register (May 19 2026); SEC EDGAR full-text search.</li>\n<li>Market and reference data: Massive SIP 1-minute bars, splits and float endpoints (read-only).</li>\n</ul>",
    "keyHtml": "<h1>Lesson L20 · Quiz and practice answer key (Stock Selection, Part 2)</h1>\n<ul>\n<li>Practice 1: A <strong>424B5</strong> is a prospectus supplement: the company is likely <strong>selling shares now</strong> (an offering). Expect new supply; skip or be very careful.</li>\n<li>Practice 2: A <strong>phantom gainer</strong>: bad data. Ignore it.</li>\n<li>Practice 3: 18¢ ÷ 10¢ = 1.8 : 1 — <strong>under 2 : 1, pass.</strong></li>\n<li>Practice 4: Outside the best window (~6:00–9:00 AM CT). Lower odds: smaller size or no trade, per your own journal.</li>\n</ul>\n<p><strong>Video quiz:</strong> Q1 B (sell new shares into a rally) · Q2 C (phantom gainer) · Q3 A (offerings often follow; old float wrong) · Q4 B (~6:00–8:30 AM CT) · Q5 A (no: 1.5 : 1).</p>"
+  },
+  {
+   "n": 21,
+   "status": "ready",
+   "title": "The Strategy, Part 4: 2 : 1 Reward-to-Risk & Setting Up the Trade",
+   "short": "The Strategy 4: 2 : 1 & the Pre-Buy Setup",
+   "unitCode": "J4",
+   "unit": "The Strategy",
+   "duration": "10:09",
+   "video": "videos/lesson21.mp4",
+   "poster": "assets/img/lesson21_poster.jpg",
+   "thumb": "assets/img/lesson21_thumb.jpg",
+   "seconds": 609.5,
+   "chapters": [
+    {
+     "t": 0,
+     "label": "INTRO",
+     "title": "Cold open and welcome"
+    },
+    {
+     "t": 41.8,
+     "label": "PART 1",
+     "title": "Do it on a real chart"
+    },
+    {
+     "t": 60.9,
+     "label": "CHART",
+     "title": "Step 2 · Draw The Stop Line At The Pullback Low"
+    },
+    {
+     "t": 80.3,
+     "label": "CHART",
+     "title": "Step 3 · Draw The Target Line At The Next Level"
+    },
+    {
+     "t": 98.3,
+     "label": "CHART",
+     "title": "Step 4 · Eyeball It: Is The Top Gap 2× The Bottom Gap?"
+    },
+    {
+     "t": 193.8,
+     "label": "CHART",
+     "title": "What Happened · XHG 8:58–9:20 CT"
+    },
+    {
+     "t": 214.1,
+     "label": "PART 2",
+     "title": "See the ratio: TradingView's Long Position tool"
+    },
+    {
+     "t": 246.5,
+     "label": "PART 3",
+     "title": "Why 2 : 1 works (short version)"
+    },
+    {
+     "t": 277.7,
+     "label": "PART 4",
+     "title": "What breaks it"
+    },
+    {
+     "t": 341.1,
+     "label": "PART 5",
+     "title": "The pre-buy checklist"
+    },
+    {
+     "t": 379.0,
+     "label": "PART 6",
+     "title": "Worked examples"
+    },
+    {
+     "t": 416.5,
+     "label": "CHART",
+     "title": "Bad · CODX 8:05–8:22 CT · Dec 9 · No Room, No Trade"
+    },
+    {
+     "t": 452.4,
+     "label": "PART 7",
+     "title": "Practice: the 5-rep drill"
+    },
+    {
+     "t": 507.9,
+     "label": "QUIZ",
+     "title": "Five-question quiz"
+    }
+   ],
+   "videoAbout": "Hands-on: on a real XHG chart, spot the pullback, draw the stop and target lines, eyeball 2 : 1, size from your $25 rule and run your Webull hotkeys; then the TradingView Long Position tool, why 2 : 1 works (short), what breaks it, a nine-step pre-buy checklist, good and bad examples, and a 5-rep paper drill.",
+   "learn": [
+    "How to execute 2 : 1 on a real chart: spot the pullback, draw a stop line and a target line, and eyeball whether the target gap is at least twice the stop gap.",
+    "How to get it for real: stop first at a logical level, target at the closest resistance, skip anything under 2 : 1, size from the stop, sell half at 2R.",
+    "A nine-step checklist and hotkey sequence to run right before you press Shift+1, TradingView's Long Position tool, and a 5-rep paper drill."
+   ],
+   "takeaways": [
+    "Execution in six moves: spot the pullback · stop line at its low · target line at the next level · eyeball 2× · size · hotkeys.",
+    "At 2 : 1 you break even winning about 1 in 3; at 1 : 1 you need 1 in 2.",
+    "The chart sets the stop and target; your money only sets the share count: $25 ÷ (stop distance + ~5¢).",
+    "Target not at least 2× the stop distance? Skip the trade.",
+    "Sell half at 2 : 1 and move the stop to break-even; never widen the stop or sell at 0.5R.",
+    "Webull stops don't trigger before 8:30 CT; cancel a resting stop before pressing Shift+Z."
+   ],
+   "extras": [
+    {
+     "heading": "Execute it on the chart: six moves",
+     "text": "Lines and a glance, not a calculator.",
+     "steps": [
+      {
+       "title": "1 · Spot the pullback",
+       "detail": "A surge on volume, then a quiet dip that holds VWAP."
+      },
+      {
+       "title": "2 · Stop line at the pullback low",
+       "detail": "Or the 1-min candle low / just under VWAP / just under a round number."
+      },
+      {
+       "title": "3 · Target line at the next level",
+       "detail": "High of day · next whole/half dollar · recent high. The closest one."
+      },
+      {
+       "title": "4 · Eyeball it",
+       "detail": "Stack the stop gap twice above your entry. Target above that line? Go. Below? Skip."
+      },
+      {
+       "title": "5 · Size it",
+       "detail": "$25 ÷ (stop gap + 5¢) → type it in TurboTrader."
+      },
+      {
+       "title": "6 · Hotkeys",
+       "detail": "Shift+1 · attach stop (after 8:30 CT) · Shift+D at 2:1 · stop to break-even · cancel stop → Shift+Z."
+      }
+     ]
+    },
+    {
+     "heading": "Pre-buy checklist (right before you click)",
+     "text": "Every step, every trade. Paper first.",
+     "steps": [
+      {
+       "title": "Stock passes the 5 pillars, it's the leader, no red flags",
+       "detail": "And it's 8:30–10:00 AM CT."
+      },
+      {
+       "title": "Entry level",
+       "detail": "E.g. 1¢ over the prior candle's high."
+      },
+      {
+       "title": "Stop at a logical level, marked",
+       "detail": "Pullback low · 1-min candle low · VWAP · round number."
+      },
+      {
+       "title": "Target, marked",
+       "detail": "Closest of high of day · next resistance · $X.00 / $X.50."
+      },
+      {
+       "title": "Ratio ≥ 2 : 1",
+       "detail": "Target distance ≥ 2 × stop distance, or skip."
+      },
+      {
+       "title": "Shares = $25 ÷ (stop distance + ~5¢)",
+       "detail": "Round down. Not 100? Change it in TurboTrader."
+      },
+      {
+       "title": "Spread under ~1.5%",
+       "detail": "About 5¢ on a $3.50 stock."
+      },
+      {
+       "title": "Orders tab: 0 working orders",
+       "detail": ""
+      },
+      {
+       "title": "Write entry · stop · target · shares",
+       "detail": "Then press Shift+1."
+      }
+     ]
+    },
+    {
+     "heading": "One-page cheat sheet",
+     "text": "",
+     "steps": [
+      {
+       "title": "1 · Stop first",
+       "detail": "Where the setup is proven wrong."
+      },
+      {
+       "title": "2 · Target",
+       "detail": "The closest place sellers show up."
+      },
+      {
+       "title": "3 · ≥ 2 : 1 or skip",
+       "detail": "Break-even at 2 : 1 ≈ 33% winners."
+      },
+      {
+       "title": "4 · Shares from the stop",
+       "detail": "$25 max risk ÷ realistic stop distance."
+      },
+      {
+       "title": "5 · Hotkeys",
+       "detail": "Shift+1 buy @Ask+5¢ (100 sh) · Shift+D sell half @Bid−5¢ · Shift+Z sell all @Bid−5¢."
+      },
+      {
+       "title": "6 · Manage",
+       "detail": "Half at 2 : 1 · stop to break-even · rest at next target or exit signal."
+      },
+      {
+       "title": "7 · Webull stops",
+       "detail": "Mental before 8:30 CT; cancel a resting stop before Shift+Z."
+      },
+      {
+       "title": "8 · Never",
+       "detail": "Widen the stop · sell at 0.5R · trade past −$75 for the day."
+      }
+     ]
+    },
+    {
+     "heading": "Paper drill: 5 reps a day",
+     "text": "Webull Paper Trading + TradingView side by side.",
+     "steps": [
+      {
+       "title": "Rep 1",
+       "detail": "Find a pullback, draw stop + target, eyeball 2:1, say go/skip out loud."
+      },
+      {
+       "title": "Rep 2",
+       "detail": "Same, on a different stock."
+      },
+      {
+       "title": "Rep 3",
+       "detail": "Add TradingView's Long Position tool: does its ratio match your eyeball?"
+      },
+      {
+       "title": "Rep 4",
+       "detail": "Full paper sequence: size → Shift+1 → stop → Shift+D at 2:1 → BE → cancel stop → Shift+Z."
+      },
+      {
+       "title": "Rep 5",
+       "detail": "Same, timed: checklist to Shift+1 in under 30 seconds."
+      },
+      {
+       "title": "Journal",
+       "detail": "Entry · stop · target · shares · go/skip · what happened."
+      }
+     ]
+    }
+   ],
+   "quiz": [
+    {
+     "q": "On the chart, the gap from your buy line down to the stop line is 10¢. Where must the target line be (at least)?",
+     "opts": [
+      "5¢ above your buy",
+      "10¢ above your buy",
+      "20¢ above your buy"
+     ],
+     "ans": 2,
+     "why": "Stack the stop gap twice above entry. Below that line → skip."
+    },
+    {
+     "q": "In TradingView's Long Position tool, where do you read the ratio?",
+     "opts": [
+      "The label in the middle of the drawing",
+      "The chart's title bar",
+      "The volume pane"
+     ],
+     "ans": 0,
+     "why": "It shows Risk/Reward and, with Inputs set, Qty."
+    },
+    {
+     "q": "At 2 : 1, about what win rate breaks even (before costs)?",
+     "opts": [
+      "50%",
+      "About 33%",
+      "About 67%"
+     ],
+     "ans": 1,
+     "why": "Risk ÷ (risk + reward) = 1 ÷ 3."
+    },
+    {
+     "q": "Where does the stop go?",
+     "opts": [
+      "Where the loss feels OK",
+      "Where the setup is proven wrong (e.g. the pullback low)",
+      "Always 5% below entry"
+     ],
+     "ans": 1,
+     "why": "The chart sets the stop; money sets the shares."
+    },
+    {
+     "q": "Max risk $25, stop 20¢ away (ignoring slippage). Shares?",
+     "opts": [
+      "125",
+      "250",
+      "25"
+     ],
+     "ans": 0,
+     "why": "$25 ÷ $0.20 = 125."
+    },
+    {
+     "q": "Your Shift+1 buys at Ask + 5¢ and your stop is 10¢ away. Realistic risk per share?",
+     "opts": [
+      "10¢",
+      "Up to about 15¢",
+      "5¢"
+     ],
+     "ans": 1,
+     "why": "Size from 15¢: $25 ÷ $0.15 ≈ 160 shares."
+    },
+    {
+     "q": "Price hits your 2 : 1 target. The plan says…",
+     "opts": [
+      "Sell half (Shift+D) and move the stop to break-even",
+      "Move the target higher",
+      "Sell nothing"
+     ],
+     "ans": 0,
+     "why": "Lock ~1R on the trade; let the rest run."
+    },
+    {
+     "q": "7:45 AM CT on Webull, your stop price is hit. Your stop order…",
+     "opts": [
+      "Fills at the stop",
+      "Doesn't trigger: sell yourself with Shift+Z",
+      "Fills at the open"
+     ],
+     "ans": 1,
+     "why": "Webull stop orders don't trigger premarket."
+    },
+    {
+     "q": "9:20 AM CT: a stop order is resting and you press Shift+Z. It's rejected. Why?",
+     "opts": [
+      "The market is closed",
+      "Reverse position: stop + sell would exceed your shares. Cancel the stop first",
+      "Hotkeys don't work after 9:00"
+     ],
+     "ans": 1,
+     "why": "Cancel the resting stop, then Shift+Z."
+    },
+    {
+     "q": "Stop 30¢ away, target 20¢ away. You…",
+     "opts": [
+      "Skip it",
+      "Buy half size",
+      "Move the target higher"
+     ],
+     "ans": 0,
+     "why": "Under 1 : 1; room must be at least 2× the stop."
+    }
+   ],
+   "notesHtml": "<h1>Stock School · Lesson L21 (Unit J4): 2 : 1 reward-to-risk — how to actually execute it, right before you click buy</h1>\n<p>Educational only, not advice. Paper first, and a stop on every trade. No profit promises. Times are Central (CT) unless marked ET. Labels: <strong>V</strong> = verified from a primary source or our own data; <strong>I</strong> = our inference or arithmetic; <strong>S</strong> = Ross's self-reported or class material (unaudited), restated in our own words. Real data: XHG, CODX, GDHG and TROO on <strong>Wed Dec 9 2026</strong>, Massive SIP 1-minute bars and reference data pulled read-only (nothing written on the server, keys never printed). Halts are <strong>inferred from gaps in the 1-minute bars</strong> (I), not from an official halt feed. <strong>Real prices, example sizes</strong>: no one is claimed to have taken these trades. Not affiliated with or endorsed by Ross Cameron.</p>\n<h2>1. Capability</h2>\n<p>On a live or replayed chart you can, in about 30 seconds: spot the pullback, draw a stop line and a target line, <strong>eyeball</strong> whether the target gap is at least twice the stop gap, size the shares from your $25 rule, and run your Webull hotkey sequence — or skip the trade. Very little math: lines, a glance, one division.</p>\n<h2>2. Do it on a real chart: XHG, Wed Dec 9 2026, 9:06 CT (V data)</h2>\n<p><strong>Step 1 · Spot the pullback.</strong> At 9:01 XHG surged on volume. Then three quiet red candles (9:03–9:05) pulled back while holding VWAP. The lowest point of the dip, at 9:05, was <strong>$3.87</strong>.</p>\n<p><strong>Step 2 · Draw the stop line at the pullback low.</strong> A horizontal line at $3.87. Below it, the pullback failed and you're wrong. The chart picks the stop, not your feelings. Other logical stop spots: the low of the 1-minute candle you buy out of; just under VWAP; just under a half or whole dollar.</p>\n<p><strong>Step 3 · Draw the target line at the next level.</strong> Zoom out. The high of day from the 8:30 pop was <strong>$4.38</strong>: that's the target. Mark the speed bumps on the way too: the <strong>$4.00</strong> whole dollar and a recent high at <strong>$4.11</strong>. Targets come from the chart: high of day, the next whole/half dollar, a recent high. Use the <strong>closest</strong> real level; wishing doesn't create room.</p>\n<p><strong>Step 4 · Eyeball it.</strong> Your buy is 1¢ over the last candle's high: <strong>$3.98</strong>. The gap down to the stop is 11¢. Imagine that gap stacked <strong>twice</strong> above your entry: you land near <strong>$4.20</strong>. Is the target line above that? $4.38 is → <strong>2 : 1 or better, green light.</strong> If the target sat below the double-gap line, you'd skip — no arguing. (Here the ratio is about 3.6 : 1 to the high of day, but only ~1.2 : 1 to the $4.11 speed bump; some traders sell a small piece there.)</p>\n<p><strong>Step 5 · Size the shares from the stop.</strong> Your rule: $25 max risk. Your buy hotkey pays up to 5¢ above the ask, so add ~5¢: 11¢ + 5¢ = 16¢ → $25 ÷ $0.16 ≈ <strong>150 shares</strong>. Type 150 into TurboTrader (Shift+1 sends 100 by default).</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Stop gap</th>\n<th>+ ~5¢ slippage</th>\n<th>$25 ÷</th>\n<th>Shares</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>5¢</td>\n<td>10¢</td>\n<td>$25 ÷ $0.10</td>\n<td>250</td>\n</tr>\n<tr>\n<td>11¢ (XHG)</td>\n<td>16¢</td>\n<td>$25 ÷ $0.16</td>\n<td><strong>150</strong></td>\n</tr>\n<tr>\n<td>20¢</td>\n<td>25¢</td>\n<td>$25 ÷ $0.25</td>\n<td>100</td>\n</tr>\n<tr>\n<td>45¢</td>\n<td>50¢</td>\n<td>$25 ÷ $0.50</td>\n<td>50</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Step 6 · The hotkey sequence (Webull Desktop).</strong>\n1. <em>Before:</em> Orders tab shows <strong>0 working orders</strong>; quantity set in TurboTrader.\n2. <em>At the trigger:</em> <strong>Shift+1</strong> — buy limit at Ask + 5¢, extended hours on.\n3. <em>Right after the fill:</em> after 8:30 AM CT, attach a stop at $3.87. Before 8:30, Webull stop orders don't trigger — your stop is a <strong>mental stop</strong> and the exit is <strong>Shift+Z</strong>.\n4. <em>At 2 : 1 ($4.20):</em> <strong>Shift+D</strong> — sell half at Bid − 5¢.\n5. <em>Then:</em> move the stop on the rest to <strong>$3.98</strong> (break-even).\n6. <em>Exit the rest:</em> <strong>cancel the resting stop first</strong>, then <strong>Shift+Z</strong> (sell all at Bid − 5¢). A resting stop plus a Shift+Z sell can be rejected as a <strong>reverse position</strong>, because together they'd sell more shares than you own.</p>\n<p><strong>What happened (V):</strong> $4.20 traded at 9:08 (high $4.42), the stock paused (inferred halt), and reopened at <strong>$4.57</strong> (9:13). Half at 2 : 1, the rest protected at break-even. Real prices, example size; no one is claimed to have taken it, and many setups like this fail. The process is the point.</p>\n<h2>3. See the ratio with TradingView's Long Position tool</h2>\n<ol>\n<li>In the left drawing toolbar, pick <strong>Long Position</strong> (or search \"Long position\").</li>\n<li>Click your buy price ($3.98). A <strong>green</strong> box (profit zone) and a <strong>red</strong> box (loss zone) appear.</li>\n<li>Drag the red box's bottom edge to your stop ($3.87).</li>\n<li>Drag the green box's top edge to your target ($4.38).</li>\n<li>Read the middle label: <strong>Risk/Reward ratio</strong> — you want <strong>2 or more</strong>. It updates as you drag.</li>\n<li>Double-click the drawing → <strong>Inputs</strong>: set Account size and <strong>Risk = 25</strong> in dollars (lot size 1). The label's <strong>Qty</strong> is your share count. Trim a few shares for hotkey slippage.</li>\n</ol>\n<p>Source: <a target=\"_blank\" rel=\"noopener\" href=\"https://www.tradingview.com/support/solutions/43000517002-long-position-drawing-tool/\">TradingView — Long position drawing tool</a>.</p>\n<h2>4. Why 2 : 1 works (the short version)</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>If your winners are…</th>\n<th>You break even winning…</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>half your losers (1 : 2)</td>\n<td>2 of 3 trades</td>\n</tr>\n<tr>\n<td>the same as your losers (1 : 1)</td>\n<td>1 of 2 trades</td>\n</tr>\n<tr>\n<td><strong>twice your losers (2 : 1)</strong></td>\n<td><strong>1 of 3 trades</strong></td>\n</tr>\n</tbody>\n</table></div>\n<p>Ten trades at $25 risk with 4 winners: at 1 : 1 you're <strong>−$50</strong>; at 2 : 1, <strong>+$50</strong> — same trades (before costs; example math, not a forecast).</p>\n<p><strong>How Ross frames it (S, our words):</strong> he talks about his <strong>profit-loss ratio</strong> (average winner ÷ average loser) and says that at 2 : 1 you can be right only about a third of the time and still break even — you've \"set the bar low\" (<a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=hLn6LrlXgAE\">The Only Candlestick Pattern You'll Ever Need (full training)</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=5AV2OLWD1gc\">Top 5 Reasons Why Traders Lose Money</a>). The trap is the <strong>inverted</strong> ratio, small winners and big losers, where you might need ~75% accuracy (<a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=Is9TTagKKjI\">5 Rules For Selling Losers Faster!</a>). On his <strong>first pullback</strong>, entry = first candle to make a new high, stop = pullback low, target = high of day, and he wants about 2 : 1 room (<a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=xGIa8Vg0PWM\">5-step class</a>). <strong>Honest note:</strong> his own reports show realized ratios often nearer 1 : 1 to ~1.75 : 1 with ~70% accuracy (e.g. average winner ~$3,500 vs loser ~$2,000 in one year — <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=8SWCCRLg1p0\">Ultimate Guide to Trading in a Small Account</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=spaw93SAySQ\">How I Turned $2,000 into $105,951.28 in 46 Days (Day Trading Strategy)</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=y-sFO1ouTX4\">How I Made $175,767.72 in 3 Hours of Day Trading (Full Training)</a>). So 2 : 1 is the <strong>check you make before buying</strong>; your journal shows what you actually get. Self-reported, unaudited.</p>\n<h2>5. What breaks it</h2>\n<ul>\n<li><strong>Moving the stop lower.</strong> A 10¢ plan becomes a 30¢ loss = −3R; one of those erases three normal wins.</li>\n<li><strong>Selling at half the plan.</strong> Taking +5¢ on a 10¢ stop turns 2 : 1 into 1 : 2.</li>\n<li><strong>Slippage.</strong> Small caps jump; your hotkeys pay up to 5¢ each way. On a 10¢ stop that can add half again to the real risk — which is why you size from stop gap + 5¢.</li>\n</ul>\n<h2>6. Your rules</h2>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>Rule / key</th>\n<th>What it does</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td>Max risk</td>\n<td><strong>$25 per trade</strong> · stop for the day at <strong>−$75</strong> · trade <strong>8:30–10:00 AM CT</strong></td>\n</tr>\n<tr>\n<td><strong>Shift + 1</strong></td>\n<td>Buy · limit at <strong>Ask + $0.05</strong> · <strong>100 shares</strong> · extended hours on</td>\n</tr>\n<tr>\n<td><strong>Shift + D</strong></td>\n<td>Sell <strong>50%</strong> · limit at <strong>Bid − $0.05</strong></td>\n</tr>\n<tr>\n<td><strong>Shift + Z</strong></td>\n<td>Sell <strong>100%</strong> · limit at <strong>Bid − $0.05</strong></td>\n</tr>\n<tr>\n<td>Quantity</td>\n<td>Change it in <strong>TurboTrader</strong> before Shift+1 if your size isn't 100</td>\n</tr>\n<tr>\n<td>Stops</td>\n<td>Don't trigger before 8:30 CT on Webull (mental stop + Shift+Z). After 8:30, attach one — and cancel it before Shift+Z.</td>\n</tr>\n</tbody>\n</table></div>\n<h2>7. The pre-buy checklist (right before you click)</h2>\n<ol>\n<li>Stock passes the five pillars (L19), it's the leader, no red flags (L20), and it's 8:30–10:00 CT.</li>\n<li>Entry level: e.g. 1¢ over the prior candle's high.</li>\n<li>Stop line at the logical level.</li>\n<li>Target line at the closest next level.</li>\n<li>Eyeball: top gap ≥ 2 × bottom gap? No → skip.</li>\n<li>Shares = $25 ÷ (stop gap + ~5¢), rounded down; set in TurboTrader.</li>\n<li>Spread under ~1.5% of price (≈ 5¢ on a $3.50 stock).</li>\n<li>Orders tab: 0 working orders.</li>\n<li>Write entry · stop · target · shares. Then <strong>Shift+1</strong>.</li>\n</ol>\n<h2>8. Worked examples</h2>\n<p><strong>Example numbers, $3.50 stock:</strong> buy $3.50, stop $3.40 (10¢), target $3.70 (20¢) → 2 : 1 ✓. 200 shares = $20 planned risk (allowing ~5¢ slippage, 200 × 15¢ = $30 — the stricter size is ~160 shares). At $3.70, <strong>Shift+D</strong> sells 100 → about <strong>+$20</strong> locked (a little less, since it sells at bid − 5¢). Stop on the last 100 → $3.50. Comes back → ≈ +$20 total; runs and you <strong>Shift+Z</strong> at $3.80 → ≈ +$50 total.</p>\n<p><strong>Real bad example — CODX, Dec 9, 8:14 CT (V):</strong> a chase near <strong>$3.53</strong> after a seven-minute spike. Stop line at the last candle's low <strong>$3.14</strong> (39¢ below). Target line at the high of day <strong>$3.63</strong> — only 10¢ above. The top gap is a quarter of the bottom gap: <strong>skip</strong>. It was also premarket (outside your 8:30 start; Webull stops inactive). It traded <strong>$2.86</strong> by 8:17.</p>\n<p><strong>Made-up bad example:</strong> stop 30¢ away, target 20¢ away → skip, however good the chart looks.</p>\n<h2>9. Practice: the 5-rep paper drill</h2>\n<p>Use Webull Paper Trading (same hotkeys) with TradingView open beside it, live or on bar replay.</p>\n<ol>\n<li><strong>Rep 1–2:</strong> find a pullback, draw the stop and target lines, eyeball 2 : 1, say \"go\" or \"skip\" out loud.</li>\n<li><strong>Rep 3:</strong> add the Long Position tool — does its ratio match your eyeball?</li>\n<li><strong>Rep 4:</strong> the full sequence on paper: size → Shift+1 → stop → Shift+D at 2 : 1 → stop to break-even → cancel stop → Shift+Z.</li>\n<li><strong>Rep 5:</strong> the same, timed: checklist to Shift+1 in under 30 seconds.</li>\n<li><strong>After:</strong> journal each rep — entry, stop, target, shares, go/skip, what happened. Daily, until it's boring.</li>\n</ol>\n<h2>10. Common mistakes</h2>\n<p>Buying first and finding the stop later · a target picked from hope · sizing by \"100 shares feels right\" · forgetting hotkey slippage · a resting stop that rejects your Shift+Z · selling at +5¢ out of nerves · moving the stop down \"just this once\".</p>\n<h2>Sources</h2>\n<ul>\n<li>Ross Cameron (YouTube, accessed Dec 9 2026): <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=hLn6LrlXgAE\">The Only Candlestick Pattern You'll Ever Need (full training)</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=Is9TTagKKjI\">5 Rules For Selling Losers Faster!</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=5AV2OLWD1gc\">Top 5 Reasons Why Traders Lose Money</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=xGIa8Vg0PWM\">Growing a $2k Account to $65,662.04 in 30 Days (My Day Trading Strategy)</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=8SWCCRLg1p0\">Ultimate Guide to Trading in a Small Account</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=spaw93SAySQ\">How I Turned $2,000 into $105,951.28 in 46 Days (Day Trading Strategy)</a>; <a target=\"_blank\" rel=\"noopener\" href=\"https://www.youtube.com/watch?v=y-sFO1ouTX4\">How I Made $175,767.72 in 3 Hours of Day Trading (Full Training)</a>.</li>\n<li><a target=\"_blank\" rel=\"noopener\" href=\"https://www.tradingview.com/support/solutions/43000517002-long-position-drawing-tool/\">TradingView: Long position drawing tool</a>. Webull premarket stop behavior: see L14. Hotkey settings are this account's own configuration.</li>\n<li>Market data: Massive SIP 1-minute bars (read-only).</li>\n</ul>",
+   "keyHtml": "<h1>Lesson L21 · Quiz and practice answer key (2 : 1 and the pre-buy setup)</h1>\n<ul>\n<li>Practice 1: Risk 15¢ → target $5.20 + 30¢ = <strong>$5.50</strong>.</li>\n<li>Practice 2: 12¢ + 5¢ = 17¢ → $25 ÷ $0.17 = 147 → <strong>~145 shares</strong> (round down). Change the quantity in TurboTrader.</li>\n<li>Practice 3: Risk 8¢, room 10¢ → 1.25 : 1. <strong>Skip.</strong></li>\n<li>Practice 4: <strong>Cancel the resting stop first</strong>, then <strong>Shift+Z</strong> (otherwise the sell can be rejected as a reverse position).</li>\n<li>Practice 5: −$70. One more full $25 loss would pass −$75; the safest reading of your rule is <strong>stop for the day</strong> (or risk at most $5 more). Most traders simply stop.</li>\n</ul>\n<p><strong>Video quiz:</strong> Q1 B (~33%) · Q2 C ($4.20) · Q3 A (125, fewer with slippage) · Q4 B (doesn't trigger premarket: Shift+Z) · Q5 A (skip).</p>"
   }
  ],
  "sources": [
@@ -3984,6 +4329,36 @@ window.STOCK_SCHOOL={
    "site": "SEC",
    "date": "accessed Dec 9 2026",
    "href": "https://www.sec.gov/edgar/search/"
+  },
+  {
+   "title": "The Only Candlestick Pattern You'll Ever Need (full training)",
+   "site": "Ross Cameron · YouTube",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.youtube.com/watch?v=hLn6LrlXgAE"
+  },
+  {
+   "title": "5 Rules For Selling Losers Faster!",
+   "site": "Ross Cameron · YouTube",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.youtube.com/watch?v=Is9TTagKKjI"
+  },
+  {
+   "title": "Top 5 Reasons Why Traders Lose Money",
+   "site": "Ross Cameron · YouTube",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.youtube.com/watch?v=5AV2OLWD1gc"
+  },
+  {
+   "title": "How I Made $175,767.72 in 3 Hours of Day Trading (Full Training)",
+   "site": "Ross Cameron · YouTube",
+   "date": "accessed Dec 9 2026",
+   "href": "https://www.youtube.com/watch?v=y-sFO1ouTX4"
+  },
+  {
+   "title": "Long position drawing tool",
+   "site": "TradingView",
+   "date": "accessed Dec 10 2026",
+   "href": "https://www.tradingview.com/support/solutions/43000517002-long-position-drawing-tool/"
   }
  ],
  "courseMapHtml": "<h1>Stock School · Curriculum map (v1, Dec 9 2026)</h1>\n<p>Hours are planning ranges (study + practice), not promises. \"→\" = prerequisite. Core-strategy department J (plus its casebook drills in Q) is designed to take about half of all practice and assessment time — a design target, not a claim of optimality. Status: L01 (A1), L02 (B1), L03 (A2), L04 (A3), L05 (B2), L06 (B3), L07 (B4), L08 (C1), L09 (C2), L10 (C3), L11 (C4), L12 (D1), L13 (D2) DELIVERED (L07–L12 on Course Hub 2, now full; L13 on Course Hub 3); next D3 (L14: slippage, latency, when protective orders fail, on Course Hub 3); everything else PLANNED.</p>\n<p><strong>Update (Dec 9 2026):</strong> two in-depth chapters delivered ahead of the plan below — <strong>The Strategy</strong> (L16–L18, unit J1–J3: a full first pass through department J’s rules) and <strong>Stock Selection</strong> (L19–L20, unit S1–S2: J2–J5 plus G1–G3). The detailed J and G rows below remain the deeper plan.</p>\n<div class=\"tw\"><table>\n<thead>\n<tr>\n<th>ID</th>\n<th>Lesson</th>\n<th>Prereqs</th>\n<th>You will be able to…</th>\n<th>Hours</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>A</strong></td>\n<td><strong>Trading foundations</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>L01 · A1</td>\n<td>How a stock trade works; position value vs planned risk vs actual possible loss</td>\n<td>—</td>\n<td>size a trade from a stop and explain why real loss can exceed plan</td>\n<td>2–3</td>\n</tr>\n<tr>\n<td>A2</td>\n<td>Stocks, ETFs, indexes, exchanges, brokers, market makers</td>\n<td>L01</td>\n<td>trace who is on the other side of an order</td>\n<td>2</td>\n</tr>\n<tr>\n<td>L04 · A3</td>\n<td>Long/short, investing vs trading, realized/unrealized P&amp;L, equity, buying power</td>\n<td>L01</td>\n<td>compute account equity and buying power after trades</td>\n<td>2–3</td>\n</tr>\n<tr>\n<td><strong>B</strong></td>\n<td><strong>How markets operate</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>L02 · B1</td>\n<td>Quotes: bid, ask, spread; how market/limit/stop orders fill on a fast small cap</td>\n<td>L01</td>\n<td>predict a fill price range for each order type from a quote</td>\n<td>2–3</td>\n</tr>\n<tr>\n<td>L05 · B2</td>\n<td>Level 1 vs Level 2, order book, queues, time &amp; sales, hidden liquidity</td>\n<td>B1</td>\n<td>say what the book does and does NOT reveal</td>\n<td>3</td>\n</tr>\n<tr>\n<td>B3</td>\n<td>Sessions: premarket, regular, after-hours, overnight; holidays; auctions</td>\n<td>B1</td>\n<td>list which orders/protections work in each session (ET and CT)</td>\n<td>2</td>\n</tr>\n<tr>\n<td>B4</td>\n<td>Halts, LULD bands, circuit breakers, reopening risk</td>\n<td>B3</td>\n<td>plan a position for a halt and estimate gap risk</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>C</strong></td>\n<td><strong>Accounts, rules, taxes, costs</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>C1</td>\n<td>Cash vs margin, settlement, settled funds, cash-account violations</td>\n<td>A3</td>\n<td>avoid a good-faith/free-riding violation</td>\n<td>2</td>\n</tr>\n<tr>\n<td>C2</td>\n<td>FINRA Notice 26-10 intraday margin (replaced PDT, eff. Jun 4 2026, phase-in to Oct 20 2027); Webull house rules (verify)</td>\n<td>C1</td>\n<td>read your account's real buying power and per-symbol limits</td>\n<td>2</td>\n</tr>\n<tr>\n<td>C3</td>\n<td>Costs: commissions, spread, regulatory fees, slippage, data</td>\n<td>B1</td>\n<td>compute gross vs net on a round trip</td>\n<td>2</td>\n</tr>\n<tr>\n<td>L11 · C4</td>\n<td>Taxes &amp; records: cost basis, wash sales, when to ask a tax professional</td>\n<td>C3</td>\n<td>keep records that a preparer can use</td>\n<td>1–2</td>\n</tr>\n<tr>\n<td><strong>D</strong></td>\n<td><strong>Orders and execution</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>D1</td>\n<td>Market, limit, stop, stop-limit, trailing, bracket, OCO; TIF; session eligibility</td>\n<td>B1</td>\n<td>choose an order for a goal and name its failure mode</td>\n<td>3</td>\n</tr>\n<tr>\n<td>D2</td>\n<td>Order lifecycle: submit → ack → trigger → fill → cancel; partials; rejections</td>\n<td>D1</td>\n<td>reconcile an order history to a position</td>\n<td>2</td>\n</tr>\n<tr>\n<td>D3</td>\n<td>Slippage, latency, when protective orders fail</td>\n<td>D2, B4</td>\n<td>stress-test a plan for adverse fills</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>E</strong></td>\n<td><strong>Charts and data</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>E1</td>\n<td>OHLCV, candles, timeframes (10 s/1 m/5 m/daily), intrabar vs completed</td>\n<td>L01</td>\n<td>read a candle without hindsight</td>\n<td>2</td>\n</tr>\n<tr>\n<td>E2</td>\n<td>Trend, range, support/resistance, gaps, opening range, half/whole dollars</td>\n<td>E1</td>\n<td>mark decision-relevant levels before the open</td>\n<td>3</td>\n</tr>\n<tr>\n<td>E3</td>\n<td>Decision-time vs hindsight charts; splits, adjusted data, missing bars</td>\n<td>E2</td>\n<td>spot look-ahead bias in a chart</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>F</strong></td>\n<td><strong>Volume and indicators</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>F1</td>\n<td>Volume, dollar volume, relative volume (state the baseline), float rotation</td>\n<td>E1</td>\n<td>compute RVOL two ways and explain the difference</td>\n<td>3</td>\n</tr>\n<tr>\n<td>F2</td>\n<td>VWAP (session reset), 9/20/200 EMA</td>\n<td>F1</td>\n<td>compute VWAP by hand from bars</td>\n<td>2</td>\n</tr>\n<tr>\n<td>F3</td>\n<td>MACD, ATR, RSI; lag and redundancy</td>\n<td>F2</td>\n<td>explain why two correlated indicators ≠ two confirmations</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>G</strong></td>\n<td><strong>Companies, catalysts, context</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>G1</td>\n<td>Float vs shares outstanding, market cap, dilution, offerings, warrants, reverse splits</td>\n<td>F1</td>\n<td>check float as-of date and dilution risk</td>\n<td>3</td>\n</tr>\n<tr>\n<td>G2</td>\n<td>News quality and timing: fresh vs stale, roundups, sympathy, latency</td>\n<td>G1</td>\n<td>grade a headline at decision time</td>\n<td>2</td>\n</tr>\n<tr>\n<td>G3</td>\n<td>EDGAR checks: 424B5, S-1/F-1, 6-K, Form 25</td>\n<td>G1</td>\n<td>find an offering filing in under 2 minutes</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>H</strong></td>\n<td><strong>Risk mathematics</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>H1</td>\n<td>Sizing from risk; R multiples; caps by cash, liquidity, exposure</td>\n<td>L01</td>\n<td>size any trade and state the binding constraint</td>\n<td>2–3</td>\n</tr>\n<tr>\n<td>H2</td>\n<td>Win rate, payoff, expectancy, costs (no double counting)</td>\n<td>H1, C3</td>\n<td>compute net expectancy and break-even win rate</td>\n<td>3</td>\n</tr>\n<tr>\n<td>H3</td>\n<td>Variance, drawdown, losing streaks, recovery math, risk of ruin</td>\n<td>H2</td>\n<td>simulate a streak and size so it is survivable</td>\n<td>3</td>\n</tr>\n<tr>\n<td>H4</td>\n<td>Daily limits; why an income target must not force trades</td>\n<td>H3</td>\n<td>write a daily stop policy and defend it</td>\n<td>1–2</td>\n</tr>\n<tr>\n<td><strong>I</strong></td>\n<td><strong>Strategy families</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>I1</td>\n<td>Momentum, breakouts, pullbacks</td>\n<td>E2, F2</td>\n<td>state the hypothesis and invalidation of each</td>\n<td>2</td>\n</tr>\n<tr>\n<td>I2</td>\n<td>Mean reversion, reversals, opening range, VWAP strategies</td>\n<td>I1</td>\n<td>explain why they conflict with momentum rules</td>\n<td>2</td>\n</tr>\n<tr>\n<td>I3</td>\n<td>News-driven trading</td>\n<td>G2, I1</td>\n<td>list execution needs and no-trade conditions</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>J</strong></td>\n<td><strong>Core strategy apprenticeship (Ross-inspired small-cap momentum, as our bot implements it)</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>J1</td>\n<td>Session preparation (calendar, news, account, risk budget, stand-aside reasons)</td>\n<td>C2, H4</td>\n<td>run a pre-market checklist</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J2</td>\n<td>Universe definition (exchanges, types, price band, exclusions)</td>\n<td>G1</td>\n<td>define the tradeable universe in writing</td>\n<td>1–2</td>\n</tr>\n<tr>\n<td>J3</td>\n<td>Discovery: 5 Pillars and every variant (C1–C7)</td>\n<td>F1, G2</td>\n<td>grade a scanner hit at decision time</td>\n<td>3</td>\n</tr>\n<tr>\n<td>J4</td>\n<td>Ranking: leader vs laggard</td>\n<td>J3</td>\n<td>pick 1–3 names and defend the choice</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J5</td>\n<td>Context: daily levels, VWAP, dilution, spread, liquidity</td>\n<td>J4</td>\n<td>separate known from inferred</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J6</td>\n<td>Setups: first/micro pullback, bull flag, flat top, level break, curl (evidence-labeled)</td>\n<td>J5, E2</td>\n<td>tell a stock in play from a setup</td>\n<td>4</td>\n</tr>\n<tr>\n<td>J7</td>\n<td>Entry preparation: trigger, order, max chase, too-late rules</td>\n<td>J6, D1</td>\n<td>write an entry ticket before the trigger</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J8</td>\n<td>Sizing for this strategy: small vs big account; share caps vs dollar risk</td>\n<td>H1, J7</td>\n<td>size within cash, per-symbol BP, liquidity</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J9</td>\n<td>Order handling: acks, partials, rejections, duplicates, reconciliation</td>\n<td>D2</td>\n<td>handle a rejected entry correctly</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J10</td>\n<td>Position management: hard vs mental stops, adds, stalls</td>\n<td>J9</td>\n<td>decide what changes risk and what doesn't</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J11</td>\n<td>Exits: stop, target, partials, candle/MACD/volume exits, end-of-session</td>\n<td>J10</td>\n<td>name what each exit protects and sacrifices</td>\n<td>3</td>\n</tr>\n<tr>\n<td>J12</td>\n<td>Re-entry and shutdown: per-symbol caps, 3 losers, max loss, give-back</td>\n<td>J11, H4</td>\n<td>apply walk-away rules on a replay</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J13</td>\n<td>Post-trade review: planned vs actual risk, fills, costs, errors</td>\n<td>J12, L1</td>\n<td>reconstruct one day from logs</td>\n<td>2</td>\n</tr>\n<tr>\n<td>J14</td>\n<td>Casebook: Dec 1–3 2026 challenge days, Dec 2 small +$944 vs big −$73.5K, ANT, NVDA, QXL/GIXI</td>\n<td>J13</td>\n<td>make decisions before outcomes (progressive reveal)</td>\n<td>6–10</td>\n</tr>\n<tr>\n<td>J15</td>\n<td>Our bot as a state machine + pseudocode (scan→qualify→arm→submit→manage→exit→reconcile)</td>\n<td>J13, O1</td>\n<td>trace any log line to a state transition</td>\n<td>3</td>\n</tr>\n<tr>\n<td>J16</td>\n<td>Contradictions workshop C1–C24</td>\n<td>J3–J12</td>\n<td>choose and justify a rule version</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>K</strong></td>\n<td><strong>Research and evidence</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>K1</td>\n<td>Hypotheses, point-in-time data, selection/survivorship bias</td>\n<td>H2, E3</td>\n<td>write a preregistered test plan</td>\n<td>2</td>\n</tr>\n<tr>\n<td>K2</td>\n<td>Backtests, replay, walk-forward, overfitting, multiple testing, dependence</td>\n<td>K1</td>\n<td>critique a backtest's fill model</td>\n<td>3</td>\n</tr>\n<tr>\n<td>K3</td>\n<td>Our evidence: BACKTEST.md, BASELINE.md, retail-trader outcome research</td>\n<td>K2</td>\n<td>classify a result as supported / inconclusive / rejected</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>L</strong></td>\n<td><strong>Journaling and performance</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>L1</td>\n<td>Journal design; reconciling orders, fills, positions, cash</td>\n<td>D2</td>\n<td>reconcile a paper day to the cent</td>\n<td>2</td>\n</tr>\n<tr>\n<td>L2</td>\n<td>Metrics: expectancy, PF, drawdown, MFE/MAE, by setup/session/regime</td>\n<td>L1, H2</td>\n<td>build a weekly review</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>M</strong></td>\n<td><strong>Psychology and operations</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>M1</td>\n<td>FOMO, revenge, re-entries, overconfidence — as observable behaviors</td>\n<td>J12</td>\n<td>write interventions with measurable adherence</td>\n<td>2</td>\n</tr>\n<tr>\n<td>M2</td>\n<td>Walk-away rules, lockouts (and why a lockout must not block exits)</td>\n<td>M1</td>\n<td>design and test a lockout</td>\n<td>1–2</td>\n</tr>\n<tr>\n<td><strong>N</strong></td>\n<td><strong>Platforms and workflow</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>N1</td>\n<td>Charting platform vs broker vs data feed vs simulator vs journal</td>\n<td>B2</td>\n<td>map our TradingView/Webull/StockScan setup</td>\n<td>1–2</td>\n</tr>\n<tr>\n<td>N2</td>\n<td>Webull desktop and iPad workflow, hotkeys (from current Webull docs)</td>\n<td>N1, D1</td>\n<td>place and cancel paper orders correctly</td>\n<td>2</td>\n</tr>\n<tr>\n<td>N3</td>\n<td>Troubleshooting: disconnects, rejected stops, stale data, session settings</td>\n<td>N2</td>\n<td>recover from a disconnect with a position open</td>\n<td>1–2</td>\n</tr>\n<tr>\n<td><strong>O</strong></td>\n<td><strong>Automation and bot supervision</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>O1</td>\n<td>Rules → deterministic conditions; what stays subjective</td>\n<td>J6</td>\n<td>rewrite a vague rule as a testable one</td>\n<td>2</td>\n</tr>\n<tr>\n<td>O2</td>\n<td>Supervision: dedupe, reconciliation, partial fills, restart, kill switch, paper/live separation</td>\n<td>O1, D2</td>\n<td>respond to 6 failure drills</td>\n<td>3</td>\n</tr>\n<tr>\n<td>O3</td>\n<td>Our profiles and paper results (exact, ross_match, allmorning, allmorning_20k)</td>\n<td>O2, K3</td>\n<td>read the daily report and judge it honestly</td>\n<td>2</td>\n</tr>\n<tr>\n<td><strong>P</strong></td>\n<td><strong>Comparative literacy (electives)</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>P1</td>\n<td>Short selling mechanics, borrow, SSR</td>\n<td>B4, C1</td>\n<td>explain why shorts have unlimited loss</td>\n<td>2</td>\n</tr>\n<tr>\n<td>P2</td>\n<td>Options basics, assignment, expiry</td>\n<td>P1</td>\n<td>price risk of a long call vs stock</td>\n<td>3</td>\n</tr>\n<tr>\n<td>P3</td>\n<td>Futures and leveraged/inverse ETFs</td>\n<td>P2</td>\n<td>explain daily reset decay</td>\n<td>2</td>\n</tr>\n<tr>\n<td>P4</td>\n<td>FX and crypto (incl. BTC CFDs on TradeLocker)</td>\n<td>P3</td>\n<td>compare leverage, sessions, liquidation</td>\n<td>2</td>\n</tr>\n<tr>\n<td>P5</td>\n<td>Simple investing comparison and opportunity cost</td>\n<td>H3</td>\n<td>compare day-trading outcomes to an index baseline</td>\n<td>1</td>\n</tr>\n<tr>\n<td><strong>Q</strong></td>\n<td><strong>Capstones</strong></td>\n<td></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Q1</td>\n<td>Blind full-session decision lab</td>\n<td>J14</td>\n<td>prepare, decide, and review a full session blind</td>\n<td>6</td>\n</tr>\n<tr>\n<td>Q2</td>\n<td>Strategy defense</td>\n<td>J16</td>\n<td>defend every rule, source and rejected trade</td>\n<td>4</td>\n</tr>\n<tr>\n<td>Q3</td>\n<td>Reproducible research report</td>\n<td>K3</td>\n<td>run and report one preregistered test</td>\n<td>8</td>\n</tr>\n<tr>\n<td>Q4</td>\n<td>Paper-system acceptance exercise</td>\n<td>O3</td>\n<td>show correct bot behavior under failures</td>\n<td>4</td>\n</tr>\n</tbody>\n</table></div>\n<p>Total planning range ≈ 170–200 hours.</p>",
